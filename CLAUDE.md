@@ -190,6 +190,7 @@ Print, CSV ou digitado no chat: qualquer formato serve.
 |---|---|
 | Análise completa | Skill `fca`: documento com gráficos e custo por qualificado por anúncio em `docs/fca/<data>/FCA.md`, publicado no **ClickUp** (entrega oficial) e arquivado no **Notion pessoal** do João Lucas |
 | Funil de uma campanha ("funil da campanha X") | `node scripts/crm-funil-campanha.mjs "<nome exato>" [início] [fim]`: tabela da impressão até a venda, onde estão os leads e motivos de perda. Topo = leads do Gerenciador de Anúncios (formulário + LP). Sem quebra por anúncio, a não ser que peçam |
+| Comparar uma campanha com as outras da conta | `node scripts/crm-comparar-campanhas.mjs "<campanha foco>" [início] [fim]`: mídia + funil do CRM até a venda por campanha, `Público Alvo?`, motivos de perda e leads por mês. Separar captação de demo, produto, oferta e evento |
 | Funil do Meta Ads (conta toda, por mês ou por campanha) | `node scripts/crm-funil-meta.mjs [início] [fim]` |
 | Tabela de dados | CSV |
 | Leitura rápida no chat | FCA no formato padrão da seção 3, sem preâmbulo |

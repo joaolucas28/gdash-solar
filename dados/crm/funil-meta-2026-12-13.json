@@ -3,13 +3,13 @@
   "INI": "2026-06-01",
   "FIM": "2026-12-13"
  },
- "negocios_crm_total": 6944,
+ "negocios_crm_total": 6955,
  "negocios_no_periodo": 2024,
  "por_origem": {
   "Meta Ads": {
    "lead": 378,
-   "qualificado": 64,
-   "em_deals": 63,
+   "qualificado": 63,
+   "em_deals": 62,
    "demo": 41,
    "trial": 34,
    "negociacao": 18,
@@ -21,8 +21,8 @@
   },
   "Total CRM": {
    "lead": 2024,
-   "qualificado": 386,
-   "em_deals": 380,
+   "qualificado": 385,
+   "em_deals": 379,
    "demo": 305,
    "trial": 246,
    "negociacao": 168,
@@ -75,8 +75,8 @@
  "meta_por_mes": {
   "2026-12": {
    "lead": 62,
-   "qualificado": 7,
-   "em_deals": 6,
+   "qualificado": 6,
+   "em_deals": 5,
    "demo": 2,
    "trial": 2,
    "negociacao": 0,
@@ -191,13 +191,13 @@
    "leads_meta": 279
   },
   "2026-12": {
-   "gasto": 1779.6,
-   "leads_meta": 104
+   "gasto": 1788.88,
+   "leads_meta": 106
   }
  },
  "meta_por_campanha": {
   "(sem UTM Campaign)": {
-   "lead": 15,
+   "lead": 11,
    "qualificado": 1,
    "em_deals": 1,
    "demo": 1,
@@ -206,8 +206,21 @@
    "contrato": 1,
    "venda": 1,
    "perdido": 3,
-   "aberto": 11,
+   "aberto": 7,
    "receita": 3000
+  },
+  "01-br-leads-gestao-energia-forms": {
+   "lead": 96,
+   "qualificado": 19,
+   "em_deals": 18,
+   "demo": 9,
+   "trial": 9,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 11,
+   "aberto": 84,
+   "receita": 213.6
   },
   "[CAD] - [GDASH] - [CBO] - [Forms] - Teste de Criativos": {
    "lead": 5,
@@ -221,19 +234,6 @@
    "perdido": 2,
    "aberto": 3,
    "receita": 0
-  },
-  "01-br-leads-gestao-energia-forms": {
-   "lead": 92,
-   "qualificado": 20,
-   "em_deals": 19,
-   "demo": 9,
-   "trial": 9,
-   "negociacao": 1,
-   "contrato": 1,
-   "venda": 1,
-   "perdido": 11,
-   "aberto": 80,
-   "receita": 213.6
   },
   "02-br-leads-black-2026-forms": {
    "lead": 24,
@@ -412,8 +412,8 @@
    "leads_meta": 98
   },
   "01-br-leads-gestao-energia-forms": {
-   "gasto": 1915.3600000000001,
-   "leads_meta": 186
+   "gasto": 1924.6399999999999,
+   "leads_meta": 188
   },
   "[TOPO] - [LEADS] - Black 2026": {
    "gasto": 23.56,
@@ -438,7 +438,7 @@
  },
  "meta_por_anuncio": {
   "(sem UTM Content)": {
-   "lead": 250,
+   "lead": 246,
    "qualificado": 38,
    "em_deals": 38,
    "demo": 28,
@@ -447,8 +447,34 @@
    "contrato": 7,
    "venda": 6,
    "perdido": 171,
-   "aberto": 73,
+   "aberto": 69,
    "receita": 16425.8
+  },
+  "14 - [GDASH] - [VID] - [ANÔNIMO] - [PERGUNTA] - Cobrança Errada": {
+   "lead": 5,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 5,
+   "receita": 0
+  },
+  "08 - [GDASH] - [VID] - [ANÔNIMO] - [COMPARAÇÃO] - Carlos e Rafael": {
+   "lead": 76,
+   "qualificado": 13,
+   "em_deals": 12,
+   "demo": 5,
+   "trial": 5,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 10,
+   "aberto": 66,
+   "receita": 0
   },
   "12 - [ENERGIA] - [IMG] - [ANÔNIMO] - [AFIRMAÇÃO]": {
    "lead": 4,
@@ -460,32 +486,6 @@
    "contrato": 0,
    "venda": 0,
    "perdido": 1,
-   "aberto": 3,
-   "receita": 0
-  },
-  "08 - [GDASH] - [VID] - [ANÔNIMO] - [COMPARAÇÃO] - Carlos e Rafael": {
-   "lead": 74,
-   "qualificado": 14,
-   "em_deals": 13,
-   "demo": 5,
-   "trial": 5,
-   "negociacao": 0,
-   "contrato": 0,
-   "venda": 0,
-   "perdido": 10,
-   "aberto": 64,
-   "receita": 0
-  },
-  "14 - [GDASH] - [VID] - [ANÔNIMO] - [PERGUNTA] - Cobrança Errada": {
-   "lead": 3,
-   "qualificado": 0,
-   "em_deals": 0,
-   "demo": 0,
-   "trial": 0,
-   "negociacao": 0,
-   "contrato": 0,
-   "venda": 0,
-   "perdido": 0,
    "aberto": 3,
    "receita": 0
   },
@@ -649,8 +649,8 @@
  "meta_por_tipo": {
   "Leads (formulários de gestão de energia e lookalike)": {
    "lead": 269,
-   "qualificado": 61,
-   "em_deals": 60,
+   "qualificado": 60,
+   "em_deals": 59,
    "demo": 40,
    "trial": 33,
    "negociacao": 17,
@@ -675,11 +675,11 @@
   }
  },
  "meta_onde_parou": {
-  "Aberto em Funil Inbound (Solar) > Aberto (TF)": 22,
-  "Aberto em Funil Inbound (Solar) > Nutrição (MF)": 4,
-  "Aberto em Funil Inbound (Solar) > Descoberta (TF)": 81,
+  "Aberto em Funil Inbound (Solar) > Aberto (TF)": 19,
+  "Aberto em Funil Inbound (Solar) > Descoberta (TF)": 84,
+  "Aberto em Funil Inbound (Solar) > Nutrição (MF)": 5,
   "Aberto em Funil Inbound (Solar) > Conexão (MF)": 11,
-  "Aberto em Deals (Solar) > Qualificação (BF)": 14,
+  "Aberto em Deals (Solar) > Qualificação (BF)": 13,
   "Perdido em Funil Inbound (Solar) > Descoberta (TF)": 90,
   "Perdido em Funil Inbound (Solar) > Aberto (TF)": 59,
   "Aberto em Deals (Solar) > Trial": 12,

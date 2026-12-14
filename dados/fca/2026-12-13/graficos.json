@@ -1,0 +1,23 @@
+[
+ {"arquivo": "1_custo_qualificado.png", "tipo": "barras_h", "formato": "reais",
+  "titulo": "A 01 tem o menor custo por qualificado entre as campanhas de captação",
+  "subtitulo": "Gasto ÷ qualificados do CRM. 01/06 a 13/12. Meta ainda não definida. *Look a Like jun-ago inclui UTM antiga",
+  "x": ["01 gestão energia (nov-dez)", "02 Black forms (nov)", "Look a Like jun-ago*", "Look a Like set-nov", "Black 2026 captação (nov)", "Agente de IA (out-nov)", "Teste de Criativos (dez)"],
+  "series": [{"nome": "Custo por qualificado", "valores": [101, 128, 152, 509, 748, 1644, null],
+   "notas": ["", "", "", "", "", "", "0 qualificado com R$ 203"]}]},
+ {"arquivo": "2_custo_negocio.png", "tipo": "barras_h", "formato": "reais",
+  "titulo": "O ganho da 01 vem do lead barato: R$ 20 por negócio no CRM",
+  "subtitulo": "Gasto ÷ negócios do Meta Ads criados no CRM. 01/06 a 13/12",
+  "x": ["01 gestão energia (nov-dez)", "02 Black forms (nov)", "Look a Like jun-ago*", "Look a Like set-nov", "Black 2026 captação (nov)", "Agente de IA (out-nov)"],
+  "series": [{"nome": "Custo por negócio no CRM", "valores": [20, 43, 56, 65, 20, 37]}]},
+ {"arquivo": "3_lead_qualificado.png", "tipo": "barras_h", "formato": "pct",
+  "titulo": "Na qualidade, a 01 fica no meio: 20% dos leads qualificam",
+  "subtitulo": "Qualificados ÷ negócios no CRM. A Look a Like no auge e a 02 qualificavam mais",
+  "x": ["01 gestão energia (nov-dez)", "02 Black forms (nov)", "Look a Like jun-ago*", "Look a Like set-nov", "Black 2026 captação (nov)", "Agente de IA (out-nov)"],
+  "series": [{"nome": "Lead → Qualificado", "valores": [19.6, 33.3, 36.5, 12.7, 2.7, 2.3]}]},
+ {"arquivo": "4_01_por_mes.png", "tipo": "barras", "formato": "reais",
+  "titulo": "Dentro da 01, o custo por qualificado subiu em dezembro",
+  "subtitulo": "Leads de novembro: 28% qualificaram. Leads de 1 a 13/12: 12% até agora (parte ainda amadurece)",
+  "x": ["novembro (12 a 30)", "dezembro (1 a 13)"],
+  "series": [{"nome": "Custo por qualificado", "valores": [72, 165]}]}
+]
