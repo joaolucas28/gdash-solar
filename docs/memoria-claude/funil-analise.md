@@ -20,3 +20,5 @@ Análise de período longo (primeira em 14/12/2026, 01/11 a 12/12): `fca-meta.mj
 - Resultado em 13/12: 01 R$ 101 por qualificado (R$ 20 por negócio, 20% Lead → Qualif.), melhor captação desde junho; 02 R$ 128; Agente de IA R$ 1.644 (2%); Black 2026 captação R$ 748 (3%). Dentro da 01: nov R$ 72 (28%), dez R$ 165 (12%, ainda amadurecendo). Revisar em 22/12.
 - `Fit Comercial` e `Funcionários` vêm quase sempre vazios ou 0: não servem para perfil. `Público Alvo?` serve (01 33%, Look a Like 37%, Agente de IA 5%, Black 0%).
 - Cuidado no JS: `+(a && b && undefined)` vira NaN e estraga a soma. Usar `+!!(...)`.
+- Parceria com a GDASH começou em 01/11/2026. Quando o João falar "desde o início da parceria", o período começa em 01/11 (não em junho). Comparação 01/11 a 13/12: 01 R$ 101 por qualificado, 35% da verba e 68% dos qualificados; 02 R$ 146; conta R$ 198. Arquivo `dados/crm/comparar-campanhas-2026-11-01-a-2026-12-13.json` e doc `docs/fca/2026-12-13-parceria/`.
+- O `crm-comparar-campanhas.mjs` grava por data de fim: ao rodar outro período com o mesmo fim, renomear o arquivo para não sobrescrever.

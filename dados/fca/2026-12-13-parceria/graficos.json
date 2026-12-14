@@ -1,0 +1,124 @@
+[
+ {
+  "arquivo": "1_custo_qualificado.png",
+  "tipo": "barras_h",
+  "formato": "reais",
+  "titulo": "Desde novembro, a 01 tem o menor custo por qualificado da conta",
+  "subtitulo": "Gasto de 01/11 a 13/12 ÷ qualificados do CRM no mesmo período. Meta ainda não definida",
+  "x": [
+   "01 gestão energia",
+   "02 Black forms",
+   "Black 2026 captação",
+   "Look a Like (até 12/11)",
+   "Teste de Criativos",
+   "Agente de IA (até 09/11)",
+   "Podcast Eduardo Aguiar",
+   "GDASH Cast Thiago Bao"
+  ],
+  "series": [
+   {
+    "nome": "Custo por qualificado",
+    "valores": [
+     101,
+     146,
+     458,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "notas": [
+     "",
+     "",
+     "",
+     "0 qualificado com R$ 559",
+     "0 qualificado com R$ 203",
+     "0 qualificado com R$ 174",
+     "evento, sem CRM (R$ 598)",
+     "evento, sem CRM (R$ 596)"
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "2_verba_x_qualificados.png",
+  "tipo": "barras_h",
+  "formato": "pct",
+  "legenda": "lower right",
+  "titulo": "A 01 levou 35% da verba e trouxe 68% dos qualificados",
+  "subtitulo": "01/11 a 13/12. Parte de cada campanha no gasto total (R$ 5.535) e nos 28 qualificados do Meta Ads",
+  "x": [
+   "01 gestão energia",
+   "02 Black forms",
+   "Podcast Eduardo Aguiar",
+   "GDASH Cast Thiago Bao",
+   "Look a Like (até 12/11)",
+   "Black 2026 captação",
+   "Teste de Criativos",
+   "Agente de IA (até 09/11)"
+  ],
+  "series": [
+   {
+    "nome": "% da verba",
+    "valores": [
+     34.8,
+     18.5,
+     10.8,
+     10.8,
+     10.1,
+     8.3,
+     3.7,
+     3.1
+    ]
+   },
+   {
+    "nome": "% dos qualificados",
+    "valores": [
+     67.9,
+     25.0,
+     0,
+     0,
+     0,
+     3.6,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "3_funil_01_02.png",
+  "tipo": "barras_h",
+  "formato": "reais",
+  "legenda": "upper right",
+  "titulo": "01 x 02: a 01 é mais barata em todas as etapas do funil",
+  "subtitulo": "Custo por etapa, 01/11 a 13/12. As duas usam formulário nativo + WhatsApp",
+  "x": [
+   "Negócio no CRM",
+   "Qualificado",
+   "Demo",
+   "Trial"
+  ],
+  "series": [
+   {
+    "nome": "01 gestão energia",
+    "valores": [
+     19,
+     101,
+     214,
+     214
+    ]
+   },
+   {
+    "nome": "02 Black forms",
+    "valores": [
+     44,
+     146,
+     341,
+     512
+    ]
+   }
+  ]
+ }
+]
