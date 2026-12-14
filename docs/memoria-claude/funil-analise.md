@@ -29,3 +29,8 @@ Análise de período longo (primeira em 14/12/2026, 01/11 a 12/12): `fca-meta.mj
 - 289 ganhos (quase todos de "Outras") fecham no mesmo dia da entrada: negócio criado já fechado. Ficam fora da mediana.
 - Vendas fechadas em 2026: mediana 46 dias na conta toda; Meta Ads 64 dias (28 vendas, 75% até 103 dias); Google Ads 48. Histórico inteiro: Meta Ads 45 dias. O ciclo alongou: mediana 21 a 25 dias em 2025, 34 a 63 dias em 2026.
 - Regra prática: venda de lead do Meta Ads só é comparável depois de 60 a 90 dias da entrada. Leads de novembro viram venda em janeiro e fevereiro.
+
+## Safras do Meta Ads e venda (14/12/2026)
+- Lead → Qualificado do Meta Ads por mês de entrada (sem o lote importado do agente de IA): jun/26 22%, jul 23%, ago 42%, set 21%, out 7%, nov 19%, dez 10% (dez ainda maturando). Nov melhorou contra set/out, não contra o histórico. Dentro da 01, nov chegou a 28%.
+- Venda do Meta Ads fechada por mês em 2026: 1 a 6 por mês até out, nov 0, dez 1 até 14/12. O buraco de nov/dez vem das safras de set e out, com só 6 e 3 qualificados.
+- Safra de nov: 22 qualificados, 1 venda, 17 abertos (7 em Trial, 10 parados em Qualificação BF). Conferir venda da safra de nov com 60 dias, fim de janeiro.
