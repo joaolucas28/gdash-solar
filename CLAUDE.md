@@ -14,7 +14,7 @@
 | Canais | Meta Ads (esta análise). A empresa também usa Google Ads, LinkedIn Ads, SEO, eventos e e-mail (Customer.io) |
 | Destino | Varia por campanha: landing page, formulário nativo do Meta Ads ou WhatsApp |
 | Conversão rastreada (lead) | Soma de 3 origens que não se sobrepõem: **LP** = conversão personalizada "Form Submit" (`offsite_conversion.custom.922969469659896`, evento `cf7submission` do pixel 373279804323629); **form nativo** = `onsite_conversion.lead_grouped`; **WhatsApp** = `onsite_conversion.messaging_conversation_started_7d`. Configurado em `META_LEAD_ACTION`. Não usar `fb_pixel_custom` (soma o evento "20s calls", que não é lead) nem `lead` junto com `lead_grouped` (conta o formulário duas vezes). A conversão "Signup" (`custom.2002813826844395`) existe mas não entra no lead até o usuário dizer o que ela representa |
-| CRM | `A DEFINIR` (o SOP cita Customer.io para nutrição e PostHog para produto; CRM de vendas não identificado) |
+| CRM | CRM do próprio app da GDASH (app.gdash.io), lido pela API pública `public-api.gdash.io` com `CRM_API_KEY`. Campos, funis e ligação com o anúncio: `cliente/guia-dados.md` |
 | Métrica de decisão | `A DEFINIR` (ex.: custo por lead qualificado), meta de `A DEFINIR` |
 | Funil | Lead → SQL → Oportunidade → Cliente (MRR). North Star da empresa: MRR. KPIs da weekly incluem custo por lead e SQLs |
 
@@ -189,6 +189,8 @@ Print, CSV ou digitado no chat: qualquer formato serve.
 | Pedido | Entrega |
 |---|---|
 | Análise completa | Skill `fca`: documento com gráficos e custo por qualificado por anúncio em `docs/fca/<data>/FCA.md`, publicado no **ClickUp** (entrega oficial) e arquivado no **Notion pessoal** do João Lucas |
+| Funil de uma campanha ("funil da campanha X") | `node scripts/crm-funil-campanha.mjs "<nome exato>" [início] [fim]`: tabela da impressão até a venda, onde estão os leads e motivos de perda. Topo = leads do Gerenciador de Anúncios (formulário + LP). Sem quebra por anúncio, a não ser que peçam |
+| Funil do Meta Ads (conta toda, por mês ou por campanha) | `node scripts/crm-funil-meta.mjs [início] [fim]` |
 | Tabela de dados | CSV |
 | Leitura rápida no chat | FCA no formato padrão da seção 3, sem preâmbulo |
 
@@ -237,7 +239,7 @@ Repositório privado `joaolucas28/gdash-solar`, só da Gdash Solar. Nenhum outro
 | `CLICKUP_LIST_ID` | Lista do ClickUp onde cada FCA vira uma tarefa (achar com `node scripts/clickup-listas.mjs`) |
 | `NOTION_PESSOAL_TOKEN` | Integração interna do Notion pessoal (notion.so/profile/integrations) |
 | `NOTION_PESSOAL_DB` | Base "Análises" do Notion pessoal (criar com `node scripts/notion-pessoal-criar-base.mjs <id da página>`) |
-| `DATABASE_URL` | CRM, quando houver acesso (somente leitura) |
+| `CRM_API_KEY` | API pública do CRM da GDASH (Configurações > API Keys no app; cabeçalho `x-api-key`). Usar só rotas GET |
 
 Conferir tudo de uma vez: `node scripts/conexoes.mjs`.
 

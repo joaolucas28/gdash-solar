@@ -34,4 +34,8 @@ else {
   }
 }
 
-linha('CRM', !!E.DATABASE_URL, E.DATABASE_URL ? 'DATABASE_URL preenchido' : 'sem acesso ainda');
+if (!E.CRM_API_KEY) linha('CRM', false, 'CRM_API_KEY vazio');
+else {
+  const c = await json('https://public-api.gdash.io/api/v1/crm/deal?limit=1', { 'x-api-key': E.CRM_API_KEY });
+  linha('CRM', c.ok, c.ok ? 'API pública da GDASH (public-api.gdash.io)' : 'chave recusada pela API pública da GDASH');
+}
