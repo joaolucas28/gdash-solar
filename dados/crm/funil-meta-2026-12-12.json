@@ -1,0 +1,473 @@
+{
+ "periodo": {
+  "INI": "2026-11-01",
+  "FIM": "2026-12-12"
+ },
+ "negocios_crm_total": 6944,
+ "negocios_no_periodo": 570,
+ "por_origem": {
+  "Meta Ads": {
+   "lead": 211,
+   "qualificado": 29,
+   "em_deals": 28,
+   "demo": 13,
+   "trial": 12,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 65,
+   "aberto": 145,
+   "receita": 213.6
+  },
+  "Total CRM": {
+   "lead": 570,
+   "qualificado": 82,
+   "em_deals": 80,
+   "demo": 54,
+   "trial": 44,
+   "negociacao": 17,
+   "contrato": 13,
+   "venda": 10,
+   "perdido": 169,
+   "aberto": 391,
+   "receita": 12936.800000000001
+  },
+  "Google Ads": {
+   "lead": 103,
+   "qualificado": 17,
+   "em_deals": 17,
+   "demo": 11,
+   "trial": 11,
+   "negociacao": 5,
+   "contrato": 2,
+   "venda": 1,
+   "perdido": 55,
+   "aberto": 47,
+   "receita": 1400
+  },
+  "Outras": {
+   "lead": 256,
+   "qualificado": 36,
+   "em_deals": 35,
+   "demo": 30,
+   "trial": 21,
+   "negociacao": 11,
+   "contrato": 10,
+   "venda": 8,
+   "perdido": 49,
+   "aberto": 199,
+   "receita": 11323.2
+  }
+ },
+ "meta_por_mes": {
+  "2026-12": {
+   "lead": 60,
+   "qualificado": 7,
+   "em_deals": 6,
+   "demo": 2,
+   "trial": 2,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 6,
+   "aberto": 54,
+   "receita": 0
+  },
+  "2026-11": {
+   "lead": 151,
+   "qualificado": 22,
+   "em_deals": 22,
+   "demo": 11,
+   "trial": 10,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 59,
+   "aberto": 91,
+   "receita": 213.6
+  }
+ },
+ "gasto_por_mes": {
+  "2026-11": {
+   "gasto": 3746.24,
+   "leads_meta": 279
+  },
+  "2026-12": {
+   "gasto": 1676.82,
+   "leads_meta": 100
+  }
+ },
+ "meta_por_campanha": {
+  "(sem UTM Campaign)": {
+   "lead": 11,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 3,
+   "aberto": 8,
+   "receita": 0
+  },
+  "[CAD] - [GDASH] - [CBO] - [Forms] - Teste de Criativos": {
+   "lead": 5,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "aberto": 3,
+   "receita": 0
+  },
+  "01-br-leads-gestao-energia-forms": {
+   "lead": 92,
+   "qualificado": 20,
+   "em_deals": 19,
+   "demo": 9,
+   "trial": 9,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 11,
+   "aberto": 80,
+   "receita": 213.6
+  },
+  "02-br-leads-black-2026-forms": {
+   "lead": 23,
+   "qualificado": 7,
+   "em_deals": 7,
+   "demo": 3,
+   "trial": 2,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 10,
+   "aberto": 13,
+   "receita": 0
+  },
+  "Captação Agente de IA (29/09)": {
+   "lead": 36,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 13,
+   "aberto": 23,
+   "receita": 0
+  },
+  "trial-search": {
+   "lead": 1,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 1,
+   "receita": 0
+  },
+  "Black 2026 (campanhas de captação de novembro)": {
+   "lead": 37,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 23,
+   "aberto": 14,
+   "receita": 0
+  },
+  "[GDASH] - Energia Solar": {
+   "lead": 1,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 1,
+   "receita": 0
+  },
+  "[Look a Like Signup (-) Pagantes] Brasil (Mkt)": {
+   "lead": 5,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 3,
+   "aberto": 2,
+   "receita": 0
+  }
+ },
+ "gasto_por_campanha": {
+  "[Look a Like Signup (-) Pagantes] Brasil (Mkt)": {
+   "gasto": 558.84,
+   "leads_meta": 8
+  },
+  "Captação Agente de IA (29/09)": {
+   "gasto": 174.02,
+   "leads_meta": 0
+  },
+  "Captação: Expo Solar Colômbia 2026": {
+   "gasto": 0,
+   "leads_meta": 0
+  },
+  "Captação: Black November 2026": {
+   "gasto": 401.18,
+   "leads_meta": 34
+  },
+  "Black 2026 (campanhas de captação de novembro)": {
+   "gasto": 457.53000000000003,
+   "leads_meta": 34
+  },
+  "Podcast - Captação 10/11 - Eduardo Aguiar": {
+   "gasto": 598.15,
+   "leads_meta": 98
+  },
+  "01-br-leads-gestao-energia-forms": {
+   "gasto": 1835.22,
+   "leads_meta": 182
+  },
+  "[TOPO] - [LEADS] - Black 2026": {
+   "gasto": 23.56,
+   "leads_meta": 0
+  },
+  "[FUNDO] - [LEADS] - Black 2026": {
+   "gasto": 32.79,
+   "leads_meta": 0
+  },
+  "02-br-leads-black-2026-forms": {
+   "gasto": 1023.12,
+   "leads_meta": 50
+  },
+  "[CAD] - [CONTROLE] - [GDASH] - [CBO] - GDASH Cast Thiago Bao": {
+   "gasto": 596.19,
+   "leads_meta": 1
+  },
+  "[CAD] - [GDASH] - [CBO] - [Forms] - Teste de Criativos": {
+   "gasto": 179.99,
+   "leads_meta": 6
+  }
+ },
+ "meta_por_anuncio": {
+  "(sem UTM Content)": {
+   "lead": 109,
+   "qualificado": 8,
+   "em_deals": 8,
+   "demo": 4,
+   "trial": 4,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 48,
+   "aberto": 61,
+   "receita": 0
+  },
+  "12 - [ENERGIA] - [IMG] - [ANÔNIMO] - [AFIRMAÇÃO]": {
+   "lead": 4,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "aberto": 3,
+   "receita": 0
+  },
+  "08 - [GDASH] - [VID] - [ANÔNIMO] - [COMPARAÇÃO] - Carlos e Rafael": {
+   "lead": 74,
+   "qualificado": 14,
+   "em_deals": 13,
+   "demo": 5,
+   "trial": 5,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 10,
+   "aberto": 64,
+   "receita": 0
+  },
+  "14 - [GDASH] - [VID] - [ANÔNIMO] - [PERGUNTA] - Cobrança Errada": {
+   "lead": 3,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 3,
+   "receita": 0
+  },
+  "Black 26 - Vídeo 1": {
+   "lead": 14,
+   "qualificado": 3,
+   "em_deals": 3,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 4,
+   "aberto": 10,
+   "receita": 0
+  },
+  "anuncio-teste": {
+   "lead": 2,
+   "qualificado": 2,
+   "em_deals": 2,
+   "demo": 2,
+   "trial": 1,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 1,
+   "aberto": 0,
+   "receita": 213.6
+  },
+  "Black 26 - Imagem": {
+   "lead": 1,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "aberto": 0,
+   "receita": 0
+  },
+  "app-energia-solar": {
+   "lead": 1,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 1,
+   "receita": 0
+  },
+  "01-imagem-gestao-usinas-a": {
+   "lead": 2,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 2,
+   "receita": 0
+  },
+  "05-video-hyago-inadimplencia-a": {
+   "lead": 1,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 1,
+   "receita": 0
+  }
+ },
+ "meta_por_tipo": {
+  "Leads (formulários de gestão de energia e lookalike)": {
+   "lead": 138,
+   "qualificado": 28,
+   "em_deals": 27,
+   "demo": 13,
+   "trial": 12,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 29,
+   "aberto": 108,
+   "receita": 213.6
+  },
+  "Captação (eventos, IA, Black)": {
+   "lead": 73,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 36,
+   "aberto": 37,
+   "receita": 0
+  }
+ },
+ "meta_onde_parou": {
+  "Aberto em Funil Inbound (Solar) > Aberto (TF)": 20,
+  "Aberto em Funil Inbound (Solar) > Nutrição (MF)": 4,
+  "Aberto em Funil Inbound (Solar) > Descoberta (TF)": 75,
+  "Aberto em Funil Inbound (Solar) > Conexão (MF)": 8,
+  "Aberto em Deals (Solar) > Qualificação (BF)": 14,
+  "Perdido em Funil Inbound (Solar) > Descoberta (TF)": 27,
+  "Perdido em Funil Inbound (Solar) > Aberto (TF)": 11,
+  "Aberto em Deals (Solar) > Trial": 9,
+  "Perdido em Deals (Solar) > Trial": 2,
+  "Perdido em Deals (Solar) > Qualificação (BF)": 1,
+  "Perdido em Funil Inbound (Solar) > Conexão (MF)": 1,
+  "Perdido em Deals (Solar) > Demo": 1,
+  "Aberto em Eventos > Descoberta (TF)": 15,
+  "Perdido em Eventos > Descoberta (TF)": 14,
+  "Perdido em Eventos > Aberto (TF)": 8
+ },
+ "meta_motivos_perda": {
+  "antes de qualificar": {
+   "Lead duplicado": 5,
+   "Valor da Assinatura": 1,
+   "Numero errado": 12,
+   "Fora do Perfil de Compra": 9,
+   "Sem interesse": 5,
+   "Contato Sem Sucesso": 7,
+   "Acessou por engano": 13,
+   "Sem Contato": 2,
+   "Quer retornar no futuro": 1,
+   "Busca outra solução": 2,
+   "Bloqueou": 2,
+   "Plataforma própria": 1,
+   "Cliente final do integrador": 1
+  },
+  "depois de qualificado": {
+   "Valor da Assinatura": 2,
+   "Lead duplicado": 1,
+   "Fechou com Concorrente": 1
+  }
+ },
+ "meta_dias_mediana": {
+  "ate_qualificar": 4.125445,
+  "ate_vender": 10.923149618055556,
+  "n_vendas": 1
+ }
+}

@@ -40,8 +40,9 @@ node scripts/fca-ler.mjs  <atual fim>
 | `fca-meta.mjs` | `dados/fca/AF/meta.json`: campanha, conjunto, anúncio (janelas, 3 e 14 dias), breakdowns, série diária, log de mudanças |
 | `fca-ler.mjs` | Cascata no terminal: conta, campanha, conjunto, anúncio em 3/7/14 dias e mudanças. O evento de lead vem de `META_LEAD_ACTION` no `.env` |
 
-Sem CRM ligado, a análise fica em CPL e isso entra como ressalva. Quando o CRM chegar, criar `scripts/fca-crm.mjs`
-(somente leitura) gravando `dados/fca/AF/crm.json`. Pergunta que os scripts não respondem: script novo
+Com o CRM ligado, rodar em seguida (mesmas datas) `node scripts/fca-crm.mjs <ai> <af> <ci> <cf>`, que grava
+`dados/fca/AF/crm.json` (qualificados por campanha, por anúncio em 3/7/14 dias, série diária, cobertura de UTM), e
+`node scripts/fca-tabelas.mjs AF`, que grava `tabelas.json` (grupos de campanha, série semanal, custo por qualificado por anúncio). Pergunta que os scripts não respondem: script novo
 `scripts/fca-<tema>.mjs`, somente leitura, gravando em `dados/fca/AF/`. Nunca gravar dado pessoal de lead.
 
 ## 3. Análise

@@ -1,0 +1,1398 @@
+{
+ "janelas": {
+  "curr": [
+   "2026-11-01",
+   "2026-12-12"
+  ],
+  "prev": [
+   "2026-09-20",
+   "2026-10-31"
+  ],
+  "d3": [
+   "2026-12-10",
+   "2026-12-12"
+  ],
+  "d7": [
+   "2026-12-06",
+   "2026-12-12"
+  ],
+  "d14": [
+   "2026-11-29",
+   "2026-12-12"
+  ]
+ },
+ "por_janela": {
+  "curr": {
+   "lead": 211,
+   "qualificado": 29,
+   "demo": 13,
+   "trial": 12,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 65,
+   "fora_perfil": 9
+  },
+  "prev": {
+   "lead": 49,
+   "qualificado": 7,
+   "demo": 6,
+   "trial": 5,
+   "negociacao": 3,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 40,
+   "fora_perfil": 5
+  },
+  "d3": {
+   "lead": 13,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "d7": {
+   "lead": 41,
+   "qualificado": 4,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 3,
+   "fora_perfil": 0
+  },
+  "d14": {
+   "lead": 66,
+   "qualificado": 7,
+   "demo": 2,
+   "trial": 2,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 6,
+   "fora_perfil": 1
+  }
+ },
+ "campanha": {
+  "(sem UTM Campaign)": {
+   "curr": {
+    "lead": 11,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 3,
+    "fora_perfil": 1
+   },
+   "prev": {
+    "lead": 2,
+    "qualificado": 1,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d3": {
+    "lead": 7,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d7": {
+    "lead": 8,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "fora_perfil": 0
+   },
+   "d14": {
+    "lead": 10,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 3,
+    "fora_perfil": 1
+   }
+  },
+  "[CAD] - [GDASH] - [CBO] - [Forms] - Teste de Criativos": {
+   "curr": {
+    "lead": 5,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 2,
+    "fora_perfil": 0
+   },
+   "d3": {
+    "lead": 1,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d7": {
+    "lead": 3,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "fora_perfil": 0
+   },
+   "d14": {
+    "lead": 4,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "fora_perfil": 0
+   }
+  },
+  "01-br-leads-gestao-energia-forms": {
+   "curr": {
+    "lead": 92,
+    "qualificado": 20,
+    "demo": 9,
+    "trial": 9,
+    "negociacao": 1,
+    "contrato": 1,
+    "venda": 1,
+    "perdido": 11,
+    "fora_perfil": 1
+   },
+   "d3": {
+    "lead": 5,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d7": {
+    "lead": 29,
+    "qualificado": 4,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "fora_perfil": 0
+   },
+   "d14": {
+    "lead": 51,
+    "qualificado": 7,
+    "demo": 2,
+    "trial": 2,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 2,
+    "fora_perfil": 0
+   }
+  },
+  "02-br-leads-black-2026-forms": {
+   "curr": {
+    "lead": 22,
+    "qualificado": 6,
+    "demo": 2,
+    "trial": 1,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 9,
+    "fora_perfil": 0
+   },
+   "d7": {
+    "lead": 1,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d14": {
+    "lead": 1,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   }
+  },
+  "Agente de IA - Meta": {
+   "curr": {
+    "lead": 36,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 13,
+    "fora_perfil": 3
+   },
+   "prev": {
+    "lead": 7,
+    "qualificado": 1,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 1,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 6,
+    "fora_perfil": 0
+   }
+  },
+  "trial-search": {
+   "curr": {
+    "lead": 1,
+    "qualificado": 1,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   }
+  },
+  "Black Friday 2026": {
+   "curr": {
+    "lead": 37,
+    "qualificado": 1,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 23,
+    "fora_perfil": 3
+   }
+  },
+  "[GDASH] - Energia Solar": {
+   "curr": {
+    "lead": 1,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   }
+  },
+  "120247282366470139": {
+   "curr": {
+    "lead": 1,
+    "qualificado": 1,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "fora_perfil": 0
+   }
+  },
+  "[Look a Like Signup (-) Pagantes] Brasil (Mkt)": {
+   "curr": {
+    "lead": 5,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 3,
+    "fora_perfil": 1
+   },
+   "prev": {
+    "lead": 38,
+    "qualificado": 4,
+    "demo": 3,
+    "trial": 2,
+    "negociacao": 1,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 33,
+    "fora_perfil": 5
+   }
+  },
+  "leadsexposolar": {
+   "prev": {
+    "lead": 1,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   }
+  },
+  "{{campaign.name}}": {
+   "prev": {
+    "lead": 1,
+    "qualificado": 1,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 1,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "fora_perfil": 0
+   }
+  }
+ },
+ "campanha_funil": {
+  "(sem UTM Campaign)": {
+   "curr:Funil Inbound (Solar)": 11,
+   "prev:Funil Inbound (Solar)": 1,
+   "prev:Deals (Solar)": 1
+  },
+  "[CAD] - [GDASH] - [CBO] - [Forms] - Teste de Criativos": {
+   "curr:Funil Inbound (Solar)": 4,
+   "curr:Eventos": 1
+  },
+  "01-br-leads-gestao-energia-forms": {
+   "curr:Funil Inbound (Solar)": 72,
+   "curr:Deals (Solar)": 18,
+   "curr:Ganho": 1,
+   "curr:Eventos": 1
+  },
+  "02-br-leads-black-2026-forms": {
+   "curr:Funil Inbound (Solar)": 16,
+   "curr:Deals (Solar)": 6
+  },
+  "Agente de IA - Meta": {
+   "curr:Funil Inbound (Solar)": 36,
+   "prev:Deals (Solar)": 1,
+   "prev:Funil Inbound (Solar)": 6
+  },
+  "trial-search": {
+   "curr:Deals (Solar)": 1
+  },
+  "Black Friday 2026": {
+   "curr:Eventos": 34,
+   "curr:Funil Inbound (Solar)": 2,
+   "curr:Deals (Solar)": 1
+  },
+  "[GDASH] - Energia Solar": {
+   "curr:Eventos": 1
+  },
+  "120247282366470139": {
+   "curr:Deals (Solar)": 1
+  },
+  "[Look a Like Signup (-) Pagantes] Brasil (Mkt)": {
+   "curr:Funil Inbound (Solar)": 5,
+   "prev:Funil Inbound (Solar)": 34,
+   "prev:Deals (Solar)": 4
+  },
+  "leadsexposolar": {
+   "prev:Funil Inbound (Solar)": 1
+  },
+  "{{campaign.name}}": {
+   "prev:Deals (Solar)": 1
+  }
+ },
+ "anuncio": {
+  "(sem UTM Content)": {
+   "curr": {
+    "lead": 109,
+    "qualificado": 8,
+    "demo": 4,
+    "trial": 4,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 48,
+    "fora_perfil": 8
+   },
+   "prev": {
+    "lead": 43,
+    "qualificado": 6,
+    "demo": 5,
+    "trial": 4,
+    "negociacao": 2,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 35,
+    "fora_perfil": 3
+   },
+   "d3": {
+    "lead": 9,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d7": {
+    "lead": 12,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 2,
+    "fora_perfil": 0
+   },
+   "d14": {
+    "lead": 19,
+    "qualificado": 1,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 5,
+    "fora_perfil": 1
+   }
+  },
+  "12 - [ENERGIA] - [IMG] - [ANÔNIMO] - [AFIRMAÇÃO]": {
+   "curr": {
+    "lead": 4,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "fora_perfil": 0
+   },
+   "d3": {
+    "lead": 1,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d7": {
+    "lead": 3,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "fora_perfil": 0
+   },
+   "d14": {
+    "lead": 4,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "fora_perfil": 0
+   }
+  },
+  "08 - [GDASH] - [VID] - [ANÔNIMO] - [COMPARAÇÃO] - Carlos e Rafael": {
+   "curr": {
+    "lead": 74,
+    "qualificado": 14,
+    "demo": 5,
+    "trial": 5,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 10,
+    "fora_perfil": 1
+   },
+   "d3": {
+    "lead": 2,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d7": {
+    "lead": 23,
+    "qualificado": 4,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d14": {
+    "lead": 40,
+    "qualificado": 6,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   }
+  },
+  "14 - [GDASH] - [VID] - [ANÔNIMO] - [PERGUNTA] - Cobrança Errada": {
+   "curr": {
+    "lead": 3,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d3": {
+    "lead": 1,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d7": {
+    "lead": 3,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   },
+   "d14": {
+    "lead": 3,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   }
+  },
+  "Black 26 - Vídeo 1": {
+   "curr": {
+    "lead": 14,
+    "qualificado": 3,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 4,
+    "fora_perfil": 0
+   }
+  },
+  "anuncio-teste": {
+   "curr": {
+    "lead": 2,
+    "qualificado": 2,
+    "demo": 2,
+    "trial": 1,
+    "negociacao": 1,
+    "contrato": 1,
+    "venda": 1,
+    "perdido": 1,
+    "fora_perfil": 0
+   }
+  },
+  "Black 26 - Imagem": {
+   "curr": {
+    "lead": 1,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "fora_perfil": 0
+   }
+  },
+  "app-energia-solar": {
+   "curr": {
+    "lead": 1,
+    "qualificado": 1,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   }
+  },
+  "01-imagem-gestao-usinas-a": {
+   "curr": {
+    "lead": 2,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   }
+  },
+  "05-video-hyago-inadimplencia-a": {
+   "curr": {
+    "lead": 1,
+    "qualificado": 1,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   }
+  },
+  "Agende de IA": {
+   "prev": {
+    "lead": 1,
+    "qualificado": 1,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 1,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "fora_perfil": 0
+   }
+  },
+  "Vídeo: Entrevistas Intersolar SA 2026": {
+   "prev": {
+    "lead": 5,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 5,
+    "fora_perfil": 2
+   }
+  }
+ },
+ "diario": {
+  "2026-12-12": {
+   "lead": 5,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-12-11": {
+   "lead": 5,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-12-10": {
+   "lead": 3,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-12-09": {
+   "lead": 4,
+   "qualificado": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-12-08": {
+   "lead": 10,
+   "qualificado": 2,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-12-07": {
+   "lead": 8,
+   "qualificado": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 0
+  },
+  "2026-12-06": {
+   "lead": 6,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "fora_perfil": 0
+  },
+  "2026-12-05": {
+   "lead": 4,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "fora_perfil": 0
+  },
+  "2026-12-04": {
+   "lead": 3,
+   "qualificado": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-12-03": {
+   "lead": 4,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 1
+  },
+  "2026-12-02": {
+   "lead": 3,
+   "qualificado": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-12-01": {
+   "lead": 5,
+   "qualificado": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-11-29": {
+   "lead": 6,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-11-28": {
+   "lead": 3,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-11-27": {
+   "lead": 3,
+   "qualificado": 2,
+   "demo": 2,
+   "trial": 2,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 0
+  },
+  "2026-11-26": {
+   "lead": 9,
+   "qualificado": 7,
+   "demo": 3,
+   "trial": 3,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 2,
+   "fora_perfil": 0
+  },
+  "2026-11-25": {
+   "lead": 11,
+   "qualificado": 2,
+   "demo": 1,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 4,
+   "fora_perfil": 0
+  },
+  "2026-11-24": {
+   "lead": 16,
+   "qualificado": 3,
+   "demo": 3,
+   "trial": 3,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 5,
+   "fora_perfil": 3
+  },
+  "2026-11-23": {
+   "lead": 29,
+   "qualificado": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 12,
+   "fora_perfil": 0
+  },
+  "2026-11-22": {
+   "lead": 13,
+   "qualificado": 3,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 3,
+   "fora_perfil": 1
+  },
+  "2026-11-21": {
+   "lead": 3,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "fora_perfil": 0
+  },
+  "2026-11-20": {
+   "lead": 8,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "fora_perfil": 0
+  },
+  "2026-11-19": {
+   "lead": 1,
+   "qualificado": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-11-18": {
+   "lead": 4,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-11-16": {
+   "lead": 10,
+   "qualificado": 2,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 5,
+   "fora_perfil": 0
+  },
+  "2026-11-13": {
+   "lead": 29,
+   "qualificado": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 20,
+   "fora_perfil": 3
+  },
+  "2026-11-09": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-11-06": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 0
+  },
+  "2026-11-05": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 0
+  },
+  "2026-11-04": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 1
+  },
+  "2026-11-03": {
+   "lead": 2,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-10-30": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-10-29": {
+   "lead": 1,
+   "qualificado": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 1,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-10-28": {
+   "lead": 2,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-10-26": {
+   "lead": 2,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "fora_perfil": 0
+  },
+  "2026-10-22": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-10-21": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 0
+  },
+  "2026-10-20": {
+   "lead": 3,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 3,
+   "fora_perfil": 1
+  },
+  "2026-10-19": {
+   "lead": 2,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "fora_perfil": 0
+  },
+  "2026-10-16": {
+   "lead": 3,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 3,
+   "fora_perfil": 1
+  },
+  "2026-10-15": {
+   "lead": 2,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "fora_perfil": 0
+  },
+  "2026-10-14": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 0
+  },
+  "2026-10-13": {
+   "lead": 10,
+   "qualificado": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 8,
+   "fora_perfil": 1
+  },
+  "2026-10-09": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 0
+  },
+  "2026-10-08": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-10-07": {
+   "lead": 5,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 5,
+   "fora_perfil": 0
+  },
+  "2026-10-06": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 0
+  },
+  "2026-10-05": {
+   "lead": 2,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "fora_perfil": 0
+  },
+  "2026-10-01": {
+   "lead": 2,
+   "qualificado": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 1,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "fora_perfil": 1
+  },
+  "2026-09-28": {
+   "lead": 1,
+   "qualificado": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 0
+  },
+  "2026-09-25": {
+   "lead": 1,
+   "qualificado": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "fora_perfil": 0
+  },
+  "2026-09-24": {
+   "lead": 1,
+   "qualificado": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "fora_perfil": 0
+  },
+  "2026-09-22": {
+   "lead": 2,
+   "qualificado": 1,
+   "demo": 1,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "fora_perfil": 1
+  },
+  "2026-09-21": {
+   "lead": 3,
+   "qualificado": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 1,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 3,
+   "fora_perfil": 0
+  }
+ },
+ "cobertura": {
+  "curr": {
+   "negocios": 211,
+   "com_utm_campaign": 200,
+   "com_utm_content": 102
+  },
+  "prev": {
+   "negocios": 49,
+   "com_utm_campaign": 47,
+   "com_utm_content": 6
+  },
+  "d3": {
+   "negocios": 13,
+   "com_utm_campaign": 6,
+   "com_utm_content": 4
+  },
+  "d7": {
+   "negocios": 41,
+   "com_utm_campaign": 33,
+   "com_utm_content": 29
+  },
+  "d14": {
+   "negocios": 66,
+   "com_utm_campaign": 56,
+   "com_utm_content": 47
+  }
+ },
+ "perdas": {
+  "curr": {
+   "Lead duplicado": 6,
+   "Valor da Assinatura": 3,
+   "Numero errado": 12,
+   "Fora do Perfil de Compra": 9,
+   "Sem interesse": 5,
+   "Contato Sem Sucesso": 7,
+   "Acessou por engano": 13,
+   "Sem Contato": 2,
+   "Quer retornar no futuro": 1,
+   "Busca outra solução": 2,
+   "Fechou com Concorrente": 1,
+   "Bloqueou": 2,
+   "Plataforma própria": 1,
+   "Cliente final do integrador": 1
+  },
+  "prev": {
+   "Numero errado": 3,
+   "Busca outra solução": 3,
+   "Contato Sem Sucesso": 18,
+   "Fora do Perfil de Compra": 5,
+   "Sem interesse": 2,
+   "Quer retornar no futuro": 1,
+   "Sem Contato": 1,
+   "Bloqueou": 5,
+   "Sem Avanços na Negociação": 1,
+   "Sem Retorno Pós-proposta": 1
+  }
+ }
+}
