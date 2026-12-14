@@ -22,3 +22,10 @@ Análise de período longo (primeira em 14/12/2026, 01/11 a 12/12): `fca-meta.mj
 - Cuidado no JS: `+(a && b && undefined)` vira NaN e estraga a soma. Usar `+!!(...)`.
 - Parceria com a GDASH começou em 01/11/2026. Quando o João falar "desde o início da parceria", o período começa em 01/11 (não em junho). Comparação 01/11 a 13/12: 01 R$ 101 por qualificado, 35% da verba e 68% dos qualificados; 02 R$ 146; conta R$ 198. Arquivo `dados/crm/comparar-campanhas-2026-11-01-a-2026-12-13.json` e doc `docs/fca/2026-12-13-parceria/`.
 - O `crm-comparar-campanhas.mjs` grava por data de fim: ao rodar outro período com o mesmo fim, renomear o arquivo para não sobrescrever.
+
+## Tempo da entrada ao fechamento (14/12/2026)
+
+- O CRM grava a data de fechamento em `end_date` (preenchido em 739 de 739 ganhos e 4.092 de 4.093 perdidos). Não há histórico de fase, então só dá para medir entrada → qualificação (`Data de Qualificação`) e entrada → fechamento.
+- 289 ganhos (quase todos de "Outras") fecham no mesmo dia da entrada: negócio criado já fechado. Ficam fora da mediana.
+- Vendas fechadas em 2026: mediana 46 dias na conta toda; Meta Ads 64 dias (28 vendas, 75% até 103 dias); Google Ads 48. Histórico inteiro: Meta Ads 45 dias. O ciclo alongou: mediana 21 a 25 dias em 2025, 34 a 63 dias em 2026.
+- Regra prática: venda de lead do Meta Ads só é comparável depois de 60 a 90 dias da entrada. Leads de novembro viram venda em janeiro e fevereiro.
