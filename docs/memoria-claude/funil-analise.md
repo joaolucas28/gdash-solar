@@ -34,3 +34,4 @@ Análise de período longo (primeira em 14/12/2026, 01/11 a 12/12): `fca-meta.mj
 - Lead → Qualificado do Meta Ads por mês de entrada (sem o lote importado do agente de IA): jun/26 22%, jul 23%, ago 42%, set 21%, out 7%, nov 19%, dez 10% (dez ainda maturando). Nov melhorou contra set/out, não contra o histórico. Dentro da 01, nov chegou a 28%.
 - Venda do Meta Ads fechada por mês em 2026: 1 a 6 por mês até out, nov 0, dez 1 até 14/12. O buraco de nov/dez vem das safras de set e out, com só 6 e 3 qualificados.
 - Safra de nov: 22 qualificados, 1 venda, 17 abertos (7 em Trial, 10 parados em Qualificação BF). Conferir venda da safra de nov com 60 dias, fim de janeiro.
+- CPMQL do Meta Ads por mês de entrada (14/12/2026): jun R$193, jul 355, ago 165, set 324, out 1.603, nov 170, dez (1 a 14) 172. Nov 1 a 14 R$2.004 (1 qualificado, antes da 01); nov 15 a 30 R$83 (R$1.742 / 21). Dez inclui R$596 do GDASH Cast; sem ele R$117.

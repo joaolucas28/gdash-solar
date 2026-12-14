@@ -1,0 +1,269 @@
+{
+ "periodo": {
+  "INI": "2026-12-01",
+  "FIM": "2026-12-14"
+ },
+ "negocios_crm_total": 6987,
+ "negocios_no_periodo": 212,
+ "por_origem": {
+  "Outras": {
+   "lead": 110,
+   "qualificado": 13,
+   "em_deals": 13,
+   "demo": 8,
+   "trial": 5,
+   "negociacao": 2,
+   "contrato": 2,
+   "venda": 1,
+   "perdido": 8,
+   "aberto": 101,
+   "receita": 2800
+  },
+  "Total CRM": {
+   "lead": 212,
+   "qualificado": 27,
+   "em_deals": 26,
+   "demo": 14,
+   "trial": 11,
+   "negociacao": 4,
+   "contrato": 4,
+   "venda": 3,
+   "perdido": 23,
+   "aberto": 186,
+   "receita": 4467
+  },
+  "Google Ads": {
+   "lead": 29,
+   "qualificado": 3,
+   "em_deals": 3,
+   "demo": 2,
+   "trial": 2,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 9,
+   "aberto": 19,
+   "receita": 1400
+  },
+  "Meta Ads": {
+   "lead": 73,
+   "qualificado": 11,
+   "em_deals": 10,
+   "demo": 4,
+   "trial": 4,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 6,
+   "aberto": 66,
+   "receita": 267
+  }
+ },
+ "meta_por_mes": {
+  "2026-12": {
+   "lead": 73,
+   "qualificado": 11,
+   "em_deals": 10,
+   "demo": 4,
+   "trial": 4,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 6,
+   "aberto": 66,
+   "receita": 267
+  }
+ },
+ "gasto_por_mes": {
+  "2026-12": {
+   "gasto": 1886.0100000000002,
+   "leads_meta": 122
+  }
+ },
+ "meta_por_campanha": {
+  "01-br-leads-gestao-energia-forms": {
+   "lead": 63,
+   "qualificado": 10,
+   "em_deals": 9,
+   "demo": 3,
+   "trial": 3,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "aberto": 61,
+   "receita": 0
+  },
+  "(sem UTM Campaign)": {
+   "lead": 3,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 2,
+   "aberto": 1,
+   "receita": 0
+  },
+  "[CAD] - [GDASH] - [CBO] - [Forms] - Teste de Criativos": {
+   "lead": 4,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "aberto": 3,
+   "receita": 0
+  },
+  "02-br-leads-black-2026-forms": {
+   "lead": 1,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 1,
+   "receita": 0
+  },
+  "120220397797950139": {
+   "lead": 2,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 1,
+   "aberto": 0,
+   "receita": 267
+  }
+ },
+ "gasto_por_campanha": {
+  "01-br-leads-gestao-energia-forms": {
+   "gasto": 1087.19,
+   "leads_meta": 115
+  },
+  "[CAD] - [CONTROLE] - [GDASH] - [CBO] - GDASH Cast Thiago Bao": {
+   "gasto": 596.19,
+   "leads_meta": 1
+  },
+  "[CAD] - [GDASH] - [CBO] - [Forms] - Teste de Criativos": {
+   "gasto": 202.63,
+   "leads_meta": 6
+  }
+ },
+ "meta_por_anuncio": {
+  "14 - [GDASH] - [VID] - [ANÔNIMO] - [PERGUNTA] - Cobrança Errada": {
+   "lead": 15,
+   "qualificado": 3,
+   "em_deals": 3,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 15,
+   "receita": 0
+  },
+  "(sem UTM Content)": {
+   "lead": 13,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 5,
+   "aberto": 8,
+   "receita": 0
+  },
+  "08 - [GDASH] - [VID] - [ANÔNIMO] - [COMPARAÇÃO] - Carlos e Rafael": {
+   "lead": 40,
+   "qualificado": 6,
+   "em_deals": 5,
+   "demo": 2,
+   "trial": 2,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 40,
+   "receita": 0
+  },
+  "12 - [ENERGIA] - [IMG] - [ANÔNIMO] - [AFIRMAÇÃO]": {
+   "lead": 4,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 1,
+   "aberto": 3,
+   "receita": 0
+  },
+  "120225379688600139": {
+   "lead": 1,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 1,
+   "trial": 1,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 0,
+   "aberto": 0,
+   "receita": 267
+  }
+ },
+ "meta_por_tipo": {
+  "Leads (formulários de gestão de energia e lookalike)": {
+   "lead": 73,
+   "qualificado": 11,
+   "em_deals": 10,
+   "demo": 4,
+   "trial": 4,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 6,
+   "aberto": 66,
+   "receita": 267
+  }
+ },
+ "meta_onde_parou": {
+  "Aberto em Deals (Solar) > Qualificação (BF)": 6,
+  "Aberto em Funil Inbound (Solar) > Nutrição (MF)": 4,
+  "Aberto em Funil Inbound (Solar) > Aberto (TF)": 13,
+  "Aberto em Funil Inbound (Solar) > Descoberta (TF)": 32,
+  "Aberto em Funil Inbound (Solar) > Conexão (MF)": 8,
+  "Aberto em Deals (Solar) > Trial": 3,
+  "Perdido em Funil Inbound (Solar) > Descoberta (TF)": 4,
+  "Perdido em Funil Inbound (Solar) > Aberto (TF)": 2
+ },
+ "meta_motivos_perda": {
+  "antes de qualificar": {
+   "Lead duplicado": 2,
+   "Valor da Assinatura": 1,
+   "Numero errado": 2,
+   "Fora do Perfil de Compra": 1
+  }
+ },
+ "meta_dias_mediana": {
+  "ate_qualificar": 6.119128680555556,
+  "ate_vender": 7.0604266782407406,
+  "n_vendas": 1
+ }
+}
