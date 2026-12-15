@@ -192,6 +192,7 @@ Print, CSV ou digitado no chat: qualquer formato serve.
 | Funil de uma campanha ("funil da campanha X") | `node scripts/crm-funil-campanha.mjs "<nome exato>" [início] [fim]`: tabela da impressão até a venda, onde estão os leads e motivos de perda. Topo = leads do Gerenciador de Anúncios (formulário + LP). Sem quebra por anúncio, a não ser que peçam |
 | Comparar uma campanha com as outras da conta | `node scripts/crm-comparar-campanhas.mjs "<campanha foco>" [início] [fim]`: mídia + funil do CRM até a venda por campanha, `Público Alvo?`, motivos de perda e leads por mês. Separar captação de demo, produto, oferta e evento |
 | Tempo da entrada do lead até o fechamento | `node scripts/crm-tempo-fechamento.mjs [início] [fim]` (filtra pela data de fechamento): ganhos e perdidos por origem, faixas de dias e trimestre. Fechamento = `end_date` |
+| Funil por safra (mês de entrada do lead) | `node scripts/crm-safras.mjs [início] [fim]`: Meta Ads por mês de entrada, do negócio no CRM à venda, custo por etapa, vendas em 30/60/90 dias, tempo até qualificar e até vender, motivos de perda e qualificados abertos por fase. Sem o lote do Agente de IA de 23 e 24/11 |
 | Funil do Meta Ads (conta toda, por mês ou por campanha) | `node scripts/crm-funil-meta.mjs [início] [fim]` |
 | Tabela de dados | CSV |
 | Leitura rápida no chat | FCA no formato padrão da seção 3, sem preâmbulo |

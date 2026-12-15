@@ -1,0 +1,260 @@
+[
+ {
+  "arquivo": "1_cpmql_mes.png",
+  "tipo": "barras",
+  "formato": "reais",
+  "titulo": "Novembro e dezembro têm o menor custo por qualificado desde agosto",
+  "subtitulo": "Meta Ads, por mês de entrada do lead. Gasto do mês ÷ qualificados do CRM. Dezembro até 14/12. Meta ainda não definida",
+  "x": [
+   "jan",
+   "fev",
+   "mar",
+   "abr",
+   "mai",
+   "jun",
+   "jul",
+   "ago",
+   "set",
+   "out",
+   "nov",
+   "dez"
+  ],
+  "destaques": [
+   "nov",
+   "dez"
+  ],
+  "series": [
+   {
+    "nome": "Custo por qualificado",
+    "valores": [
+     41,
+     393,
+     384,
+     282,
+     113,
+     193,
+     355,
+     165,
+     324,
+     1603,
+     170,
+     175
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "2_custo_negocio_crm.png",
+  "tipo": "linha",
+  "formato": "reais",
+  "titulo": "O negócio no CRM voltou ao custo mais baixo do ano em novembro e dezembro",
+  "subtitulo": "Meta Ads, gasto do mês ÷ negócios criados no CRM no mês (sem o lote do Agente de IA)",
+  "x": [
+   "jan",
+   "fev",
+   "mar",
+   "abr",
+   "mai",
+   "jun",
+   "jul",
+   "ago",
+   "set",
+   "out",
+   "nov",
+   "dez"
+  ],
+  "series": [
+   {
+    "nome": "Custo por negócio no CRM",
+    "valores": [
+     30,
+     96,
+     54,
+     66,
+     50,
+     43,
+     82,
+     69,
+     69,
+     117,
+     33,
+     26
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "3_taxas_funil.png",
+  "tipo": "linha",
+  "formato": "pct",
+  "titulo": "Em novembro e dezembro, menos qualificados chegam à demo",
+  "subtitulo": "Meta Ads, por mês de entrada do lead. Qualificado → Demo = chegou à fase Demo ou além no Deals (Solar)",
+  "x": [
+   "jan",
+   "fev",
+   "mar",
+   "abr",
+   "mai",
+   "jun",
+   "jul",
+   "ago",
+   "set",
+   "out",
+   "nov",
+   "dez"
+  ],
+  "series": [
+   {
+    "nome": "Lead → Qualificado",
+    "valores": [
+     74,
+     24,
+     14,
+     24,
+     44,
+     22,
+     23,
+     42,
+     21,
+     7,
+     19,
+     15
+    ]
+   },
+   {
+    "nome": "Qualificado → Demo",
+    "valores": [
+     27,
+     64,
+     78,
+     88,
+     64,
+     62,
+     100,
+     90,
+     83,
+     100,
+     50,
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "4_vendas_por_tempo.png",
+  "tipo": "barras",
+  "formato": "pct",
+  "titulo": "Com 60 dias de vida, uma safra já fechou 2 de cada 3 vendas dela",
+  "subtitulo": "Safras de fevereiro a agosto de 2026 (18 vendas). Parte das vendas que já tinha saído em cada idade da safra",
+  "x": [
+   "até 30 dias",
+   "até 60 dias",
+   "até 90 dias",
+   "total até hoje"
+  ],
+  "series": [
+   {
+    "nome": "% das vendas da safra",
+    "valores": [
+     33,
+     67,
+     89,
+     100
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "5_tempo_ate_venda.png",
+  "tipo": "barras",
+  "formato": "num",
+  "titulo": "A maioria das vendas do Meta Ads fecha entre 1 e 3 meses depois da entrada do lead",
+  "subtitulo": "29 vendas do Meta Ads fechadas em 2026, por dias entre a entrada do lead e o fechamento (sem vendas no mesmo dia)",
+  "x": [
+   "até 30",
+   "31 a 60",
+   "61 a 90",
+   "91 a 180",
+   "mais de 180"
+  ],
+  "series": [
+   {
+    "nome": "Vendas",
+    "valores": [
+     6,
+     9,
+     7,
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "6_vendas_mes_fechamento.png",
+  "tipo": "barras",
+  "formato": "num",
+  "titulo": "Novembro ficou sem venda do Meta Ads: setembro e outubro qualificaram pouco",
+  "subtitulo": "Vendas do Meta Ads por mês de fechamento, de qualquer safra (sem vendas no mesmo dia). Dezembro até 14/12",
+  "x": [
+   "jan",
+   "fev",
+   "mar",
+   "abr",
+   "mai",
+   "jun",
+   "jul",
+   "ago",
+   "set",
+   "out",
+   "nov",
+   "dez"
+  ],
+  "destaques": [
+   "nov"
+  ],
+  "series": [
+   {
+    "nome": "Vendas",
+    "valores": [
+     2,
+     3,
+     6,
+     4,
+     3,
+     1,
+     2,
+     2,
+     3,
+     1,
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "7_safra_novembro.png",
+  "tipo": "barras_h",
+  "formato": "num",
+  "titulo": "10 dos 22 qualificados de novembro ainda não fizeram demo",
+  "subtitulo": "Onde estão hoje os qualificados do Meta Ads que entraram em novembro",
+  "x": [
+   "Parados em Qualificação (BF)",
+   "Em Trial",
+   "Perdidos",
+   "Venda"
+  ],
+  "series": [
+   {
+    "nome": "Qualificados",
+    "valores": [
+     10,
+     7,
+     4,
+     1
+    ]
+   }
+  ]
+ }
+]

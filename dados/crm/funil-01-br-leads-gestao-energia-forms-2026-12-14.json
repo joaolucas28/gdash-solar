@@ -1,0 +1,98 @@
+{
+ "campanha": "01-br-leads-gestao-energia-forms",
+ "periodo": {
+  "INI": "2026-11-01",
+  "FIM": "2026-12-14"
+ },
+ "meta": {
+  "gasto": 2055.32,
+  "impressoes": 50352,
+  "alcance": 18739,
+  "frequencia": 2.687016,
+  "cliques": 579,
+  "leads_gerenciador": 127,
+  "leads_formulario": 127,
+  "leads_lp": 0,
+  "conversas_whatsapp": 80
+ },
+ "crm": {
+  "crm": 110,
+  "qualificados": 23,
+  "demo": 10,
+  "trial": 10,
+  "negociacao": 1,
+  "contrato": 1,
+  "venda": 1
+ },
+ "receita": 213.6,
+ "onde_estao": [
+  [
+   "Aberto · Funil Inbound (Solar) > Descoberta (TF)",
+   50
+  ],
+  [
+   "Aberto · Funil Inbound (Solar) > Aberto (TF)",
+   15
+  ],
+  [
+   "Aberto · Deals (Solar) > Qualificação (BF)",
+   12
+  ],
+  [
+   "Aberto · Deals (Solar) > Trial",
+   8
+  ],
+  [
+   "Aberto · Funil Inbound (Solar) > Conexão (MF)",
+   7
+  ],
+  [
+   "Perdido · Funil Inbound (Solar) > Descoberta (TF)",
+   6
+  ],
+  [
+   "Aberto · Funil Inbound (Solar) > Nutrição (MF)",
+   5
+  ],
+  [
+   "Perdido · Funil Inbound (Solar) > Aberto (TF)",
+   4
+  ],
+  [
+   "Perdido · Deals (Solar) > Trial",
+   1
+  ],
+  [
+   "Aberto · Eventos > Descoberta (TF)",
+   1
+  ]
+ ],
+ "motivos_perda": [
+  [
+   "Contato Sem Sucesso",
+   4
+  ],
+  [
+   "Valor da Assinatura",
+   2
+  ],
+  [
+   "Sem interesse",
+   2
+  ],
+  [
+   "Numero errado",
+   1
+  ],
+  [
+   "Lead duplicado",
+   1
+  ],
+  [
+   "Fora do Perfil de Compra",
+   1
+  ]
+ ],
+ "negocios_antes_do_inicio_excluidos": 6,
+ "qualificado_pelo_campo": 11
+}

@@ -1,0 +1,879 @@
+{
+ "periodo": {
+  "INI": "2026-01-01",
+  "FIM": "2026-12-14"
+ },
+ "fora_lote_agente_ia": 36,
+ "safras": {
+  "2026-01": {
+   "gasto": 2421.3399999999997,
+   "form_lp": 236,
+   "whatsapp": 4,
+   "lead": 80,
+   "qualificado": 59,
+   "em_deals": 20,
+   "demo": 16,
+   "trial": 13,
+   "negociacao": 7,
+   "contrato": 5,
+   "venda": 5,
+   "perdido": 40,
+   "aberto": 35,
+   "receita": 4429.0199999999995,
+   "qual_perdido": 30,
+   "qual_aberto": 24,
+   "venda_30d": 1,
+   "venda_60d": 2,
+   "venda_90d": 4,
+   "idade_media_dias": 333,
+   "dias_qualificar_mediana": 6,
+   "dias_venda_mediana": 66,
+   "perda_antes": [
+    [
+     "Fora do Perfil de Compra",
+     3
+    ],
+    [
+     "Quer retornar no futuro",
+     2
+    ],
+    [
+     "Sem interesse",
+     1
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Contato Sem Sucesso",
+     14
+    ],
+    [
+     "Sem interesse",
+     4
+    ],
+    [
+     "Saiu do setor",
+     2
+    ]
+   ],
+   "abertos_qualificados_por_fase": {
+    "Demo": 2,
+    "1º contato - apresentação": 10,
+    "Trial": 5,
+    "Descoberta (TF)": 7
+   }
+  },
+  "2026-02": {
+   "gasto": 4323.63,
+   "form_lp": 671,
+   "whatsapp": 7,
+   "lead": 45,
+   "qualificado": 11,
+   "em_deals": 9,
+   "demo": 7,
+   "trial": 5,
+   "negociacao": 5,
+   "contrato": 5,
+   "venda": 5,
+   "perdido": 31,
+   "aberto": 9,
+   "receita": 2908.74,
+   "qual_perdido": 6,
+   "qual_aberto": 0,
+   "venda_30d": 2,
+   "venda_60d": 3,
+   "venda_90d": 4,
+   "idade_media_dias": 302,
+   "dias_qualificar_mediana": 6,
+   "dias_venda_mediana": 31,
+   "perda_antes": [
+    [
+     "Contato Sem Sucesso",
+     8
+    ],
+    [
+     "Sem interesse",
+     4
+    ],
+    [
+     "Lead duplicado",
+     3
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Contato Sem Sucesso",
+     2
+    ],
+    [
+     "Lead Não Qualificado",
+     1
+    ],
+    [
+     "Quer retornar no futuro",
+     1
+    ]
+   ],
+   "abertos_qualificados_por_fase": {}
+  },
+  "2026-03": {
+   "gasto": 3455.63,
+   "form_lp": 136,
+   "whatsapp": 5,
+   "lead": 64,
+   "qualificado": 9,
+   "em_deals": 8,
+   "demo": 7,
+   "trial": 5,
+   "negociacao": 4,
+   "contrato": 4,
+   "venda": 3,
+   "perdido": 37,
+   "aberto": 24,
+   "receita": 3445.44,
+   "qual_perdido": 5,
+   "qual_aberto": 1,
+   "venda_30d": 1,
+   "venda_60d": 2,
+   "venda_90d": 2,
+   "idade_media_dias": 274,
+   "dias_qualificar_mediana": 8,
+   "dias_venda_mediana": 36,
+   "perda_antes": [
+    [
+     "Contato Sem Sucesso",
+     10
+    ],
+    [
+     "Quer retornar no futuro",
+     6
+    ],
+    [
+     "Numero errado",
+     4
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Contato Sem Sucesso",
+     2
+    ],
+    [
+     "Sem Retorno Pós-proposta",
+     1
+    ],
+    [
+     "Saiu do setor",
+     1
+    ]
+   ],
+   "abertos_qualificados_por_fase": {
+    "Demo": 1
+   }
+  },
+  "2026-04": {
+   "gasto": 2258.8199999999997,
+   "form_lp": 314,
+   "whatsapp": 0,
+   "lead": 34,
+   "qualificado": 8,
+   "em_deals": 7,
+   "demo": 7,
+   "trial": 5,
+   "negociacao": 4,
+   "contrato": 2,
+   "venda": 2,
+   "perdido": 24,
+   "aberto": 8,
+   "receita": 4047.9,
+   "qual_perdido": 4,
+   "qual_aberto": 2,
+   "venda_30d": 0,
+   "venda_60d": 2,
+   "venda_90d": 2,
+   "idade_media_dias": 243,
+   "dias_qualificar_mediana": 11,
+   "dias_venda_mediana": 45,
+   "perda_antes": [
+    [
+     "Contato Sem Sucesso",
+     8
+    ],
+    [
+     "Fora do Perfil de Compra",
+     4
+    ],
+    [
+     "Quer uma comercializadora de creditos",
+     4
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Sem Retorno Pós-proposta",
+     1
+    ],
+    [
+     "Preferiu seguir com desenvolvimento próprio",
+     1
+    ],
+    [
+     "Sem Avanços na Negociação",
+     1
+    ]
+   ],
+   "abertos_qualificados_por_fase": {
+    "Demo": 1,
+    "Negociação": 1
+   }
+  },
+  "2026-05": {
+   "gasto": 1247.13,
+   "form_lp": 49,
+   "whatsapp": 1,
+   "lead": 25,
+   "qualificado": 11,
+   "em_deals": 9,
+   "demo": 7,
+   "trial": 6,
+   "negociacao": 1,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 19,
+   "aberto": 6,
+   "receita": 0,
+   "qual_perdido": 8,
+   "qual_aberto": 3,
+   "venda_30d": 0,
+   "venda_60d": 0,
+   "venda_90d": 0,
+   "idade_media_dias": 213,
+   "dias_qualificar_mediana": 5,
+   "dias_venda_mediana": null,
+   "perda_antes": [
+    [
+     "Quer retornar no futuro",
+     3
+    ],
+    [
+     "Contato Sem Sucesso",
+     2
+    ],
+    [
+     "Fora do Perfil de Compra",
+     2
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Valor da Assinatura",
+     2
+    ],
+    [
+     "Contato Sem Sucesso",
+     2
+    ],
+    [
+     "Sem Avanços na Negociação",
+     2
+    ]
+   ],
+   "abertos_qualificados_por_fase": {
+    "Negociação": 1,
+    "1º contato - apresentação": 1,
+    "Trial": 1
+   }
+  },
+  "2026-06": {
+   "gasto": 2515.18,
+   "form_lp": 308,
+   "whatsapp": 7,
+   "lead": 59,
+   "qualificado": 13,
+   "em_deals": 13,
+   "demo": 8,
+   "trial": 6,
+   "negociacao": 4,
+   "contrato": 3,
+   "venda": 2,
+   "perdido": 56,
+   "aberto": 1,
+   "receita": 4525.37,
+   "qual_perdido": 11,
+   "qual_aberto": 0,
+   "venda_30d": 0,
+   "venda_60d": 0,
+   "venda_90d": 2,
+   "idade_media_dias": 182,
+   "dias_qualificar_mediana": 2,
+   "dias_venda_mediana": 87,
+   "perda_antes": [
+    [
+     "Fora do Perfil de Compra",
+     18
+    ],
+    [
+     "Contato Sem Sucesso",
+     15
+    ],
+    [
+     "Quer retornar no futuro",
+     5
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Fechou com Concorrente",
+     2
+    ],
+    [
+     "Sem Avanços na Negociação",
+     2
+    ],
+    [
+     "Contato Sem Sucesso",
+     2
+    ]
+   ],
+   "abertos_qualificados_por_fase": {}
+  },
+  "2026-07": {
+   "gasto": 1066.34,
+   "form_lp": 28,
+   "whatsapp": 0,
+   "lead": 13,
+   "qualificado": 3,
+   "em_deals": 3,
+   "demo": 3,
+   "trial": 2,
+   "negociacao": 2,
+   "contrato": 2,
+   "venda": 2,
+   "perdido": 11,
+   "aberto": 0,
+   "receita": 6450.43,
+   "qual_perdido": 1,
+   "qual_aberto": 0,
+   "venda_30d": 0,
+   "venda_60d": 1,
+   "venda_90d": 2,
+   "idade_media_dias": 152,
+   "dias_qualificar_mediana": 1,
+   "dias_venda_mediana": 66,
+   "perda_antes": [
+    [
+     "Contato Sem Sucesso",
+     4
+    ],
+    [
+     "Fora do Perfil de Compra",
+     2
+    ],
+    [
+     "Quer retornar no futuro",
+     2
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Sem Retorno Pós-proposta",
+     1
+    ]
+   ],
+   "abertos_qualificados_por_fase": {}
+  },
+  "2026-08": {
+   "gasto": 1651.3200000000002,
+   "form_lp": 34,
+   "whatsapp": 6,
+   "lead": 24,
+   "qualificado": 10,
+   "em_deals": 10,
+   "demo": 9,
+   "trial": 9,
+   "negociacao": 8,
+   "contrato": 5,
+   "venda": 4,
+   "perdido": 18,
+   "aberto": 2,
+   "receita": 6228.8,
+   "qual_perdido": 5,
+   "qual_aberto": 1,
+   "venda_30d": 3,
+   "venda_60d": 4,
+   "venda_90d": 4,
+   "idade_media_dias": 121,
+   "dias_qualificar_mediana": 3,
+   "dias_venda_mediana": 0,
+   "perda_antes": [
+    [
+     "Contato Sem Sucesso",
+     6
+    ],
+    [
+     "Fora do Perfil de Compra",
+     2
+    ],
+    [
+     "Numero errado",
+     2
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Sem Avanços na Negociação",
+     2
+    ],
+    [
+     "Quer retornar no futuro",
+     1
+    ],
+    [
+     "Sem interesse",
+     1
+    ]
+   ],
+   "abertos_qualificados_por_fase": {
+    "Trial": 1
+   }
+  },
+  "2026-09": {
+   "gasto": 1943.41,
+   "form_lp": 83,
+   "whatsapp": 2,
+   "lead": 28,
+   "qualificado": 6,
+   "em_deals": 6,
+   "demo": 5,
+   "trial": 2,
+   "negociacao": 1,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 26,
+   "aberto": 2,
+   "receita": 0,
+   "qual_perdido": 5,
+   "qual_aberto": 1,
+   "venda_30d": 0,
+   "venda_60d": 0,
+   "venda_90d": 0,
+   "idade_media_dias": 90,
+   "dias_qualificar_mediana": 7,
+   "dias_venda_mediana": null,
+   "perda_antes": [
+    [
+     "Contato Sem Sucesso",
+     14
+    ],
+    [
+     "Sem interesse",
+     2
+    ],
+    [
+     "Numero errado",
+     1
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Contato Sem Sucesso",
+     1
+    ],
+    [
+     "Fora do Perfil de Compra",
+     1
+    ],
+    [
+     "Sem Retorno Pós-proposta",
+     1
+    ]
+   ],
+   "abertos_qualificados_por_fase": {
+    "Trial": 1
+   }
+  },
+  "2026-10": {
+   "gasto": 4808.120000000001,
+   "form_lp": 188,
+   "whatsapp": 6,
+   "lead": 41,
+   "qualificado": 3,
+   "em_deals": 3,
+   "demo": 3,
+   "trial": 3,
+   "negociacao": 2,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 33,
+   "aberto": 8,
+   "receita": 0,
+   "qual_perdido": 1,
+   "qual_aberto": 2,
+   "venda_30d": 0,
+   "venda_60d": 0,
+   "venda_90d": 0,
+   "idade_media_dias": 60,
+   "dias_qualificar_mediana": 1,
+   "dias_venda_mediana": null,
+   "perda_antes": [
+    [
+     "Contato Sem Sucesso",
+     14
+    ],
+    [
+     "Bloqueou",
+     5
+    ],
+    [
+     "Fora do Perfil de Compra",
+     4
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Sem Avanços na Negociação",
+     1
+    ]
+   ],
+   "abertos_qualificados_por_fase": {
+    "Negociação": 1,
+    "Trial": 1
+   }
+  },
+  "2026-11": {
+   "gasto": 3746.24,
+   "form_lp": 215,
+   "whatsapp": 64,
+   "lead": 115,
+   "qualificado": 22,
+   "em_deals": 22,
+   "demo": 11,
+   "trial": 10,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 46,
+   "aberto": 68,
+   "receita": 213.6,
+   "qual_perdido": 4,
+   "qual_aberto": 17,
+   "venda_30d": 1,
+   "venda_60d": 1,
+   "venda_90d": 1,
+   "idade_media_dias": 29,
+   "dias_qualificar_mediana": 4,
+   "dias_venda_mediana": 11,
+   "perda_antes": [
+    [
+     "Numero errado",
+     8
+    ],
+    [
+     "Acessou por engano",
+     8
+    ],
+    [
+     "Contato Sem Sucesso",
+     7
+    ]
+   ],
+   "perda_depois": [
+    [
+     "Valor da Assinatura",
+     2
+    ],
+    [
+     "Lead duplicado",
+     1
+    ],
+    [
+     "Fechou com Concorrente",
+     1
+    ]
+   ],
+   "abertos_qualificados_por_fase": {
+    "Trial": 7,
+    "Qualificação (BF)": 10
+   }
+  },
+  "2026-12": {
+   "gasto": 1919.56,
+   "form_lp": 75,
+   "whatsapp": 50,
+   "lead": 75,
+   "qualificado": 11,
+   "em_deals": 10,
+   "demo": 4,
+   "trial": 4,
+   "negociacao": 1,
+   "contrato": 1,
+   "venda": 1,
+   "perdido": 6,
+   "aberto": 68,
+   "receita": 267,
+   "qual_perdido": 0,
+   "qual_aberto": 10,
+   "venda_30d": 1,
+   "venda_60d": 1,
+   "venda_90d": 1,
+   "idade_media_dias": -1,
+   "dias_qualificar_mediana": 6,
+   "dias_venda_mediana": 7,
+   "perda_antes": [
+    [
+     "Lead duplicado",
+     2
+    ],
+    [
+     "Numero errado",
+     2
+    ],
+    [
+     "Valor da Assinatura",
+     1
+    ]
+   ],
+   "perda_depois": [],
+   "abertos_qualificados_por_fase": {
+    "Qualificação (BF)": 6,
+    "Nutrição (MF)": 1,
+    "Trial": 3
+   }
+  }
+ },
+ "vendas_meta_por_mes_de_fechamento": {
+  "2026-01": {
+   "vendas": 2,
+   "p25": 41,
+   "mediana": 196,
+   "p75": 196
+  },
+  "2026-02": {
+   "vendas": 3,
+   "p25": 30,
+   "mediana": 34,
+   "p75": 45
+  },
+  "2026-03": {
+   "vendas": 6,
+   "p25": 26,
+   "mediana": 66,
+   "p75": 80
+  },
+  "2026-04": {
+   "vendas": 4,
+   "p25": 36,
+   "mediana": 64,
+   "p75": 86
+  },
+  "2026-05": {
+   "vendas": 3,
+   "p25": 35,
+   "mediana": 45,
+   "p75": 103
+  },
+  "2026-06": {
+   "vendas": 1,
+   "p25": 305,
+   "mediana": 305,
+   "p75": 305
+  },
+  "2026-07": {
+   "vendas": 2,
+   "p25": 119,
+   "mediana": 343,
+   "p75": 343
+  },
+  "2026-08": {
+   "vendas": 2,
+   "p25": 56,
+   "mediana": 64,
+   "p75": 64
+  },
+  "2026-09": {
+   "vendas": 3,
+   "p25": 37,
+   "mediana": 66,
+   "p75": 87
+  },
+  "2026-10": {
+   "vendas": 1,
+   "p25": 226,
+   "mediana": 226,
+   "p75": 226
+  },
+  "2026-12": {
+   "vendas": 2,
+   "p25": 7,
+   "mediana": 11,
+   "p75": 11
+  }
+ },
+ "conta_por_mes": {
+  "2026-12": {
+   "negocios": 214,
+   "qualificado": 27,
+   "venda": 3,
+   "venda_Meta Ads": 1,
+   "neg_Meta Ads": 75,
+   "venda_Outras": 1,
+   "neg_Outras": 110,
+   "venda_Google Ads": 1,
+   "neg_Google Ads": 29
+  },
+  "2026-11": {
+   "negocios": 403,
+   "qualificado": 63,
+   "venda": 9,
+   "venda_Outras": 7,
+   "neg_Outras": 173,
+   "venda_Google Ads": 1,
+   "neg_Google Ads": 79,
+   "venda_Meta Ads": 1,
+   "neg_Meta Ads": 151
+  },
+  "2026-10": {
+   "negocios": 268,
+   "qualificado": 42,
+   "venda": 6,
+   "venda_Outras": 5,
+   "neg_Outras": 144,
+   "venda_Meta Ads": 0,
+   "neg_Meta Ads": 41,
+   "venda_Google Ads": 1,
+   "neg_Google Ads": 82,
+   "venda_ADS sem UTM": 0,
+   "neg_ADS sem UTM": 1
+  },
+  "2026-09": {
+   "negocios": 400,
+   "qualificado": 66,
+   "venda": 24,
+   "venda_Google Ads": 6,
+   "neg_Google Ads": 112,
+   "venda_Outras": 17,
+   "neg_Outras": 259,
+   "venda_Meta Ads": 0,
+   "neg_Meta Ads": 28,
+   "venda_ADS sem UTM": 1,
+   "neg_ADS sem UTM": 1
+  },
+  "2026-08": {
+   "negocios": 266,
+   "qualificado": 53,
+   "venda": 22,
+   "venda_Outras": 17,
+   "neg_Outras": 158,
+   "venda_Meta Ads": 4,
+   "neg_Meta Ads": 24,
+   "venda_Google Ads": 0,
+   "neg_Google Ads": 80,
+   "venda_ADS sem UTM": 1,
+   "neg_ADS sem UTM": 4
+  },
+  "2026-07": {
+   "negocios": 282,
+   "qualificado": 69,
+   "venda": 25,
+   "venda_Outras": 19,
+   "neg_Outras": 163,
+   "venda_Meta Ads": 2,
+   "neg_Meta Ads": 13,
+   "venda_Google Ads": 4,
+   "neg_Google Ads": 106
+  },
+  "2026-06": {
+   "negocios": 236,
+   "qualificado": 74,
+   "venda": 16,
+   "venda_Outras": 14,
+   "neg_Outras": 134,
+   "venda_Meta Ads": 2,
+   "neg_Meta Ads": 59,
+   "venda_Google Ads": 0,
+   "neg_Google Ads": 43
+  },
+  "2026-05": {
+   "negocios": 554,
+   "qualificado": 88,
+   "venda": 31,
+   "venda_Outras": 30,
+   "neg_Outras": 487,
+   "venda_Google Ads": 0,
+   "neg_Google Ads": 41,
+   "venda_Meta Ads": 0,
+   "neg_Meta Ads": 25,
+   "venda_ADS sem UTM": 1,
+   "neg_ADS sem UTM": 1
+  },
+  "2026-04": {
+   "negocios": 295,
+   "qualificado": 75,
+   "venda": 41,
+   "venda_Outras": 35,
+   "neg_Outras": 235,
+   "venda_Meta Ads": 2,
+   "neg_Meta Ads": 34,
+   "venda_Google Ads": 3,
+   "neg_Google Ads": 25,
+   "venda_ADS sem UTM": 1,
+   "neg_ADS sem UTM": 1
+  },
+  "2026-03": {
+   "negocios": 380,
+   "qualificado": 90,
+   "venda": 42,
+   "venda_Outras": 34,
+   "neg_Outras": 262,
+   "venda_Google Ads": 4,
+   "neg_Google Ads": 53,
+   "venda_Meta Ads": 3,
+   "neg_Meta Ads": 64,
+   "venda_ADS sem UTM": 1,
+   "neg_ADS sem UTM": 1
+  },
+  "2026-02": {
+   "negocios": 230,
+   "qualificado": 62,
+   "venda": 34,
+   "venda_Google Ads": 3,
+   "neg_Google Ads": 57,
+   "venda_Meta Ads": 5,
+   "neg_Meta Ads": 45,
+   "venda_Outras": 26,
+   "neg_Outras": 128
+  },
+  "2026-01": {
+   "negocios": 212,
+   "qualificado": 143,
+   "venda": 23,
+   "venda_Outras": 17,
+   "neg_Outras": 80,
+   "venda_Google Ads": 1,
+   "neg_Google Ads": 50,
+   "venda_Meta Ads": 5,
+   "neg_Meta Ads": 80,
+   "venda_ADS sem UTM": 0,
+   "neg_ADS sem UTM": 2
+  }
+ },
+ "tempo_venda_meta_periodo": {
+  "vendas": 29,
+  "p25": 34,
+  "mediana": 56,
+  "p75": 87,
+  "faixas": {
+   "até 30": 6,
+   "31 a 60": 9,
+   "61 a 90": 7,
+   "91 a 180": 2,
+   "mais de 180": 5
+  }
+ },
+ "tempo_qualificacao_a_venda_meta": {
+  "vendas_com_data": 29,
+  "p25": 22,
+  "mediana": 41,
+  "p75": 79
+ }
+}
