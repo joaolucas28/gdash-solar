@@ -1,0 +1,235 @@
+{
+ "periodo": {
+  "INI": "2026-11-01",
+  "FIM": "2026-11-15"
+ },
+ "negocios_crm_total": 7047,
+ "negocios_no_periodo": 171,
+ "por_origem": {
+  "Meta Ads": {
+   "lead": 35,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 23,
+   "aberto": 12,
+   "receita": 0
+  },
+  "Total CRM": {
+   "lead": 171,
+   "qualificado": 24,
+   "em_deals": 23,
+   "demo": 19,
+   "trial": 14,
+   "negociacao": 6,
+   "contrato": 3,
+   "venda": 3,
+   "perdido": 77,
+   "aberto": 91,
+   "receita": 909.6
+  },
+  "Google Ads": {
+   "lead": 46,
+   "qualificado": 6,
+   "em_deals": 6,
+   "demo": 4,
+   "trial": 4,
+   "negociacao": 2,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 32,
+   "aberto": 14,
+   "receita": 0
+  },
+  "Outras": {
+   "lead": 90,
+   "qualificado": 17,
+   "em_deals": 16,
+   "demo": 15,
+   "trial": 10,
+   "negociacao": 4,
+   "contrato": 3,
+   "venda": 3,
+   "perdido": 22,
+   "aberto": 65,
+   "receita": 909.6
+  }
+ },
+ "meta_por_mes": {
+  "2026-11": {
+   "lead": 35,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 23,
+   "aberto": 12,
+   "receita": 0
+  }
+ },
+ "gasto_por_mes": {
+  "2026-11": {
+   "gasto": 2108.94,
+   "leads_meta": 156
+  }
+ },
+ "meta_por_campanha": {
+  "Black 2026 (campanhas de captação de novembro)": {
+   "lead": 29,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 20,
+   "aberto": 9,
+   "receita": 0
+  },
+  "[Look a Like Signup (-) Pagantes] Brasil (Mkt)": {
+   "lead": 5,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 3,
+   "aberto": 2,
+   "receita": 0
+  },
+  "(sem UTM Campaign)": {
+   "lead": 1,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 0,
+   "aberto": 1,
+   "receita": 0
+  }
+ },
+ "gasto_por_campanha": {
+  "[Look a Like Signup (-) Pagantes] Brasil (Mkt)": {
+   "gasto": 558.84,
+   "leads_meta": 8
+  },
+  "Captação Agente de IA (29/09)": {
+   "gasto": 174.02,
+   "leads_meta": 0
+  },
+  "Captação: Expo Solar Colômbia 2026": {
+   "gasto": 0,
+   "leads_meta": 0
+  },
+  "Captação: Black November 2026": {
+   "gasto": 401.18,
+   "leads_meta": 34
+  },
+  "Black 2026 (campanhas de captação de novembro)": {
+   "gasto": 457.53000000000003,
+   "leads_meta": 34
+  },
+  "Podcast - Captação 10/11 - Eduardo Aguiar": {
+   "gasto": 598.15,
+   "leads_meta": 98
+  },
+  "01-br-leads-gestao-energia-forms": {
+   "gasto": 200.06,
+   "leads_meta": 10
+  },
+  "[TOPO] - [LEADS] - Black 2026": {
+   "gasto": 23.56,
+   "leads_meta": 0
+  },
+  "[FUNDO] - [LEADS] - Black 2026": {
+   "gasto": 32.79,
+   "leads_meta": 0
+  },
+  "02-br-leads-black-2026-forms": {
+   "gasto": 120.34,
+   "leads_meta": 6
+  }
+ },
+ "meta_por_anuncio": {
+  "(sem UTM Content)": {
+   "lead": 35,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 23,
+   "aberto": 12,
+   "receita": 0
+  }
+ },
+ "meta_por_tipo": {
+  "Captação (eventos, IA, Black)": {
+   "lead": 29,
+   "qualificado": 1,
+   "em_deals": 1,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 20,
+   "aberto": 9,
+   "receita": 0
+  },
+  "Leads (formulários de gestão de energia e lookalike)": {
+   "lead": 6,
+   "qualificado": 0,
+   "em_deals": 0,
+   "demo": 0,
+   "trial": 0,
+   "negociacao": 0,
+   "contrato": 0,
+   "venda": 0,
+   "perdido": 3,
+   "aberto": 3,
+   "receita": 0
+  }
+ },
+ "meta_onde_parou": {
+  "Perdido em Eventos > Descoberta (TF)": 12,
+  "Aberto em Eventos > Descoberta (TF)": 8,
+  "Perdido em Eventos > Aberto (TF)": 8,
+  "Aberto em Deals (Solar) > Qualificação (BF)": 1,
+  "Aberto em Funil Inbound (Solar) > Descoberta (TF)": 3,
+  "Perdido em Funil Inbound (Solar) > Aberto (TF)": 1,
+  "Perdido em Funil Inbound (Solar) > Descoberta (TF)": 2
+ },
+ "meta_motivos_perda": {
+  "antes de qualificar": {
+   "Acessou por engano": 8,
+   "Fora do Perfil de Compra": 4,
+   "Numero errado": 5,
+   "Bloqueou": 2,
+   "Plataforma própria": 1,
+   "Cliente final do integrador": 1,
+   "Sem interesse": 1,
+   "Busca outra solução": 1
+  }
+ },
+ "meta_dias_mediana": {
+  "ate_qualificar": null,
+  "ate_vender": null,
+  "n_vendas": 0
+ }
+}
