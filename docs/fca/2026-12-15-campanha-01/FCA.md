@@ -1,0 +1,145 @@
+# Campanha 01 mês a mês: o qualificado custa um terço do resto do ano, dezembro subiu 30% contra novembro e o gargalo agora é chegar à demo
+
+Descrição: Campanha 01-br-leads-gestao-energia-forms em novembro e dezembro de 2026 contra os meses anteriores do Meta Ads (fevereiro a outubro), do lead no CRM à venda, com leitura por semana e por anúncio
+Categoria: FCA, Meta Ads, Campanha 01, Mês a mês
+
+> **Meta ainda não definida.** Sem meta de custo por qualificado, a 01 é comparada com a base das safras maduras da conta (fevereiro a agosto de 2026) e com ela mesma mês contra mês. Nenhuma pausa é recomendada por estar "acima da meta".
+
+**Período:** campanha 01 de 12/11 (primeiro dia com gasto) a 14/12/2026, contra os leads do Meta Ads que entraram de fevereiro a outubro. Cada mês é uma safra: os leads que entraram naquele mês e tudo o que aconteceu com eles até 15/12. Janeiro fica de fora porque a qualificação era marcada de outro jeito (74% dos leads aparecem como qualificados).
+
+A campanha 01 custa R$ 82 por qualificado desde que entrou no ar, contra R$ 254 na base de fevereiro a agosto, uma queda de 68%. A queda veio do preço: o negócio que entra no CRM custa R$ 19, contra R$ 63 na base, e a parte dos leads que qualifica ficou no mesmo nível (23% contra 25%). Mês contra mês, dezembro (R$ 93) ficou 30% mais caro que novembro (R$ 72) porque menos leads qualificaram (19% contra 28%), mas a semana de 08 a 14/12 já voltou para R$ 69, puxada pelo anúncio 14. O ponto fraco agora está depois da qualificação: só 44% dos qualificados da 01 chegaram à demo, contra 74% na base.
+
+**Resposta curta: a 01 vale a pena.** Em 33 dias ela trouxe 25 qualificados com R$ 2.056. De fevereiro a outubro, a conta inteira trouxe em média 8 qualificados por mês, gastando em média R$ 2.585 por mês. A venda ainda não confirma nem desmente: a 01 tem 1 venda, e um lead do Meta Ads leva cerca de 2 meses para fechar.
+
+## Placar: 01 mês contra mês e contra a base
+
+| | 01 novembro (12 a 30/11) | 01 dezembro (01 a 14/12) | Dez x nov | 01 no total | Base fev a ago (conta) |
+|---|---|---|---|---|---|
+| Investimento | R$ 935 | R$ 1.121 | +20% | R$ 2.056 | R$ 16.518 |
+| Gasto por dia | R$ 49 | R$ 80 | +63% | R$ 62 | R$ 78 |
+| Leads (Gerenciador, formulário) | 56 | 71 | +27% | 127 | sem base comparável |
+| CPL (Gerenciador) | R$ 16,69 | R$ 15,79 | -5% | R$ 16,19 | sem base comparável |
+| Conversas de WhatsApp | 33 | 47 | +42% | 80 | |
+| Negócios no CRM | 47 | 63 | +34% | 110 | 264 |
+| Custo por negócio no CRM | R$ 19,88 | R$ 17,79 | -11% | R$ 18,69 | R$ 63 |
+| Qualificados | 13 | 12 | | 25 | 65 |
+| Lead → Qualificado | 28% | 19% | -9 p.p. | 23% | 25% |
+| **Custo por qualificado** | **R$ 72** | **R$ 93** | **+30%** | **R$ 82** | **R$ 254** |
+| Demo ou além | 7 | 4 | | 11 | 48 |
+| Qualificado → Demo | 54% | 33% | -21 p.p. | 44% | 74% |
+| Custo por demo | R$ 134 | R$ 280 | +109% | R$ 187 | R$ 344 |
+| Vendas | 1 | 0 | | 1 | 18 |
+
+Leads do Gerenciador ficam fora da comparação com a base porque, de fevereiro a outubro, o pixel da LP contava inscrição de evento como lead. O topo comparável é o negócio no CRM. Dezembro ainda está maturando: o lead leva de 4 a 6 dias para ser qualificado e cerca de 2 meses para virar venda.
+
+## Mês a mês: 01 contra os meses anteriores
+
+| Mês | Investimento | Negócios CRM | Custo por negócio | Qualif. | Lead → Qualif. | **Custo por qualif.** | Qualif. → Demo | Custo por demo | Vendas até hoje |
+|---|---|---|---|---|---|---|---|---|---|
+| fev | R$ 4.324 | 45 | R$ 96 | 11 | 24% | **R$ 393** | 64% | R$ 618 | 5 |
+| mar | R$ 3.456 | 64 | R$ 54 | 9 | 14% | **R$ 384** | 78% | R$ 494 | 3 |
+| abr | R$ 2.259 | 34 | R$ 66 | 8 | 24% | **R$ 282** | 88% | R$ 323 | 2 |
+| mai | R$ 1.247 | 25 | R$ 50 | 11 | 44% | **R$ 113** | 64% | R$ 178 | 0 |
+| jun | R$ 2.515 | 59 | R$ 43 | 13 | 22% | **R$ 193** | 62% | R$ 314 | 2 |
+| jul | R$ 1.066 | 13 | R$ 82 | 3 | 23% | **R$ 355** | 100% | R$ 355 | 2 |
+| ago | R$ 1.651 | 24 | R$ 69 | 10 | 42% | **R$ 165** | 90% | R$ 183 | 4 |
+| set | R$ 1.943 | 28 | R$ 69 | 6 | 21% | **R$ 324** | 83% | R$ 389 | 0 |
+| out | R$ 4.808 | 41 | R$ 117 | 3 | 7% | **R$ 1.603** | 100% | R$ 1.603 | 0 |
+| **01 nov** | R$ 935 | 47 | R$ 20 | 13 | 28% | **R$ 72** | 54% | R$ 134 | 1 |
+| **01 dez (até 14)** | R$ 1.121 | 63 | R$ 18 | 12 | 19% | **R$ 93** | 33% | R$ 280 | 0 |
+| Resto da conta em nov | R$ 2.811 | 68 | R$ 41 | 9 | 13% | **R$ 312** | | | 0 |
+
+Fevereiro a outubro somam todas as campanhas do Meta Ads do mês. "Resto da conta em nov" são as outras campanhas de novembro (02 Black, Look a Like, Black captação, Podcast e Agente de IA, sem o lote de 36 negócios importado de uma vez em 23 e 24/11).
+
+[IMAGEM:1_cpq_mes.png]
+
+## FCA 1. A 01 entrega o qualificado a R$ 82 porque o negócio no CRM custa um terço do que custava
+
+**FATO:** custo por qualificado da 01 em R$ 82 (12/11 a 14/12), contra R$ 254 na base de fevereiro a agosto (-68%) e R$ 312 nas outras campanhas de novembro. Em dezembro, com só 14 dias, a 01 já trouxe 12 qualificados, mais que qualquer mês de fevereiro a outubro, com exceção de junho (13).
+
+**CAUSA:** decompondo o custo por qualificado, o que mexeu foi o preço do negócio no CRM: R$ 63 na base para R$ 18 a R$ 20 na 01 (-70%). A parte dos leads que qualifica ficou igual à do ano (23% contra 25%), então a 01 trouxe mais leads pelo mesmo dinheiro, com a mesma qualidade. Hipótese de que a 01 trouxe lead pior: descartada, porque "Fora do Perfil de Compra" aparece em só 1 perda da 01, contra 18 só em junho.
+
+**AÇÃO:** manter a 01 como a campanha principal de captação de demo nos R$ 80 por dia de hoje e não religar Look a Like, Black captação nem Agente de IA, que juntos gastaram R$ 1.191 em novembro para 1 qualificado.
+
+[IMAGEM:2_custo_negocio.png]
+
+[IMAGEM:3_lead_qualificado.png]
+
+## FCA 2. Dezembro ficou 30% mais caro que novembro porque menos leads qualificaram, e o anúncio 14 já está corrigindo
+
+**FATO:** custo por qualificado da 01 subiu de R$ 72 (novembro) para R$ 93 (dezembro), +30%. O CPL caiu 5% e o negócio no CRM ficou 11% mais barato, então o preço não piorou: o Lead → Qualificado caiu de 28% para 19%.
+
+**CAUSA:** a queda se concentra na semana de 01 a 07/12 (R$ 168 por qualificado, 3 qualificados em 24 negócios), quando R$ 428 dos R$ 504 da 01 foram para o anúncio 08 e o 14 ainda não entregava. As imagens 10, 11 e 12, testadas na 01 e no Teste de Criativos, gastaram R$ 204 em 14 dias, com 4 negócios e nenhum qualificado. Na semana de 08 a 14/12 a 01 voltou para R$ 69, e o anúncio 14 (Cobrança Errada) respondeu por 5 dos 9 qualificados: R$ 32 por qualificado em 14 dias, contra R$ 124 do 08. Com 4 a 9 qualificados por semana, cada semana oscila muito, então o sinal do anúncio 14 é forte, mas ainda tem pouco volume (5 qualificados).
+
+**AÇÃO:** pausar hoje o anúncio 13 (Planilha Aguenta), que gastou R$ 82 em 14 dias sem nenhum negócio no CRM, e pedir ao Copy 2 variações do anúncio 14 (pergunta sobre cobrança errada) para subir na 01 até 19/12.
+
+[IMAGEM:4_semanas_01.png]
+
+[IMAGEM:5_anuncios_01.png]
+
+## FCA 3. O qualificado da 01 é barato, mas só 44% chegam à demo, contra 74% na base
+
+**FATO:** Qualificado → Demo da 01 em 44% (54% em novembro e 33% em dezembro), contra 74% na base de fevereiro a agosto. Mesmo assim, a demo da 01 custa R$ 187, contra R$ 344 na base (-46%), porque o qualificado é muito mais barato.
+
+**CAUSA:** 13 qualificados da 01 estão parados na fase Qualificação (BF) do Deals (Solar), sem demo: 6 de novembro e 7 de dezembro. Os de novembro entraram há 15 a 33 dias, bem mais que os 4 a 6 dias que a qualificação leva. O CRM não grava a data em que o negócio muda de fase, então não dá para saber há quanto tempo cada um está parado.
+
+**AÇÃO:** João alinha com o Felipe para agendar a demo desses 13 qualificados até 23/12, e a safra de novembro da 01 é conferida em 31/01, quando completa 60 dias. Se ela converter como a base (28% dos qualificados viram venda), a 01 deve chegar a cerca de 7 vendas com os 25 qualificados de hoje; com 2 vendas ou menos até 31/01, o problema passa a ser a conversão comercial.
+
+[IMAGEM:6_qualificado_demo.png]
+
+## Por anúncio da 01
+
+| Anúncio | Investimento 14 dias | Custo por qualif. 3d · 7d · 14d | Decisão |
+|---|---|---|---|
+| 08 Carlos e Rafael (vídeo, comparação) | R$ 868 | sem qualificado (R$ 174) · R$ 110 · R$ 124 | Monitorar |
+| 14 Cobrança Errada (vídeo, pergunta) | R$ 161 | R$ 27 · R$ 27 · R$ 32 | Manter |
+| 13 Planilha Aguenta (vídeo, dor) | R$ 82 | sem qualificado (R$ 9) · sem qualificado (R$ 36) · sem qualificado (R$ 82) | Candidato à pausa |
+| 15 Depoimento Associação (vídeo, prova social) | R$ 6 | sem entrega relevante | Monitorar |
+| 16 Energia por Assinatura (vídeo, pergunta) | R$ 2 | sem entrega relevante | Monitorar |
+| Imagens 10, 11 e 12 (01 e Teste de Criativos) | R$ 204 | sem qualificado nas três janelas | Já pausadas, manter assim |
+
+O 08 ficou sem qualificado nos últimos 3 dias (3 negócios no CRM), volume pequeno demais para concluir. A frequência dele está em 1,4, sem sinal de cansaço por repetição.
+
+## Funil completo da 01 (12/11 a 14/12)
+
+| Etapa | Quantidade | Passagem | Custo por etapa |
+|---|---|---|---|
+| Impressões | 50.356 | | CPM R$ 41 |
+| Cliques no link | 579 | CTR de link 1,15% | R$ 3,55 |
+| Leads (Gerenciador) | 127 | 22% dos cliques | R$ 16,19 |
+| Negócios no CRM | 110 | 87% dos leads | R$ 18,69 |
+| Qualificados | 25 | 23% | R$ 82 |
+| Demo | 11 | 44% | R$ 187 |
+| Trial | 11 | 100% | R$ 187 |
+| Negociação | 4 | 36% | R$ 514 |
+| Contrato | 1 | 25% | R$ 2.056 |
+| Venda | 1 (R$ 213,60, fechada em 07/12) | 100% | R$ 2.056 |
+
+**Principais motivos de perda:** Contato Sem Sucesso (4), Valor da Assinatura (3) e Sem interesse (2). Só 12 dos 110 negócios foram perdidos até agora; 97 seguem abertos, a maioria em Descoberta (TF) no Funil Inbound.
+
+**Cobertura de UTM:** 95% dos negócios do Meta Ads da semana chegaram com a campanha marcada e 88% com o anúncio. A venda da 01 chegou ao CRM com o anúncio marcado como "anuncio-teste", sem o nome do criativo.
+
+## Ações
+
+| # | Ação | Responde a | Quando |
+|---|---|---|---|
+| 1 | Manter a 01 como campanha principal nos R$ 80 por dia e não religar Look a Like, Black captação nem Agente de IA | FCA 1 | Já |
+| 2 | Pausar o anúncio 13 (Planilha Aguenta) | FCA 2 | 15/12 |
+| 3 | Pedir ao Copy 2 variações do anúncio 14 e subir na 01 | FCA 2 | 19/12 |
+| 4 | João alinha com o Felipe a demo dos 13 qualificados da 01 parados em Qualificação (BF) | FCA 3 | 23/12 |
+| 5 | Conferir o link dos anúncios da 01 para o UTM Content trazer o nome do anúncio, e não "anuncio-teste" | Cobertura de UTM | 19/12 |
+| 6 | Conferir as vendas da safra de novembro da 01 | FCA 3 | 31/01 |
+
+Quem aplica é o João, alinhando com o Felipe.
+
+## Ações anteriores ainda sem confirmação
+
+- Agendar a demo dos qualificados parados em Qualificação (BF), pedida em 14/12. Na conta toda eles passaram de 16 para 18.
+- Fazer a inscrição de evento (GDASH Cast, podcast) virar negócio no CRM com a campanha marcada, pedida em 13/12. O GDASH Cast teve 94 inscrições no Gerenciador e nenhuma chegou ao CRM.
+- Incluir o custo por demo no placar a partir do FCA de 21/12.
+
+## O que faltou
+
+- **Receita por venda:** ainda não está confirmado se o valor do negócio é mensalidade ou contrato, então não calculo retorno sobre o investimento.
+- **Tempo em cada fase:** o CRM não grava a data de mudança de fase, então não dá para medir quanto tempo o qualificado fica parado antes da demo.
+- **Venda da 01:** com 1 venda e leads de no máximo 33 dias, a venda ainda não serve para comparar a 01 com os meses anteriores.

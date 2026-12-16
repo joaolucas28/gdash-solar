@@ -38,3 +38,12 @@ Análise de período longo (primeira em 14/12/2026, 01/11 a 12/12): `fca-meta.mj
 - Funil por safra (15/12/2026, `crm-safras.mjs`, doc docs/fca/2026-12-14-funil-mensal): base das safras maduras = fev a ago/2026 (jan fica fora: 74% de L→Q e qualificados em fases antigas, qualificação marcada de outro jeito). Base: custo por negócio CRM R$63, L→Q 25%, Q→Demo 74%, Demo→Venda 38%, Q→Venda 28%, custo por qualif. R$254, por demo R$344, por venda R$918. Nov+dez: R$30, 17%, 45%, custo por qualif. R$172, por demo R$378. Gargalo agora é Qualificado → Demo (16 parados em Qualificação BF).
 - Tempo até vender (Meta Ads, vendas de 2026, sem mesmo dia): mediana 56 dias (era 64 antes das 2 vendas rápidas de dez), qualificação → venda 41 dias. Safra fecha 1/3 das vendas em 30 dias, 2/3 em 60, 9/10 em 90. Checkpoint da safra de nov em 31/01 com régua de ~4 vendas (6 no total).
 - Custo por demo entra no placar do FCA semanal a partir de 21/12 (base R$344).
+
+## Campanha 01 mês a mês (15/12/2026, docs/fca/2026-12-15-campanha-01, ClickUp 17txqgzhy8p)
+- O João pede a 01 comparada mês contra mês com os meses anteriores da conta (é a campanha que ele implementou). Fev a out = conta toda do Meta Ads por safra; 01 = `crm-funil-campanha.mjs` por mês.
+- 01 nov (12 a 30/11): R$935, 47 CRM, 13 qualif. (28%), R$72/qualif., 7 demos (54%), 1 venda. 01 dez (1 a 14/12): R$1.121, 63 CRM, 12 qualif. (19%), R$93, 4 demos (33%). Total: R$2.056, 110 CRM, 25 qualif., R$82 (base R$254), custo/demo R$187 (base R$344), custo/negócio R$18,69 (base R$63).
+- Semanas da 01: 12 a 23/11 R$148 (4q), 24 a 30/11 R$38 (9q), 1 a 7/12 R$168 (3q), 8 a 14/12 R$69 (9q). Oscila muito com 3 a 9 qualificados por semana.
+- Anúncio 14 Cobrança Errada: R$32/qualif. em 14 dias (5q), contra R$124 do 08. Imagens 10/11/12 R$204 sem qualificado. 13 Planilha R$82 sem negócio: pausa recomendada.
+- 13 qualificados da 01 parados em Qualificação (BF) (6 nov, 7 dez). Régua de venda da 01: ~7 vendas se converter como a base (28% dos qualificados).
+- Artefato HTML (sem script, SVG inline) em docs/fca/<pasta>/artefato-*.html quando o João pedir "artefato no Claude".
+- Atenção: `crm-funil-campanha.mjs` grava pelo FIM; rodar por semana sobrescreve o arquivo do mês. Rodar o mês de novo no fim.

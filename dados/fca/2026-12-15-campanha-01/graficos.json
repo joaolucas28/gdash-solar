@@ -1,0 +1,212 @@
+[
+ {
+  "arquivo": "1_cpq_mes.png",
+  "tipo": "barras",
+  "formato": "reais",
+  "titulo": "A 01 tem o qualificado mais barato do ano: R$ 72 em novembro e R$ 93 em dezembro",
+  "subtitulo": "Custo por qualificado por mês de entrada do lead. Fev a out: conta toda. Base fev a ago: R$ 254",
+  "x": [
+   "fev",
+   "mar",
+   "abr",
+   "mai",
+   "jun",
+   "jul",
+   "ago",
+   "set",
+   "out",
+   "01 nov",
+   "01 dez"
+  ],
+  "series": [
+   {
+    "nome": "Custo por qualificado",
+    "valores": [
+     393,
+     384,
+     282,
+     113,
+     193,
+     355,
+     165,
+     324,
+     1603,
+     72,
+     93
+    ]
+   }
+  ],
+  "destaques": [
+   "01 nov",
+   "01 dez"
+  ]
+ },
+ {
+  "arquivo": "2_custo_negocio.png",
+  "tipo": "barras",
+  "formato": "reais",
+  "titulo": "O que mudou foi o preço: o negócio no CRM da 01 custa R$ 18 a R$ 20",
+  "subtitulo": "Custo por negócio do Meta Ads no CRM, por mês. Base fev a ago: R$ 63",
+  "x": [
+   "fev",
+   "mar",
+   "abr",
+   "mai",
+   "jun",
+   "jul",
+   "ago",
+   "set",
+   "out",
+   "01 nov",
+   "01 dez"
+  ],
+  "series": [
+   {
+    "nome": "Custo por negócio no CRM",
+    "valores": [
+     96,
+     54,
+     66,
+     50,
+     43,
+     82,
+     69,
+     69,
+     117,
+     20,
+     18
+    ]
+   }
+  ],
+  "destaques": [
+   "01 nov",
+   "01 dez"
+  ]
+ },
+ {
+  "arquivo": "3_lead_qualificado.png",
+  "tipo": "barras",
+  "formato": "pct",
+  "titulo": "A parte dos leads da 01 que qualifica ficou na média do ano",
+  "subtitulo": "Lead → Qualificado por mês de entrada. Base fev a ago: 25%. Dezembro ainda matura",
+  "x": [
+   "fev",
+   "mar",
+   "abr",
+   "mai",
+   "jun",
+   "jul",
+   "ago",
+   "set",
+   "out",
+   "01 nov",
+   "01 dez"
+  ],
+  "series": [
+   {
+    "nome": "Lead → Qualificado",
+    "valores": [
+     24,
+     14,
+     24,
+     44,
+     22,
+     23,
+     42,
+     21,
+     7,
+     28,
+     19
+    ]
+   }
+  ],
+  "destaques": [
+   "01 nov",
+   "01 dez"
+  ]
+ },
+ {
+  "arquivo": "4_semanas_01.png",
+  "tipo": "barras",
+  "formato": "reais",
+  "titulo": "Semana a semana a 01 oscila entre R$ 38 e R$ 168 por qualificado",
+  "subtitulo": "Campanha 01, custo por qualificado por período de entrada do lead. Qualificados em cada período: 4, 9, 3 e 9",
+  "x": [
+   "12 a 23/11",
+   "24 a 30/11",
+   "01 a 07/12",
+   "08 a 14/12"
+  ],
+  "series": [
+   {
+    "nome": "Custo por qualificado",
+    "valores": [
+     148,
+     38,
+     168,
+     69
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "5_anuncios_01.png",
+  "tipo": "barras_h",
+  "formato": "reais",
+  "titulo": "O anúncio 14 traz o qualificado a R$ 32, quase 4 vezes mais barato que o 08",
+  "subtitulo": "Custo por qualificado nos últimos 14 dias (01 a 14/12), por anúncio",
+  "x": [
+   "14 Cobrança Errada (vídeo)",
+   "08 Carlos e Rafael (vídeo)",
+   "13 Planilha Aguenta (vídeo)",
+   "Imagens 10, 11 e 12"
+  ],
+  "series": [
+   {
+    "nome": "Custo por qualificado 14 dias",
+    "valores": [
+     32,
+     124,
+     null,
+     null
+    ],
+    "notas": [
+     "",
+     "",
+     "0 qualificado com R$ 82",
+     "0 qualificado com R$ 204"
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "6_qualificado_demo.png",
+  "tipo": "barras",
+  "formato": "pct",
+  "titulo": "Menos qualificados da 01 chegam à demo",
+  "subtitulo": "Base fev a ago da conta contra a campanha 01",
+  "x": [
+   "Base fev a ago",
+   "01 novembro",
+   "01 dezembro"
+  ],
+  "series": [
+   {
+    "nome": "Lead → Qualificado",
+    "valores": [
+     25,
+     28,
+     19
+    ]
+   },
+   {
+    "nome": "Qualificado → Demo",
+    "valores": [
+     74,
+     54,
+     33
+    ]
+   }
+  ]
+ }
+]

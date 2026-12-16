@@ -1,0 +1,484 @@
+{
+ "grupos": {
+  "Captação de demo": {
+   "curr": {
+    "gasto": 731.14,
+    "leads_gerenciador": 40,
+    "whatsapp": 32,
+    "pixel_lead": 0,
+    "crm_leads": 39,
+    "qualificados": 9,
+    "demo": 1,
+    "venda": 0
+   },
+   "prev": {
+    "gasto": 754.8199999999999,
+    "leads_gerenciador": 37,
+    "whatsapp": 23,
+    "pixel_lead": 1,
+    "crm_leads": 37,
+    "qualificados": 13,
+    "demo": 8,
+    "venda": 1
+   }
+  },
+  "Eventos e conteúdo": {
+   "curr": {
+    "gasto": 161.6,
+    "leads_gerenciador": 0,
+    "whatsapp": 0,
+    "pixel_lead": 26
+   }
+  },
+  "Sem campanha identificada": {
+   "curr": {
+    "crm_leads": 2,
+    "qualificados": 0,
+    "demo": 0,
+    "venda": 0
+   },
+   "prev": {
+    "crm_leads": 1,
+    "qualificados": 1,
+    "demo": 1,
+    "venda": 0
+   }
+  },
+  "Agente de IA (produto)": {
+   "prev": {
+    "crm_leads": 10,
+    "qualificados": 0,
+    "demo": 0,
+    "venda": 0
+   }
+  }
+ },
+ "semanas": {
+  "2026-11-23": {
+   "gasto": 656.76,
+   "leads_gerenciador": 37,
+   "whatsapp": 23,
+   "gasto_demo": 656.76,
+   "leads_demo": 37,
+   "crm_leads": 48,
+   "qualificados": 14
+  },
+  "2026-11-30": {
+   "gasto": 934.73,
+   "leads_gerenciador": 27,
+   "whatsapp": 14,
+   "gasto_demo": 595.43,
+   "leads_demo": 27,
+   "crm_leads": 25,
+   "qualificados": 3
+  },
+  "2026-12-07": {
+   "gasto": 952.2299999999999,
+   "leads_gerenciador": 37,
+   "whatsapp": 28,
+   "gasto_demo": 695.3399999999998,
+   "leads_demo": 37,
+   "crm_leads": 39,
+   "qualificados": 8
+  },
+  "2026-12-14": {
+   "gasto": 130.85,
+   "leads_gerenciador": 11,
+   "whatsapp": 8,
+   "gasto_demo": 130.85,
+   "leads_demo": 11,
+   "crm_leads": 11,
+   "qualificados": 3
+  }
+ },
+ "anuncios": {
+  "07 - [GERAL] - [VID] - [ANÔNIMO] - [PERGUNTA] - Quantos Sistemas": {
+   "campanha": "01-br-leads-gestao-energia-forms",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.31,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d3": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.18,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.31,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.7,
+    "leads": 0,
+    "whatsapp": 0
+   }
+  },
+  "08 - [GDASH] - [VID] - [ANÔNIMO] - [COMPARAÇÃO] - Carlos e Rafael": {
+   "campanha": "01-br-leads-gestao-energia-forms",
+   "curr": {
+    "qualificados": 4,
+    "crm_leads": 19,
+    "gasto": 440.4,
+    "leads": 25,
+    "whatsapp": 21
+   },
+   "d3": {
+    "qualificados": 0,
+    "crm_leads": 3,
+    "gasto": 173.64,
+    "leads": 8,
+    "whatsapp": 7
+   },
+   "d7": {
+    "qualificados": 4,
+    "crm_leads": 19,
+    "gasto": 440.4,
+    "leads": 25,
+    "whatsapp": 21
+   },
+   "d14": {
+    "qualificados": 7,
+    "crm_leads": 41,
+    "gasto": 868.31,
+    "leads": 54,
+    "whatsapp": 37
+   }
+  },
+  "15 - [GDASH] - [VID] - [ANÔNIMO] - [PERGUNTA] - Reforma Tributaria Quente": {
+   "campanha": "[CAD] - [CONTROLE] - [GDASH] - [CBO] - GDASH Cast Thiago Bao",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 110.75,
+    "leads": 0,
+    "whatsapp": 0
+   }
+  },
+  "16 - [GDASH] - [VID] - [ANÔNIMO] - [PERGUNTA] - Reforma Tributaria Decisor": {
+   "campanha": "[CAD] - [CONTROLE] - [GDASH] - [CBO] - GDASH Cast Thiago Bao",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 25.63,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 25.63,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 57.31,
+    "leads": 0,
+    "whatsapp": 0
+   }
+  },
+  "14 - [GDASH] - [IMG] - [ESPECIALISTA] - [PERGUNTA] - Reforma Tributaria Decisor": {
+   "campanha": "[CAD] - [CONTROLE] - [GDASH] - [CBO] - GDASH Cast Thiago Bao",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.17,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.17,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 4.93,
+    "leads": 0,
+    "whatsapp": 0
+   }
+  },
+  "13 - [GDASH] - [IMG] - [ESPECIALISTA] - [PERGUNTA] - Reforma Tributaria Quente": {
+   "campanha": "[CAD] - [CONTROLE] - [GDASH] - [CBO] - GDASH Cast Thiago Bao",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 135.8,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 135.8,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 423.2,
+    "leads": 0,
+    "whatsapp": 1
+   }
+  },
+  "10 - [ENERGIA] - [IMG] - [ANÔNIMO] - [PROVOCAÇÃO]": {
+   "campanha": "[CAD] - [GDASH] - [CBO] - [Forms] - Teste de Criativos",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 13.1,
+    "leads": 0,
+    "whatsapp": 1
+   },
+   "d3": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.78,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 13.1,
+    "leads": 0,
+    "whatsapp": 1
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 16.69,
+    "leads": 0,
+    "whatsapp": 1
+   }
+  },
+  "12 - [ENERGIA] - [IMG] - [ANÔNIMO] - [AFIRMAÇÃO]": {
+   "campanha": "[CAD] - [GDASH] - [CBO] - [Forms] - Teste de Criativos (+)",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 1,
+    "gasto": 40.04,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 1,
+    "gasto": 40.04,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 4,
+    "gasto": 119.23,
+    "leads": 3,
+    "whatsapp": 1
+   }
+  },
+  "11 - [ENERGIA] - [IMG] - [ANÔNIMO] - [PROVOCAÇÃO]": {
+   "campanha": "[CAD] - [GDASH] - [CBO] - [Forms] - Teste de Criativos",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 60.87,
+    "leads": 1,
+    "whatsapp": 0
+   },
+   "d3": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 34.29,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 60.87,
+    "leads": 1,
+    "whatsapp": 0
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 67.51,
+    "leads": 1,
+    "whatsapp": 0
+   }
+  },
+  "13 - [ENERGIA] - [VID] - [ANÔNIMO] - [PROBLEMA/DOR] - Planilha Aguenta": {
+   "campanha": "01-br-leads-gestao-energia-forms",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 35.56,
+    "leads": 1,
+    "whatsapp": 0
+   },
+   "d3": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 9.39,
+    "leads": 1,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 35.56,
+    "leads": 1,
+    "whatsapp": 0
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 82.37,
+    "leads": 3,
+    "whatsapp": 0
+   }
+  },
+  "14 - [GDASH] - [VID] - [ANÔNIMO] - [PERGUNTA] - Cobrança Errada": {
+   "campanha": "01-br-leads-gestao-energia-forms",
+   "curr": {
+    "qualificados": 5,
+    "crm_leads": 16,
+    "gasto": 137.01,
+    "leads": 13,
+    "whatsapp": 10
+   },
+   "d3": {
+    "qualificados": 4,
+    "crm_leads": 13,
+    "gasto": 107.26,
+    "leads": 10,
+    "whatsapp": 9
+   },
+   "d7": {
+    "qualificados": 5,
+    "crm_leads": 16,
+    "gasto": 137.01,
+    "leads": 13,
+    "whatsapp": 10
+   },
+   "d14": {
+    "qualificados": 5,
+    "crm_leads": 16,
+    "gasto": 160.63,
+    "leads": 13,
+    "whatsapp": 10
+   }
+  },
+  "16 - [ENERGIA] - [VID] - [ANÔNIMO] - [PERGUNTA] - Energia por Assinatura": {
+   "campanha": "01-br-leads-gestao-energia-forms",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.84,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d3": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.67,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.84,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 1.65,
+    "leads": 1,
+    "whatsapp": 0
+   }
+  },
+  "15 - [GERAL] - [VID] - [CLIENTE] - [PROVA SOCIAL] - Depoimento Associação SS": {
+   "campanha": "01-br-leads-gestao-energia-forms",
+   "curr": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 3.01,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d3": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 2.28,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d7": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 3.01,
+    "leads": 0,
+    "whatsapp": 0
+   },
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 6.28,
+    "leads": 0,
+    "whatsapp": 0
+   }
+  },
+  "05-video-hyago-inadimplencia-a": {
+   "campanha": "01-br-leads-gestao-energia-forms",
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.11,
+    "leads": 0,
+    "whatsapp": 0
+   }
+  },
+  "07-video-hyago-retorno-usina-a": {
+   "campanha": "01-br-leads-gestao-energia-forms",
+   "d14": {
+    "qualificados": 0,
+    "crm_leads": 0,
+    "gasto": 0.08,
+    "leads": 0,
+    "whatsapp": 0
+   }
+  }
+ }
+}

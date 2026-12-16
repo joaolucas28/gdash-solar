@@ -1,98 +1,74 @@
 {
  "campanha": "01-br-leads-gestao-energia-forms",
  "periodo": {
-  "INI": "2026-11-01",
+  "INI": "2026-12-01",
   "FIM": "2026-12-14"
  },
  "meta": {
-  "gasto": 2055.32,
-  "impressoes": 50352,
-  "alcance": 18739,
-  "frequencia": 2.687016,
-  "cliques": 579,
-  "leads_gerenciador": 127,
-  "leads_formulario": 127,
+  "gasto": 1120.93,
+  "impressoes": 28776,
+  "alcance": 14173,
+  "frequencia": 2.030339,
+  "cliques": 317,
+  "leads_gerenciador": 71,
+  "leads_formulario": 71,
   "leads_lp": 0,
-  "conversas_whatsapp": 80
+  "conversas_whatsapp": 47
  },
  "crm": {
-  "crm": 110,
-  "qualificados": 23,
-  "demo": 10,
-  "trial": 10,
+  "crm": 63,
+  "qualificados": 12,
+  "demo": 4,
+  "trial": 4,
   "negociacao": 1,
-  "contrato": 1,
-  "venda": 1
+  "contrato": 0,
+  "venda": 0
  },
- "receita": 213.6,
+ "receita": 0,
  "onde_estao": [
   [
    "Aberto · Funil Inbound (Solar) > Descoberta (TF)",
-   50
-  ],
-  [
-   "Aberto · Funil Inbound (Solar) > Aberto (TF)",
-   15
+   41
   ],
   [
    "Aberto · Deals (Solar) > Qualificação (BF)",
-   12
-  ],
-  [
-   "Aberto · Deals (Solar) > Trial",
-   8
-  ],
-  [
-   "Aberto · Funil Inbound (Solar) > Conexão (MF)",
    7
   ],
   [
-   "Perdido · Funil Inbound (Solar) > Descoberta (TF)",
-   6
-  ],
-  [
-   "Aberto · Funil Inbound (Solar) > Nutrição (MF)",
+   "Aberto · Funil Inbound (Solar) > Conexão (MF)",
    5
   ],
   [
-   "Perdido · Funil Inbound (Solar) > Aberto (TF)",
-   4
+   "Aberto · Funil Inbound (Solar) > Nutrição (MF)",
+   3
   ],
   [
-   "Perdido · Deals (Solar) > Trial",
+   "Aberto · Deals (Solar) > Trial",
+   3
+  ],
+  [
+   "Perdido · Funil Inbound (Solar) > Descoberta (TF)",
+   2
+  ],
+  [
+   "Aberto · Deals (Solar) > Negociação",
    1
   ],
   [
-   "Aberto · Eventos > Descoberta (TF)",
+   "Aberto · Reativação > Iniciar reativação",
    1
   ]
  ],
  "motivos_perda": [
   [
-   "Contato Sem Sucesso",
-   4
-  ],
-  [
    "Valor da Assinatura",
-   2
-  ],
-  [
-   "Sem interesse",
-   2
+   1
   ],
   [
    "Numero errado",
    1
-  ],
-  [
-   "Lead duplicado",
-   1
-  ],
-  [
-   "Fora do Perfil de Compra",
-   1
   ]
  ],
- "negocios_antes_do_inicio_excluidos": 6,
- "qualificado_pelo_campo": 11
+ "negocios_antes_do_inicio_excluidos": 53,
+ "qualificado_pelo_campo": 6
 }
