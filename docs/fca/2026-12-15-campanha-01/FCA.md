@@ -56,7 +56,9 @@ Leads do Gerenciador ficam fora da comparação com a base porque, de fevereiro 
 
 [IMAGEM:0_quinzena.png]
 
-## Mês a mês: 01 contra os meses anteriores
+## Mês a mês: todas as campanhas do Meta Ads
+
+Todas as linhas somam todas as campanhas do Meta Ads do mês, inclusive novembro e dezembro. A 01 aparece em separado logo abaixo, para comparar.
 
 | Mês | Investimento | Negócios CRM | Custo por negócio | Qualif. | Lead → Qualif. | **Custo por qualif.** | Qualif. → Demo | Custo por demo | Vendas até hoje |
 |---|---|---|---|---|---|---|---|---|---|
@@ -69,13 +71,37 @@ Leads do Gerenciador ficam fora da comparação com a base porque, de fevereiro 
 | ago | R$ 1.651 | 24 | R$ 69 | 10 | 42% | **R$ 165** | 90% | R$ 183 | 4 |
 | set | R$ 1.943 | 28 | R$ 69 | 6 | 21% | **R$ 324** | 83% | R$ 389 | 0 |
 | out | R$ 4.808 | 41 | R$ 117 | 3 | 7% | **R$ 1.603** | 100% | R$ 1.603 | 0 |
-| **01 nov** | R$ 935 | 47 | R$ 20 | 13 | 28% | **R$ 72** | 54% | R$ 134 | 1 |
-| **01 dez (até 14)** | R$ 1.121 | 64 | R$ 18 | 13 | 20% | **R$ 86** | 31% | R$ 280 | 0 |
-| Resto da conta em nov | R$ 2.811 | 68 | R$ 41 | 9 | 13% | **R$ 312** | | | 0 |
+| **nov** | R$ 3.746 | 115 | R$ 33 | 22 | 19% | **R$ 170** | 50% | R$ 341 | 1 |
+| **dez (até 14)** | R$ 1.920 | 75 | R$ 26 | 14 | 19% | **R$ 137** | 36% | R$ 384 | 1 |
+| *só a 01 em nov* | R$ 935 | 47 | R$ 20 | 13 | 28% | *R$ 72* | 54% | R$ 134 | 1 |
+| *só a 01 em dez* | R$ 1.121 | 64 | R$ 18 | 13 | 20% | *R$ 86* | 31% | R$ 280 | 0 |
 
-Fevereiro a outubro somam todas as campanhas do Meta Ads do mês. "Resto da conta em nov" são as outras campanhas de novembro (02 Black, Look a Like, Black captação, Podcast e Agente de IA, sem o lote de 36 negócios importado de uma vez em 23 e 24/11).
+- **Com todas as campanhas juntas, novembro (R$ 170) e dezembro (R$ 137) ficam 33% e 46% abaixo da base de fevereiro a agosto (R$ 254).** Dezembro só perde para maio (R$ 113), que teve 11 qualificados.
+- **A 01 é o que puxa a conta para baixo:** em novembro ela fez 13 dos 22 qualificados com 25% do gasto, e em dezembro 13 dos 14 com 58% do gasto.
+- Novembro fica sem o lote de 36 negócios do Agente de IA importado de uma vez em 23 e 24/11.
 
 [IMAGEM:1_cpq_mes.png]
+
+**Quem trouxe os qualificados em cada mês** (qualificados · custo por qualificado da campanha no mês)
+
+| Mês | Look a Like | 01 | 02 Black | Black captação | Agente de IA | Teste de Criativos | Eventos | Conta toda |
+|---|---|---|---|---|---|---|---|---|
+| fev | 11 · R$ 211 |  |  |  |  |  | 0 · R$ 2.006 gastos | **11 · R$ 393** |
+| mar | 9 · R$ 375 |  |  |  |  |  | 0 · R$ 81 gastos | **9 · R$ 384** |
+| abr | 8 · R$ 188 |  |  |  |  |  | 0 · R$ 753 gastos | **8 · R$ 282** |
+| mai | 11 · R$ 113 |  |  |  |  |  |  | **11 · R$ 113** |
+| jun | 12 · R$ 99 |  |  |  |  |  | 1 · R$ 1.327 | **13 · R$ 193** |
+| jul | 3 · R$ 355 |  |  |  |  |  |  | **3 · R$ 355** |
+| ago | 8 · R$ 157 |  | 1 · sem gasto |  |  |  | 0 · R$ 399 gastos | **10 · R$ 165** |
+| set | 6 · R$ 253 |  |  |  | 0 · R$ 33 gastos |  | 0 · R$ 392 gastos | **6 · R$ 324** |
+| out | 2 · R$ 997 |  |  | 0 · R$ 290 gastos | 1 · R$ 1.437 |  | 0 · R$ 1.087 gastos | **3 · R$ 1.603** |
+| nov | 0 · R$ 559 gastos | 13 · R$ 72 | 7 · R$ 146 | 1 · R$ 458 | 0 · R$ 174 gastos |  | 0 · R$ 598 gastos | **22 · R$ 170** |
+| dez (até 14) |  | 13 · R$ 86 |  |  |  | 0 · R$ 203 gastos | 0 · R$ 596 gastos | **14 · R$ 137** |
+
+- **Look a Like** inclui os negócios com o campo antigo de UTM "Gestão Energia" (ligação ainda não confirmada).
+- **Eventos** são lives, podcasts, GDASH Cast e feiras. O objetivo era inscrição, e quase nenhum negócio do CRM chega marcado com essas campanhas; por isso aparecem só com o gasto. Em junho, o Energy Summit trouxe 28 negócios e 1 qualificado.
+- A conta toda pode ter 1 qualificado a mais que a soma das colunas: é o negócio do Meta Ads que chegou sem campanha identificada (agosto, novembro e dezembro).
+- Dados do CRM puxados em 16/12, com leads de dezembro até 14/12.
 
 ## A 01 contra as campanhas que rodaram em 2026
 
@@ -104,10 +130,10 @@ Demo aqui é o lead que chegou à fase Demo ou além (Trial, Negociação, Contr
 
 **Mês a mês**
 
-| | fev | mar | abr | mai | jun | jul | ago | set | out | **01 nov** | **01 dez** |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Demos | 7 | 7 | 7 | 7 | 8 | 3 | 9 | 5 | 3 | 7 | 4 |
-| Custo por demo | R$ 618 | R$ 494 | R$ 323 | R$ 178 | R$ 314 | R$ 355 | R$ 183 | R$ 389 | R$ 1.603 | **R$ 134** | **R$ 280** |
+| | fev | mar | abr | mai | jun | jul | ago | set | out | nov (todas) | dez (todas) | **01 nov** | **01 dez** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Demos | 7 | 7 | 7 | 7 | 8 | 3 | 9 | 5 | 3 | 11 | 5 | 7 | 4 |
+| Custo por demo | R$ 618 | R$ 494 | R$ 323 | R$ 178 | R$ 314 | R$ 355 | R$ 183 | R$ 389 | R$ 1.603 | R$ 341 | R$ 384 | **R$ 134** | **R$ 280** |
 
 **Por campanha de 2026**
 

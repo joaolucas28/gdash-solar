@@ -2,7 +2,7 @@
 # Uso: python scripts/fca-graficos.py <atual fim>   -> grava em docs/fca/<atual fim>/
 # Cada item do graficos.json:
 #   arquivo, tipo ('linha', 'barras' ou 'barras_h' para rótulos longos, como anúncios), titulo, subtitulo, x (rótulos), series [{nome, valores}],
-#   'legenda' (opcional, barras_h): posição da legenda, ex.: 'upper right'
+#   'legenda' (opcional): posição da legenda dentro do gráfico, ex.: 'upper right'; sem ela, barras e linha põem a legenda no canto de cima
 #   series pode ter 'notas' (texto para valor vazio, ex.: 'sem gasto'); opcionais: meta (linha tracejada), formato ('reais', 'pct' ou 'num'), faixas [[x início, x fim, rótulo]], destaques [rótulos de x]
 # Paleta de referência do dataviz, tema claro. Um eixo só; até 2 séries por gráfico.
 import json, os, sys
@@ -97,7 +97,8 @@ def grafico(g):
         ax.text(1.005, g['meta'], 'meta\n' + fmt(g['meta'], f), transform=ax.get_yaxis_transform(), ha='left', va='center', fontsize=8.5, color=TXT2)
     ax.set_xticks(range(len(xs)))
     ax.set_xticklabels(xs, rotation=45 if len(xs) > 10 else 0, fontsize=8 if len(xs) > 10 else 9.5)
-    if len(series) > 1: fig.legend(*ax.get_legend_handles_labels(), frameon=False, loc='upper right', bbox_to_anchor=(0.97, 0.97), fontsize=9)
+    if len(series) > 1 and g.get('legenda'): ax.legend(frameon=False, loc=g['legenda'], fontsize=9)
+    elif len(series) > 1: fig.legend(*ax.get_legend_handles_labels(), frameon=False, loc='upper right', bbox_to_anchor=(0.97, 0.97), fontsize=9)
     fig.savefig(f"{OUT}/{g['arquivo']}"); plt.close(fig)
     print('ok', g['arquivo'])
 

@@ -36,8 +36,8 @@
   "arquivo": "1_cpq_mes.png",
   "tipo": "barras",
   "formato": "reais",
-  "titulo": "A 01 tem o qualificado mais barato do ano: R$ 72 em novembro e R$ 86 em dezembro",
-  "subtitulo": "Custo por qualificado por mês de entrada do lead. Fev a out: conta toda. Base fev a ago: R$ 254",
+  "titulo": "Com todas as campanhas, o qualificado saiu a R$ 170 em novembro e R$ 137 em dezembro",
+  "subtitulo": "Custo por qualificado por mês de entrada do lead. Azul: conta toda do Meta Ads. Laranja: só a 01. Base fev a ago: R$ 254",
   "x": [
    "fev",
    "mar",
@@ -48,12 +48,12 @@
    "ago",
    "set",
    "out",
-   "01 nov",
-   "01 dez"
+   "nov",
+   "dez"
   ],
   "series": [
    {
-    "nome": "Custo por qualificado",
+    "nome": "Conta toda (todas as campanhas)",
     "valores": [
      393,
      384,
@@ -64,15 +64,28 @@
      165,
      324,
      1603,
+     170,
+     137
+    ]
+   },
+   {
+    "nome": "Só a 01",
+    "valores": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      72,
      86
     ]
    }
   ],
-  "destaques": [
-   "01 nov",
-   "01 dez"
-  ]
+  "legenda": "upper left"
  },
  {
   "arquivo": "2_campanhas_ano.png",
@@ -109,8 +122,8 @@
   "arquivo": "3_lead_qualificado.png",
   "tipo": "barras",
   "formato": "pct",
-  "titulo": "A parte dos leads da 01 que qualifica ficou na média do ano",
-  "subtitulo": "Lead → Qualificado por mês de entrada. Base fev a ago: 25%. Dezembro ainda matura",
+  "titulo": "A parte dos leads que qualifica ficou perto da média do ano",
+  "subtitulo": "Lead → Qualificado por mês de entrada. Azul: conta toda. Laranja: só a 01. Base fev a ago: 25%. Dezembro ainda matura",
   "x": [
    "fev",
    "mar",
@@ -121,12 +134,12 @@
    "ago",
    "set",
    "out",
-   "01 nov",
-   "01 dez"
+   "nov",
+   "dez"
   ],
   "series": [
    {
-    "nome": "Lead → Qualificado",
+    "nome": "Conta toda (todas as campanhas)",
     "valores": [
      24,
      14,
@@ -137,15 +150,28 @@
      42,
      21,
      7,
+     19,
+     19
+    ]
+   },
+   {
+    "nome": "Só a 01",
+    "valores": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      28,
      20
     ]
    }
   ],
-  "destaques": [
-   "01 nov",
-   "01 dez"
-  ]
+  "legenda": "upper left"
  },
  {
   "arquivo": "4_semanas_01.png",
@@ -235,8 +261,8 @@
   "arquivo": "7_custo_demo_mes.png",
   "tipo": "barras",
   "formato": "reais",
-  "titulo": "A demo da 01 custa R$ 187, contra R$ 344 na base: 46% mais barata",
-  "subtitulo": "Por mês de entrada do lead. Fev a out: conta toda (base fev a ago: R$ 344). Laranja: só a 01. Dezembro ainda vai cair",
+  "titulo": "Custo por demo: R$ 341 em novembro e R$ 384 em dezembro na conta toda",
+  "subtitulo": "Por mês de entrada do lead. Azul: conta toda. Laranja: só a 01 (R$ 134 e R$ 280). Base fev a ago: R$ 344. Dezembro ainda vai cair",
   "x": [
    "fev",
    "mar",
@@ -247,12 +273,12 @@
    "ago",
    "set",
    "out",
-   "01 nov",
-   "01 dez"
+   "nov",
+   "dez"
   ],
   "series": [
    {
-    "nome": "Custo por demo",
+    "nome": "Conta toda (todas as campanhas)",
     "valores": [
      618,
      494,
@@ -263,15 +289,28 @@
      183,
      389,
      1603,
+     341,
+     384
+    ]
+   },
+   {
+    "nome": "Só a 01",
+    "valores": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
      134,
      280
     ]
    }
   ],
-  "destaques": [
-   "01 nov",
-   "01 dez"
-  ]
+  "legenda": "upper left"
  },
  {
   "arquivo": "8_tempo_ate_venda.png",

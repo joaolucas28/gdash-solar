@@ -3,7 +3,7 @@
 // Por campanha (mesmas regras de origem, apelido e qualificado do crm-funil-meta.mjs): mídia do Gerenciador (gasto,
 // impressões, cliques, leads formulário + LP, WhatsApp, dias com gasto), funil do CRM até a venda, perfil do lead
 // (Público Alvo?, Fit Comercial, Funcionários), motivos de perda, qualificados em até 14 dias do lead (mesma maturação)
-// e leads por mês. Grava dados/crm/comparar-campanhas-<fim>.json só com agregados (sem nome, e-mail, telefone ou empresa).
+// e leads e gasto por mês. Grava dados/crm/comparar-campanhas-<fim>.json só com agregados (sem nome, e-mail, telefone ou empresa).
 import 'dotenv/config';
 import { writeFileSync } from 'fs';
 
@@ -79,6 +79,7 @@ for (const r of diario) if (+r.spend > 0) {
   m.primeiro_dia = !m.primeiro_dia || r.date_start < m.primeiro_dia ? r.date_start : m.primeiro_dia;
   m.ultimo_dia = !m.ultimo_dia || r.date_start > m.ultimo_dia ? r.date_start : m.ultimo_dia;
   m.dias_com_gasto = (m.dias_com_gasto || 0) + 1;
+  const gm = m.gasto_por_mes ||= {}; gm[r.date_start.slice(0, 7)] = (gm[r.date_start.slice(0, 7)] || 0) + +r.spend;
 }
 for (const d of deals) {
   const dia = dataSP(d.created_at);

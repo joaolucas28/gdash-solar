@@ -60,7 +60,7 @@
     "Demo": 2,
     "1º contato - apresentação": 10,
     "Trial": 5,
-    "Descoberta (TF)": 7
+    "Iniciar reativação": 7
    }
   },
   "2026-02": {
@@ -549,14 +549,14 @@
    "em_deals": 22,
    "demo": 11,
    "trial": 10,
-   "negociacao": 1,
+   "negociacao": 3,
    "contrato": 1,
    "venda": 1,
-   "perdido": 46,
-   "aberto": 68,
+   "perdido": 47,
+   "aberto": 67,
    "receita": 213.6,
-   "qual_perdido": 4,
-   "qual_aberto": 17,
+   "qual_perdido": 5,
+   "qual_aberto": 16,
    "venda_30d": 1,
    "venda_60d": 1,
    "venda_90d": 1,
@@ -580,7 +580,7 @@
    "perda_depois": [
     [
      "Valor da Assinatura",
-     2
+     3
     ],
     [
      "Lead duplicado",
@@ -592,32 +592,33 @@
     ]
    ],
    "abertos_qualificados_por_fase": {
-    "Trial": 7,
-    "Qualificação (BF)": 10
+    "Negociação": 2,
+    "Qualificação (BF)": 10,
+    "Trial": 4
    }
   },
   "2026-12": {
-   "gasto": 1919.56,
+   "gasto": 1919.75,
    "form_lp": 75,
    "whatsapp": 50,
    "lead": 75,
-   "qualificado": 11,
-   "em_deals": 10,
-   "demo": 4,
-   "trial": 4,
-   "negociacao": 1,
+   "qualificado": 14,
+   "em_deals": 13,
+   "demo": 5,
+   "trial": 5,
+   "negociacao": 2,
    "contrato": 1,
    "venda": 1,
    "perdido": 6,
    "aberto": 68,
    "receita": 267,
    "qual_perdido": 0,
-   "qual_aberto": 10,
+   "qual_aberto": 13,
    "venda_30d": 1,
    "venda_60d": 1,
    "venda_90d": 1,
    "idade_media_dias": -1,
-   "dias_qualificar_mediana": 6,
+   "dias_qualificar_mediana": 5,
    "dias_venda_mediana": 7,
    "perda_antes": [
     [
@@ -635,7 +636,8 @@
    ],
    "perda_depois": [],
    "abertos_qualificados_por_fase": {
-    "Qualificação (BF)": 6,
+    "Qualificação (BF)": 8,
+    "Negociação": 1,
     "Nutrição (MF)": 1,
     "Trial": 3
    }
@@ -712,7 +714,7 @@
  "conta_por_mes": {
   "2026-12": {
    "negocios": 214,
-   "qualificado": 27,
+   "qualificado": 30,
    "venda": 3,
    "venda_Meta Ads": 1,
    "neg_Meta Ads": 75,
@@ -845,7 +847,7 @@
   },
   "2026-01": {
    "negocios": 212,
-   "qualificado": 143,
+   "qualificado": 144,
    "venda": 23,
    "venda_Outras": 17,
    "neg_Outras": 80,
