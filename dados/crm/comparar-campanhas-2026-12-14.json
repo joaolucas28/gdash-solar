@@ -1,34 +1,34 @@
 {
  "periodo": {
-  "inicio": "2026-11-01",
+  "inicio": "2026-01-01",
   "fim": "2026-12-14"
  },
  "foco": "01-br-leads-gestao-energia-forms",
  "campanhas": {
   "[Look a Like Signup (-) Pagantes] Brasil (Mkt)": {
    "midia": {
-    "gasto": 558.84,
-    "impressoes": 8004,
-    "cliques": 185,
-    "leads_gerenciador": 8,
-    "whatsapp": 0,
-    "primeiro_dia": "2026-11-01",
+    "gasto": 18274.11,
+    "impressoes": 440941,
+    "cliques": 6039,
+    "leads_gerenciador": 795,
+    "whatsapp": 28,
+    "primeiro_dia": "2026-01-01",
     "ultimo_dia": "2026-11-12",
-    "dias_com_gasto": 12
+    "dias_com_gasto": 316
    },
    "crm": {
-    "lead": 5,
-    "qualificado": 0,
-    "demo": 0,
-    "trial": 0,
-    "negociacao": 0,
-    "contrato": 0,
-    "venda": 0,
-    "perdido": 3,
-    "aberto": 2,
-    "lead_com_14d": 5,
-    "qualif_em_14d": 0,
-    "qualif_com_data": 0
+    "lead": 80,
+    "qualificado": 15,
+    "demo": 13,
+    "trial": 10,
+    "negociacao": 6,
+    "contrato": 4,
+    "venda": 3,
+    "perdido": 67,
+    "aberto": 10,
+    "lead_com_14d": 80,
+    "qualif_em_14d": 7,
+    "qualif_com_data": 12
    },
    "por_mes": {
     "2026-11": {
@@ -44,50 +44,370 @@
      "lead_com_14d": 5,
      "qualif_em_14d": 0,
      "qualif_com_data": 0
+    },
+    "2026-10": {
+     "lead": 31,
+     "qualificado": 1,
+     "demo": 1,
+     "trial": 1,
+     "negociacao": 1,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 27,
+     "aberto": 4,
+     "lead_com_14d": 31,
+     "qualif_em_14d": 1,
+     "qualif_com_data": 1
+    },
+    "2026-09": {
+     "lead": 26,
+     "qualificado": 6,
+     "demo": 5,
+     "trial": 2,
+     "negociacao": 1,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 24,
+     "aberto": 2,
+     "lead_com_14d": 26,
+     "qualif_em_14d": 3,
+     "qualif_com_data": 5
+    },
+    "2026-08": {
+     "lead": 14,
+     "qualificado": 5,
+     "demo": 4,
+     "trial": 4,
+     "negociacao": 4,
+     "contrato": 4,
+     "venda": 3,
+     "perdido": 10,
+     "aberto": 1,
+     "lead_com_14d": 14,
+     "qualif_em_14d": 3,
+     "qualif_com_data": 3
+    },
+    "2026-05": {
+     "lead": 2,
+     "qualificado": 2,
+     "demo": 2,
+     "trial": 2,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 1,
+     "aberto": 1,
+     "lead_com_14d": 2,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 2
+    },
+    "2026-03": {
+     "lead": 1,
+     "qualificado": 0,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 1,
+     "aberto": 0,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
+    },
+    "2026-01": {
+     "lead": 1,
+     "qualificado": 1,
+     "demo": 1,
+     "trial": 1,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 1,
+     "aberto": 0,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 1
     }
    },
    "perdas_antes": {
-    "Sem interesse": 1,
-    "Busca outra solução": 1,
-    "Fora do Perfil de Compra": 1
+    "Sem interesse": 5,
+    "Busca outra solução": 4,
+    "Fora do Perfil de Compra": 6,
+    "Numero errado": 4,
+    "Contato Sem Sucesso": 29,
+    "Quer retornar no futuro": 1,
+    "Bloqueou": 5,
+    "Ainda não iniciou a operação": 2,
+    "Lead duplicado": 1
    },
-   "perdas_depois": {},
+   "perdas_depois": {
+    "Sem Avanços na Negociação": 4,
+    "Contato Sem Sucesso": 1,
+    "Fora do Perfil de Compra": 1,
+    "Sem Retorno Pós-proposta": 1,
+    "Plataforma própria": 1,
+    "Sem interesse": 2
+   },
    "publico_alvo": {
-    "true": 3,
-    "false": 2
+    "true": 31,
+    "false": 49
    },
    "fit": {
-    "0": 4,
-    "(vazio)": 1
+    "0": 56,
+    "23": 1,
+    "160": 1,
+    "(vazio)": 6,
+    "0.30000000000000004": 6,
+    "3.5": 1,
+    "2.3": 1,
+    "207.10000000000002": 1,
+    "5.1000000000000005": 1,
+    "680.3": 1,
+    "5.5200000000000005": 1,
+    "303.7": 1,
+    "1.7000000000000002": 1,
+    "119.1": 1,
+    "30.3": 1
    },
    "funcionarios": {
-    "0": 5
+    "0": 63,
+    "3": 17
    }
+  },
+  "Live - Captação 11/02/26 - Tatiane v1": {
+   "midia": {
+    "gasto": 484.85,
+    "impressoes": 15000,
+    "cliques": 226,
+    "leads_gerenciador": 152,
+    "whatsapp": 0,
+    "primeiro_dia": "2026-01-31",
+    "ultimo_dia": "2026-02-02",
+    "dias_com_gasto": 3
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
+  },
+  "Live - Captação 11/02/26 - Tatiane v2": {
+   "midia": {
+    "gasto": 984.7,
+    "impressoes": 27591,
+    "cliques": 297,
+    "leads_gerenciador": 260,
+    "whatsapp": 2,
+    "primeiro_dia": "2026-02-02",
+    "ultimo_dia": "2026-02-11",
+    "dias_com_gasto": 10
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
+  },
+  "Live - Captação 02/03 - Juliana": {
+   "midia": {
+    "gasto": 787.87,
+    "impressoes": 23569,
+    "cliques": 224,
+    "leads_gerenciador": 188,
+    "whatsapp": 0,
+    "primeiro_dia": "2026-02-19",
+    "ultimo_dia": "2026-03-02",
+    "dias_com_gasto": 12
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
+  },
+  "Live - Captação 014/04 - Pedro Vasconcelos": {
+   "midia": {
+    "gasto": 483.52,
+    "impressoes": 18792,
+    "cliques": 276,
+    "leads_gerenciador": 226,
+    "whatsapp": 0,
+    "primeiro_dia": "2026-04-08",
+    "ultimo_dia": "2026-04-14",
+    "dias_com_gasto": 7
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
+  },
+  "Captação - Intersolar Nordeste 2026": {
+   "midia": {
+    "gasto": 132.29,
+    "impressoes": 2827,
+    "cliques": 55,
+    "leads_gerenciador": 8,
+    "whatsapp": 0,
+    "primeiro_dia": "2026-04-27",
+    "ultimo_dia": "2026-04-29",
+    "dias_com_gasto": 3
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
+  },
+  "Divulgação - Intersolar Nordeste 2026": {
+   "midia": {
+    "gasto": 136.97,
+    "impressoes": 110550,
+    "cliques": 39,
+    "leads_gerenciador": 0,
+    "whatsapp": 0,
+    "primeiro_dia": "2026-04-28",
+    "ultimo_dia": "2026-04-29",
+    "dias_com_gasto": 2
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
+  },
+  "Live - Captação 30/06 -Juliana #2": {
+   "midia": {
+    "gasto": 867.05,
+    "impressoes": 23482,
+    "cliques": 359,
+    "leads_gerenciador": 210,
+    "whatsapp": 1,
+    "primeiro_dia": "2026-06-20",
+    "ultimo_dia": "2026-06-30",
+    "dias_com_gasto": 11
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
+  },
+  "Captação Energy Summit 2026": {
+   "midia": {
+    "gasto": 460.31,
+    "impressoes": 9104,
+    "cliques": 190,
+    "leads_gerenciador": 47,
+    "whatsapp": 2,
+    "primeiro_dia": "2026-06-22",
+    "ultimo_dia": "2026-06-25",
+    "dias_com_gasto": 4
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
+  },
+  "Captação - Intersolar SA 2026": {
+   "midia": {
+    "gasto": 230.28,
+    "impressoes": 4166,
+    "cliques": 92,
+    "leads_gerenciador": 5,
+    "whatsapp": 0,
+    "primeiro_dia": "2026-08-24",
+    "ultimo_dia": "2026-08-27",
+    "dias_com_gasto": 4
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
+  },
+  "Divulgação - Intersolar SA 2026": {
+   "midia": {
+    "gasto": 168.35,
+    "impressoes": 94555,
+    "cliques": 63,
+    "leads_gerenciador": 0,
+    "whatsapp": 1,
+    "primeiro_dia": "2026-08-24",
+    "ultimo_dia": "2026-08-27",
+    "dias_com_gasto": 5
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
+  },
+  "Podcast - Captação 06/10 - Luan Ramos": {
+   "midia": {
+    "gasto": 825.93,
+    "impressoes": 17700,
+    "cliques": 261,
+    "leads_gerenciador": 40,
+    "whatsapp": 0,
+    "primeiro_dia": "2026-09-28",
+    "ultimo_dia": "2026-10-06",
+    "dias_com_gasto": 9
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
   },
   "Captação Agente de IA (29/09)": {
    "midia": {
-    "gasto": 174.02,
-    "impressoes": 3560,
-    "cliques": 141,
-    "leads_gerenciador": 0,
-    "whatsapp": 0,
-    "primeiro_dia": "2026-11-01",
+    "gasto": 1643.91,
+    "impressoes": 23442,
+    "cliques": 1290,
+    "leads_gerenciador": 48,
+    "whatsapp": 1,
+    "primeiro_dia": "2026-09-30",
     "ultimo_dia": "2026-11-09",
-    "dias_com_gasto": 9
+    "dias_com_gasto": 41
    },
    "crm": {
-    "lead": 36,
-    "qualificado": 0,
-    "demo": 0,
-    "trial": 0,
-    "negociacao": 0,
+    "lead": 44,
+    "qualificado": 1,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 1,
     "contrato": 0,
     "venda": 0,
-    "perdido": 13,
-    "aberto": 23,
-    "lead_com_14d": 36,
-    "qualif_em_14d": 0,
-    "qualif_com_data": 0
+    "perdido": 20,
+    "aberto": 24,
+    "lead_com_14d": 44,
+    "qualif_em_14d": 1,
+    "qualif_com_data": 1
    },
    "por_mes": {
     "2026-11": {
@@ -103,52 +423,72 @@
      "lead_com_14d": 36,
      "qualif_em_14d": 0,
      "qualif_com_data": 0
+    },
+    "2026-10": {
+     "lead": 7,
+     "qualificado": 1,
+     "demo": 1,
+     "trial": 1,
+     "negociacao": 1,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 6,
+     "aberto": 1,
+     "lead_com_14d": 7,
+     "qualif_em_14d": 1,
+     "qualif_com_data": 1
+    },
+    "2026-09": {
+     "lead": 1,
+     "qualificado": 0,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 1,
+     "aberto": 0,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
     }
    },
    "perdas_antes": {
     "Fora do Perfil de Compra": 3,
     "Acessou por engano": 5,
-    "Sem Contato": 2,
+    "Sem Contato": 3,
     "Numero errado": 2,
-    "Lead duplicado": 1
+    "Lead duplicado": 2,
+    "Contato Sem Sucesso": 3,
+    "Bloqueou": 1,
+    "Sem interesse": 1
    },
    "perdas_depois": {},
    "publico_alvo": {
-    "false": 36
+    "false": 42,
+    "true": 2
    },
    "fit": {
-    "0": 36
+    "0": 42,
+    "72.3": 1,
+    "53.7": 1
    },
    "funcionarios": {
+    "0": 6,
+    "3": 2,
     "": 36
    }
   },
-  "Captação: Expo Solar Colômbia 2026": {
-   "midia": {
-    "gasto": 0,
-    "impressoes": 0,
-    "cliques": 0,
-    "leads_gerenciador": 0,
-    "whatsapp": 0
-   },
-   "crm": {},
-   "por_mes": {},
-   "perdas_antes": {},
-   "perdas_depois": {},
-   "publico_alvo": {},
-   "fit": {},
-   "funcionarios": {}
-  },
   "Black 2026 (campanhas de captação de novembro)": {
    "midia": {
-    "gasto": 457.53000000000003,
-    "impressoes": 7488,
-    "cliques": 288,
-    "leads_gerenciador": 24,
-    "whatsapp": 10,
-    "primeiro_dia": "2026-11-01",
+    "gasto": 747.55,
+    "impressoes": 15749,
+    "cliques": 530,
+    "leads_gerenciador": 30,
+    "whatsapp": 12,
+    "primeiro_dia": "2026-10-26",
     "ultimo_dia": "2026-11-13",
-    "dias_com_gasto": 16
+    "dias_com_gasto": 23
    },
    "crm": {
     "lead": 37,
@@ -201,6 +541,25 @@
     "0": 36,
     "3": 1
    }
+  },
+  "Captação: Expo Solar Colômbia 2026": {
+   "midia": {
+    "gasto": 653.62,
+    "impressoes": 29708,
+    "cliques": 449,
+    "leads_gerenciador": 70,
+    "whatsapp": 1,
+    "primeiro_dia": "2026-10-27",
+    "ultimo_dia": "2026-10-31",
+    "dias_com_gasto": 5
+   },
+   "crm": {},
+   "por_mes": {},
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {},
+   "fit": {},
+   "funcionarios": {}
   },
   "Podcast - Captação 10/11 - Eduardo Aguiar": {
    "midia": {
@@ -331,18 +690,18 @@
     "dias_com_gasto": 18
    },
    "crm": {
-    "lead": 23,
-    "qualificado": 7,
-    "demo": 3,
-    "trial": 2,
+    "lead": 24,
+    "qualificado": 8,
+    "demo": 4,
+    "trial": 3,
     "negociacao": 0,
     "contrato": 0,
     "venda": 0,
     "perdido": 10,
-    "aberto": 13,
-    "lead_com_14d": 22,
+    "aberto": 14,
+    "lead_com_14d": 23,
     "qualif_em_14d": 2,
-    "qualif_com_data": 3
+    "qualif_com_data": 4
    },
    "por_mes": {
     "2026-12": {
@@ -372,6 +731,20 @@
      "lead_com_14d": 22,
      "qualif_em_14d": 2,
      "qualif_com_data": 3
+    },
+    "2026-08": {
+     "lead": 1,
+     "qualificado": 1,
+     "demo": 1,
+     "trial": 1,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 0,
+     "aberto": 1,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 1
     }
    },
    "perdas_antes": {
@@ -386,7 +759,7 @@
     "Fechou com Concorrente": 1
    },
    "publico_alvo": {
-    "false": 15,
+    "false": 16,
     "true": 8
    },
    "fit": {
@@ -397,11 +770,12 @@
     "1.1": 1,
     "3.3": 1,
     "19.3": 1,
-    "1.9000000000000001": 1
+    "1.9000000000000001": 1,
+    "264.4": 1
    },
    "funcionarios": {
     "0": 1,
-    "3": 7,
+    "3": 8,
     "": 15
    }
   },
@@ -499,16 +873,16 @@
   "(sem UTM Campaign)": {
    "midia": {},
    "crm": {
-    "lead": 5,
-    "qualificado": 0,
-    "demo": 0,
-    "trial": 0,
-    "negociacao": 0,
-    "contrato": 0,
-    "venda": 0,
+    "lead": 7,
+    "qualificado": 1,
+    "demo": 1,
+    "trial": 1,
+    "negociacao": 1,
+    "contrato": 1,
+    "venda": 1,
     "perdido": 2,
-    "aberto": 3,
-    "lead_com_14d": 1,
+    "aberto": 4,
+    "lead_com_14d": 3,
     "qualif_em_14d": 0,
     "qualif_com_data": 0
    },
@@ -540,6 +914,34 @@
      "lead_com_14d": 1,
      "qualif_em_14d": 0,
      "qualif_com_data": 0
+    },
+    "2026-10": {
+     "lead": 1,
+     "qualificado": 0,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 0,
+     "aberto": 1,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
+    },
+    "2026-08": {
+     "lead": 1,
+     "qualificado": 1,
+     "demo": 1,
+     "trial": 1,
+     "negociacao": 1,
+     "contrato": 1,
+     "venda": 1,
+     "perdido": 0,
+     "aberto": 0,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
     }
    },
    "perdas_antes": {
@@ -549,14 +951,15 @@
    "perdas_depois": {},
    "publico_alvo": {
     "(vazio)": 3,
-    "false": 2
+    "false": 3,
+    "true": 1
    },
    "fit": {
-    "0": 2,
+    "0": 4,
     "(vazio)": 3
    },
    "funcionarios": {
-    "0": 1,
+    "0": 3,
     "(vazio)": 3,
     "": 1
    }
@@ -612,16 +1015,16 @@
   "trial-search": {
    "midia": {},
    "crm": {
-    "lead": 1,
+    "lead": 4,
     "qualificado": 1,
     "demo": 1,
     "trial": 1,
     "negociacao": 0,
     "contrato": 0,
     "venda": 0,
-    "perdido": 0,
+    "perdido": 3,
     "aberto": 1,
-    "lead_com_14d": 1,
+    "lead_com_14d": 4,
     "qualif_em_14d": 1,
     "qualif_com_data": 1
    },
@@ -639,17 +1042,52 @@
      "lead_com_14d": 1,
      "qualif_em_14d": 1,
      "qualif_com_data": 1
+    },
+    "2026-09": {
+     "lead": 1,
+     "qualificado": 0,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 1,
+     "aberto": 0,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
+    },
+    "2026-08": {
+     "lead": 2,
+     "qualificado": 0,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 2,
+     "aberto": 0,
+     "lead_com_14d": 2,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
     }
    },
-   "perdas_antes": {},
+   "perdas_antes": {
+    "Fora do Perfil de Compra": 1,
+    "Numero errado": 1,
+    "Contratou uma comercializadora": 1
+   },
    "perdas_depois": {},
    "publico_alvo": {
-    "true": 1
+    "true": 2,
+    "false": 2
    },
    "fit": {
+    "0": 3,
     "500.3": 1
    },
    "funcionarios": {
+    "0": 3,
     "3": 1
    }
   },
@@ -686,6 +1124,506 @@
     }
    },
    "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {
+    "false": 1
+   },
+   "fit": {
+    "0": 1
+   },
+   "funcionarios": {
+    "0": 1
+   }
+  },
+  "leadsexposolar": {
+   "midia": {},
+   "crm": {
+    "lead": 1,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 0,
+    "aberto": 1,
+    "lead_com_14d": 1,
+    "qualif_em_14d": 0,
+    "qualif_com_data": 0
+   },
+   "por_mes": {
+    "2026-10": {
+     "lead": 1,
+     "qualificado": 0,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 0,
+     "aberto": 1,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
+    }
+   },
+   "perdas_antes": {},
+   "perdas_depois": {},
+   "publico_alvo": {
+    "false": 1
+   },
+   "fit": {
+    "0": 1
+   },
+   "funcionarios": {
+    "0": 1
+   }
+  },
+  "(campo UTM antigo) Gestão Energia - IG": {
+   "midia": {},
+   "crm": {
+    "lead": 289,
+    "qualificado": 112,
+    "demo": 56,
+    "trial": 43,
+    "negociacao": 30,
+    "contrato": 21,
+    "venda": 19,
+    "perdido": 189,
+    "aberto": 81,
+    "lead_com_14d": 289,
+    "qualif_em_14d": 45,
+    "qualif_com_data": 61
+   },
+   "por_mes": {
+    "2026-10": {
+     "lead": 1,
+     "qualificado": 1,
+     "demo": 1,
+     "trial": 1,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 0,
+     "aberto": 1,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 1,
+     "qualif_com_data": 1
+    },
+    "2026-08": {
+     "lead": 5,
+     "qualificado": 3,
+     "demo": 3,
+     "trial": 3,
+     "negociacao": 3,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 5,
+     "aberto": 0,
+     "lead_com_14d": 5,
+     "qualif_em_14d": 2,
+     "qualif_com_data": 2
+    },
+    "2026-07": {
+     "lead": 13,
+     "qualificado": 3,
+     "demo": 3,
+     "trial": 2,
+     "negociacao": 2,
+     "contrato": 2,
+     "venda": 2,
+     "perdido": 11,
+     "aberto": 0,
+     "lead_com_14d": 13,
+     "qualif_em_14d": 2,
+     "qualif_com_data": 3
+    },
+    "2026-06": {
+     "lead": 31,
+     "qualificado": 12,
+     "demo": 8,
+     "trial": 6,
+     "negociacao": 4,
+     "contrato": 3,
+     "venda": 2,
+     "perdido": 29,
+     "aberto": 0,
+     "lead_com_14d": 31,
+     "qualif_em_14d": 7,
+     "qualif_com_data": 8
+    },
+    "2026-05": {
+     "lead": 23,
+     "qualificado": 9,
+     "demo": 5,
+     "trial": 4,
+     "negociacao": 1,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 18,
+     "aberto": 5,
+     "lead_com_14d": 23,
+     "qualif_em_14d": 6,
+     "qualif_com_data": 7
+    },
+    "2026-04": {
+     "lead": 34,
+     "qualificado": 8,
+     "demo": 7,
+     "trial": 5,
+     "negociacao": 4,
+     "contrato": 2,
+     "venda": 2,
+     "perdido": 24,
+     "aberto": 8,
+     "lead_com_14d": 34,
+     "qualif_em_14d": 5,
+     "qualif_com_data": 8
+    },
+    "2026-03": {
+     "lead": 62,
+     "qualificado": 9,
+     "demo": 7,
+     "trial": 5,
+     "negociacao": 4,
+     "contrato": 4,
+     "venda": 3,
+     "perdido": 36,
+     "aberto": 23,
+     "lead_com_14d": 62,
+     "qualif_em_14d": 6,
+     "qualif_com_data": 8
+    },
+    "2026-02": {
+     "lead": 42,
+     "qualificado": 10,
+     "demo": 7,
+     "trial": 5,
+     "negociacao": 5,
+     "contrato": 5,
+     "venda": 5,
+     "perdido": 28,
+     "aberto": 9,
+     "lead_com_14d": 42,
+     "qualif_em_14d": 6,
+     "qualif_com_data": 8
+    },
+    "2026-01": {
+     "lead": 78,
+     "qualificado": 57,
+     "demo": 15,
+     "trial": 12,
+     "negociacao": 7,
+     "contrato": 5,
+     "venda": 5,
+     "perdido": 38,
+     "aberto": 35,
+     "lead_com_14d": 78,
+     "qualif_em_14d": 10,
+     "qualif_com_data": 16
+    }
+   },
+   "perdas_antes": {
+    "Contato Sem Sucesso": 42,
+    "Fora do Perfil de Compra": 17,
+    "Numero errado": 10,
+    "Quer retornar no futuro": 18,
+    "Quer uma comercializadora de creditos": 11,
+    "Sem interesse": 10,
+    "Falta do Gerador de Proposta": 2,
+    "Valor da Assinatura": 1,
+    "Ainda não iniciou a operação": 2,
+    "Problemas financeiros": 1,
+    "Sem Contato": 3,
+    "Lead duplicado": 4,
+    "Lead Não Qualificado": 2,
+    "Saiu do setor": 1,
+    "Fechou com Concorrente": 2
+   },
+   "perdas_depois": {
+    "Quer retornar no futuro": 5,
+    "Valor da Assinatura": 4,
+    "Sem Avanços na Negociação": 6,
+    "Sem Retorno Pós-proposta": 6,
+    "Fechou com Concorrente": 4,
+    "Contato Sem Sucesso": 22,
+    "Sem interesse": 5,
+    "Saiu do setor": 4,
+    "Bloqueou": 1,
+    "Preferiu seguir com desenvolvimento próprio": 1,
+    "Lead Não Qualificado": 1,
+    "Fora do Perfil de Compra": 2,
+    "Quer uma comercializadora de creditos": 1,
+    "Numero errado": 1
+   },
+   "publico_alvo": {
+    "true": 5,
+    "false": 284
+   },
+   "fit": {
+    "0": 159,
+    "12": 1,
+    "20": 1,
+    "27": 1,
+    "40": 1,
+    "100": 1,
+    "110": 2,
+    "152": 1,
+    "200": 1,
+    "250": 1,
+    "287": 1,
+    "290": 1,
+    "14.3": 1,
+    "7.8999999999999995": 1,
+    "91.3": 1,
+    "(vazio)": 65,
+    "41.3": 1,
+    "77.6": 1,
+    "63.7": 1,
+    "223.5": 1,
+    "30.5": 1,
+    "5.800000000000001": 1,
+    "8.545": 1,
+    "16.900000000000002": 1,
+    "3.9000000000000004": 1,
+    "7.800000000000001": 1,
+    "21.6": 1,
+    "140.2": 1,
+    "4.9": 1,
+    "12.3": 1,
+    "27.3": 1,
+    "14.6": 1,
+    "3.3": 1,
+    "110.3": 1,
+    "555.4": 1,
+    "81.1": 1,
+    "94.3": 1,
+    "40.3": 1,
+    "874.8": 1,
+    "316.5": 1,
+    "200.3": 2,
+    "156.3": 1,
+    "20.3": 1,
+    "60.3": 1,
+    "118.38000000000001": 1,
+    "5.3": 1,
+    "2.9000000000000004": 1,
+    "500.4": 1,
+    "201.9": 1,
+    "3012.9": 1,
+    "45.4": 1,
+    "50.3": 1,
+    "117.8": 1,
+    "24.9": 1,
+    "550.3": 1,
+    "271.3": 1,
+    "448.5": 1,
+    "70.8": 1,
+    "442.5": 1,
+    "80.8": 1,
+    "25.4": 1,
+    "1058.2": 1,
+    "10.3": 1,
+    "6.3": 1,
+    "22.4": 1
+   },
+   "funcionarios": {
+    "0": 105,
+    "2": 2,
+    "3": 47,
+    "4": 1,
+    "5": 1,
+    "03": 2,
+    "": 131
+   }
+  },
+  "(campo UTM antigo) Gestão Energia - FB": {
+   "midia": {},
+   "crm": {
+    "lead": 5,
+    "qualificado": 2,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 4,
+    "aberto": 1,
+    "lead_com_14d": 5,
+    "qualif_em_14d": 1,
+    "qualif_com_data": 1
+   },
+   "por_mes": {
+    "2026-08": {
+     "lead": 1,
+     "qualificado": 0,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 1,
+     "aberto": 0,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
+    },
+    "2026-03": {
+     "lead": 1,
+     "qualificado": 0,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 0,
+     "aberto": 1,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
+    },
+    "2026-02": {
+     "lead": 2,
+     "qualificado": 1,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 2,
+     "aberto": 0,
+     "lead_com_14d": 2,
+     "qualif_em_14d": 1,
+     "qualif_com_data": 1
+    },
+    "2026-01": {
+     "lead": 1,
+     "qualificado": 1,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 1,
+     "aberto": 0,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
+    }
+   },
+   "perdas_antes": {
+    "Contato Sem Sucesso": 1,
+    "Lead duplicado": 1
+   },
+   "perdas_depois": {
+    "Contato Sem Sucesso": 1,
+    "Quer uma comercializadora de creditos": 1
+   },
+   "publico_alvo": {
+    "false": 5
+   },
+   "fit": {
+    "0": 2,
+    "1.3": 1,
+    "445.4": 1,
+    "(vazio)": 1
+   },
+   "funcionarios": {
+    "0": 3,
+    "3": 1,
+    "4": 1
+   }
+  },
+  "(campo UTM antigo) Captação Energy Summit 2026": {
+   "midia": {},
+   "crm": {
+    "lead": 28,
+    "qualificado": 1,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 27,
+    "aberto": 1,
+    "lead_com_14d": 28,
+    "qualif_em_14d": 0,
+    "qualif_com_data": 0
+   },
+   "por_mes": {
+    "2026-06": {
+     "lead": 28,
+     "qualificado": 1,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 27,
+     "aberto": 1,
+     "lead_com_14d": 28,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
+    }
+   },
+   "perdas_antes": {
+    "Fora do Perfil de Compra": 15,
+    "Quer retornar no futuro": 1,
+    "Contato Sem Sucesso": 7,
+    "Valor da Assinatura": 1,
+    "Numero errado": 1,
+    "Sem interesse": 1
+   },
+   "perdas_depois": {
+    "Fechou com Concorrente": 1
+   },
+   "publico_alvo": {
+    "false": 28
+   },
+   "fit": {
+    "0": 27,
+    "(vazio)": 1
+   },
+   "funcionarios": {
+    "0": 24,
+    "": 4
+   }
+  },
+  "teste-14-dias": {
+   "midia": {},
+   "crm": {
+    "lead": 1,
+    "qualificado": 0,
+    "demo": 0,
+    "trial": 0,
+    "negociacao": 0,
+    "contrato": 0,
+    "venda": 0,
+    "perdido": 1,
+    "aberto": 0,
+    "lead_com_14d": 1,
+    "qualif_em_14d": 0,
+    "qualif_com_data": 0
+   },
+   "por_mes": {
+    "2026-02": {
+     "lead": 1,
+     "qualificado": 0,
+     "demo": 0,
+     "trial": 0,
+     "negociacao": 0,
+     "contrato": 0,
+     "venda": 0,
+     "perdido": 1,
+     "aberto": 0,
+     "lead_com_14d": 1,
+     "qualif_em_14d": 0,
+     "qualif_com_data": 0
+    }
+   },
+   "perdas_antes": {
+    "Lead Não Qualificado": 1
+   },
    "perdas_depois": {},
    "publico_alvo": {
     "false": 1

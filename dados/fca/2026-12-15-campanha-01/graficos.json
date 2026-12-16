@@ -42,45 +42,34 @@
   ]
  },
  {
-  "arquivo": "2_custo_negocio.png",
-  "tipo": "barras",
+  "arquivo": "2_campanhas_ano.png",
+  "tipo": "barras_h",
   "formato": "reais",
-  "titulo": "O que mudou foi o preço: o negócio no CRM da 01 custa R$ 18 a R$ 20",
-  "subtitulo": "Custo por negócio do Meta Ads no CRM, por mês. Base fev a ago: R$ 63",
+  "titulo": "A 01 tem o qualificado mais barato de todas as campanhas do ano",
+  "subtitulo": "Custo por qualificado por campanha em 2026 e quanto a 01 sai mais barata que cada uma",
   "x": [
-   "fev",
-   "mar",
-   "abr",
-   "mai",
-   "jun",
-   "jul",
-   "ago",
-   "set",
-   "out",
-   "01 nov",
-   "01 dez"
+   "01 gestão energia (nov e dez)",
+   "02 Black forms (nov): 01 é 38% mais barata",
+   "Look a Like (fev a ago): 01 é 59% mais barata",
+   "Look a Like (set a nov): 01 é 84% mais barata",
+   "Black captação (out e nov): 01 é 89% mais barata",
+   "Agente de IA (set a nov): 01 é 95% mais barata"
   ],
   "series": [
    {
-    "nome": "Custo por negócio no CRM",
+    "nome": "Custo por qualificado",
     "valores": [
-     96,
-     54,
-     66,
-     50,
-     43,
-     82,
-     69,
-     69,
-     117,
-     20,
-     18
+     79,
+     128,
+     193,
+     509,
+     748,
+     1644
     ]
    }
   ],
   "destaques": [
-   "01 nov",
-   "01 dez"
+   "01 gestão energia (nov e dez)"
   ]
  },
  {

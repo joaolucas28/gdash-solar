@@ -53,6 +53,27 @@ Fevereiro a outubro somam todas as campanhas do Meta Ads do mês. "Resto da cont
 
 [IMAGEM:1_cpq_mes.png]
 
+## A 01 contra as campanhas que rodaram em 2026
+
+Custo por qualificado de cada campanha de captação de demo do ano. A coluna "01 mais barata" mostra quanto a 01 (R$ 79) custa a menos por qualificado.
+
+| Campanha | Período | Investimento | Negócios no CRM | Qualificados | Lead → Qualificado | Custo por qualificado | 01 mais barata |
+|---|---|---|---|---|---|---|---|
+| **01 gestão energia forms** | 12/11 a 14/12 | R$ 2.056 | 111 | 26 | 23% | **R$ 79** | |
+| 02 Black forms | 13 a 30/11 | R$ 1.023 | 24 | 8 | 33% | R$ 128 | **38%** |
+| Look a Like | fev a ago | R$ 11.952 | 231 | 62 | 27% | R$ 193 | **59%** |
+| Look a Like | set a 12/11 | R$ 4.071 | 63 | 8 | 13% | R$ 509 | **84%** |
+| Black captação | 26/10 a 13/11 | R$ 748 | 37 | 1 | 3% | R$ 748 | **89%** |
+| Agente de IA | 30/09 a 09/11 | R$ 1.644 | 44 | 1 | 2% | R$ 1.644 | **95%** |
+| Teste de Criativos | 04 a 13/12 | R$ 203 | 5 | 0 | 0% | sem qualificado | |
+
+- A Look a Like inclui os negócios com o campo antigo de UTM "Gestão Energia - IG" e "Gestão Energia - FB", porque ela era a única campanha de captação de leads no ar nesses meses. Essa ligação ainda não foi confirmada. Janeiro ficou fora pelo mesmo motivo do resto do relatório.
+- A 02 Black qualificou mais (33% contra 23%), mas o lead dela custou mais que o dobro no CRM (R$ 43 contra R$ 19), e por isso o qualificado saiu mais caro.
+- Lives, podcasts, eventos e o GDASH Cast somaram cerca de R$ 7.400 no ano com objetivo de inscrição, e o inscrito não entra no CRM com a campanha marcada. Por isso ficaram fora da comparação.
+- A 01 usou 7% do investimento do Meta Ads no ano e já trouxe 26 qualificados em 33 dias. A Look a Like trouxe 70 em 10 meses.
+
+[IMAGEM:2_campanhas_ano.png]
+
 ## FCA 1. A 01 entrega o qualificado a R$ 79 porque o negócio no CRM custa um terço do que custava
 
 **FATO:** custo por qualificado da 01 em R$ 79 (12/11 a 14/12), contra R$ 254 na base de fevereiro a agosto (-69%) e R$ 312 nas outras campanhas de novembro. Em dezembro, com só 14 dias, a 01 já trouxe 13 qualificados, o mesmo que junho, o melhor mês de fevereiro a outubro.
@@ -60,8 +81,6 @@ Fevereiro a outubro somam todas as campanhas do Meta Ads do mês. "Resto da cont
 **CAUSA:** decompondo o custo por qualificado, o que mexeu foi o preço do negócio no CRM: R$ 63 na base para R$ 18 a R$ 20 na 01 (-71%). A parte dos leads que qualifica ficou igual à do ano (23% contra 25%), então a 01 trouxe mais leads pelo mesmo dinheiro, com a mesma qualidade. Hipótese de que a 01 trouxe lead pior: descartada, porque "Fora do Perfil de Compra" aparece em só 1 perda da 01, contra 18 só em junho.
 
 **AÇÃO:** manter a 01 como a campanha principal de captação de demo nos R$ 80 por dia de hoje e não religar Look a Like, Black captação nem Agente de IA, que juntos gastaram R$ 1.191 em novembro para 1 qualificado.
-
-[IMAGEM:2_custo_negocio.png]
 
 [IMAGEM:3_lead_qualificado.png]
 
