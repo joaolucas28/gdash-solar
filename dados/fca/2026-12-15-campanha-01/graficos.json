@@ -1,5 +1,38 @@
 [
  {
+  "arquivo": "0_quinzena.png",
+  "tipo": "barras",
+  "formato": "num",
+  "titulo": "Primeira quinzena: 1 qualificado em novembro, 14 em dezembro",
+  "subtitulo": "Meta Ads, conta toda, com 6% menos gasto em dezembro. Negócios criados no CRM de 01 a 15/11 contra 01 a 15/12",
+  "x": [
+   "Negócios no CRM",
+   "Qualificados",
+   "Demo",
+   "Vendas"
+  ],
+  "series": [
+   {
+    "nome": "01 a 15/11",
+    "valores": [
+     35,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "nome": "01 a 15/12",
+    "valores": [
+     80,
+     14,
+     5,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "arquivo": "1_cpq_mes.png",
   "tipo": "barras",
   "formato": "reais",

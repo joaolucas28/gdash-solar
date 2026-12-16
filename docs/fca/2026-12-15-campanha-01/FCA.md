@@ -32,6 +32,30 @@ A campanha 01 custa R$ 79 por qualificado desde que entrou no ar, contra R$ 254 
 
 Leads do Gerenciador ficam fora da comparação com a base porque, de fevereiro a outubro, o pixel da LP contava inscrição de evento como lead. O topo comparável é o negócio no CRM. Dezembro ainda está maturando: o lead leva de 4 a 6 dias para ser qualificado e cerca de 2 meses para virar venda.
 
+## Primeira quinzena: 01 a 15/11 contra 01 a 15/12
+
+**De 01 a 15/12 o Meta Ads gastou 6% menos que de 01 a 15/11 e trouxe 14 qualificados, contra 1.** O custo por qualificado caiu de R$ 2.109 para R$ 142 (-93%).
+
+| Meta Ads, conta toda | 01 a 15/11 | 01 a 15/12 | Variação |
+|---|---|---|---|
+| Investimento | R$ 2.109 | R$ 1.992 | -6% |
+| Negócios no CRM | 35 | 80 | +129% |
+| Custo por negócio no CRM | R$ 60 | R$ 25 | -59% |
+| Qualificados | 1 | 14 | +13 |
+| Lead → Qualificado | 3% | 18% | +15 p.p. |
+| **Custo por qualificado** | R$ 2.109 | R$ 142 | -93% |
+| Sem campanha de evento (Podcast em nov, Cast em dez) | R$ 1.511 | R$ 100 | -93% |
+| Chegaram à demo | 0 | 5 |  |
+| Custo por demo | sem demo | R$ 398 |  |
+| Vendas | 0 | 1 |  |
+
+- **01 a 15/11 ainda era a conta antiga:** Look a Like (R$ 559), Black captação (R$ 458), Podcast (R$ 598) e Agente de IA (R$ 174), com 1 qualificado. Os leads da Black caíram no funil de Eventos e foram perdidos por "Acessou por engano" (8), "Número errado" (5) e "Fora do Perfil de Compra" (4).
+- **01 a 15/12 é quase todo a 01:** R$ 1.193 (60% do gasto), 71 negócios no CRM, 13 qualificados (R$ 92 cada) e 4 demos. O GDASH Cast gastou R$ 596 com objetivo de inscrição e o Teste de Criativos R$ 203 sem qualificado.
+- **A 01 gastou R$ 200 de 12 a 15/11 (10 leads no Gerenciador), mas o primeiro negócio dela no CRM é de 18/11** (o da 02 Black é de 16/11). Os leads dos primeiros dias do formulário não chegaram ao CRM com a campanha marcada. Vale confirmar com o Felipe quando a integração foi ligada.
+- **Cuidados:** lead do Gerenciador não serve para comparar (novembro tem 156, e 98 são inscrições do Podcast). Os leads de dezembro têm de 1 a 15 dias e ainda vão qualificar mais. Novembro tem só 1 qualificado, pouco para concluir sobre aquele período sozinho.
+
+[IMAGEM:0_quinzena.png]
+
 ## Mês a mês: 01 contra os meses anteriores
 
 | Mês | Investimento | Negócios CRM | Custo por negócio | Qualif. | Lead → Qualif. | **Custo por qualif.** | Qualif. → Demo | Custo por demo | Vendas até hoje |
