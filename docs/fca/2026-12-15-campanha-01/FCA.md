@@ -17,20 +17,20 @@ A campanha 01 custa R$ 79 por qualificado desde que entrou no ar, contra R$ 254 
 |---|---|---|---|---|---|
 | Investimento | R$ 935 | R$ 1.121 | +20% | R$ 2.056 | R$ 16.518 |
 | Gasto por dia | R$ 49 | R$ 80 | +63% | R$ 62 | R$ 78 |
-| Leads (Gerenciador, formulário) | 56 | 71 | +27% | 127 | sem base comparável |
+| Leads no Gerenciador (formulário) | 56 | 71 | +27% | 127 | sem base comparável |
 | CPL (Gerenciador) | R$ 16,69 | R$ 15,79 | -5% | R$ 16,19 | sem base comparável |
 | Conversas de WhatsApp | 33 | 47 | +42% | 80 | |
-| Negócios no CRM | 47 | 64 | +36% | 111 | 264 |
+| Leads que viraram negócio no CRM | 47 | 64 | +36% | 111 | 264 |
 | Custo por negócio no CRM | R$ 19,88 | R$ 17,51 | -12% | R$ 18,52 | R$ 63 |
 | Qualificados | 13 | 13 | | 26 | 65 |
-| Lead → Qualificado | 28% | 20% | -8 p.p. | 23% | 25% |
+| Negócio → Qualificado | 28% | 20% | -8 p.p. | 23% | 25% |
 | **Custo por qualificado** | **R$ 72** | **R$ 86** | **+20%** | **R$ 79** | **R$ 254** |
 | Demo ou além | 7 | 4 | | 11 | 48 |
 | Qualificado → Demo | 54% | 31% | -23 p.p. | 42% | 74% |
 | Custo por demo | R$ 134 | R$ 280 | +109% | R$ 187 | R$ 344 |
 | Vendas | 1 | 0 | | 1 | 18 |
 
-Leads do Gerenciador ficam fora da comparação com a base porque, de fevereiro a outubro, o pixel da LP contava inscrição de evento como lead. O topo comparável é o negócio no CRM. Dezembro ainda está maturando: o lead leva de 4 a 6 dias para ser qualificado e cerca de 2 meses para virar venda.
+Leads do Gerenciador ficam fora da comparação com a base porque, de fevereiro a outubro, o pixel da LP contava inscrição de evento como lead. O topo comparável é o negócio no CRM: o lead entra pelo formulário, vira negócio no CRM e o comercial qualifica o negócio, por isso as taxas e custos partem dele. Em novembro o Gerenciador tem 9 leads a mais que o CRM, o que bate com os 10 leads de 12 a 15/11 que não chegaram ao CRM; em dezembro a diferença é de 7, ainda sem causa confirmada. Em todo o documento, "Lead → Qualificado" é calculado sobre os negócios no CRM. Dezembro ainda está maturando: o lead leva de 4 a 6 dias para ser qualificado e cerca de 2 meses para virar venda.
 
 ## Primeira quinzena: 01 a 15/11 contra 01 a 15/12
 
