@@ -74,6 +74,34 @@ Custo por qualificado de cada campanha de captação de demo do ano. A coluna "0
 
 [IMAGEM:2_campanhas_ano.png]
 
+## Custo por demo: a 01 contra os meses e as campanhas do ano
+
+Demo aqui é o lead que chegou à fase Demo ou além (Trial, Negociação, Contrato, venda) no Deals (Solar). Custo por demo = investimento ÷ essas demos.
+
+**Mês a mês**
+
+| | fev | mar | abr | mai | jun | jul | ago | set | out | **01 nov** | **01 dez** |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Demos | 7 | 7 | 7 | 7 | 8 | 3 | 9 | 5 | 3 | 7 | 4 |
+| Custo por demo | R$ 618 | R$ 494 | R$ 323 | R$ 178 | R$ 314 | R$ 355 | R$ 183 | R$ 389 | R$ 1.603 | **R$ 134** | **R$ 280** |
+
+**Por campanha de 2026**
+
+| Campanha | Investimento | Demos | Custo por demo | 01 mais barata |
+|---|---|---|---|---|
+| **01 gestão energia forms** (12/11 a 14/12) | R$ 2.056 | 11 | **R$ 187** | |
+| 02 Black forms (13 a 30/11) | R$ 1.023 | 4 | R$ 256 | **27%** |
+| Look a Like (fev a ago) | R$ 11.952 | 46 | R$ 260 | **28%** |
+| Look a Like (set a 12/11) | R$ 4.071 | 7 | R$ 582 | **68%** |
+| Agente de IA (30/09 a 09/11) | R$ 1.644 | 1 | R$ 1.644 | **89%** |
+| Black captação (26/10 a 13/11) | R$ 748 | 0 | sem demo | |
+
+- **A 01 tem a demo mais barata do ano: R$ 187, contra R$ 344 na base de fevereiro a agosto (-46%).** A vantagem é menor que no qualificado (-69%) porque só 42% dos qualificados da 01 chegaram à demo, contra 74% na base.
+- **Dezembro (R$ 280) ainda vai cair.** 8 qualificados de dezembro estão em Qualificação (BF) sem demo. Se eles chegarem à demo, dezembro vai para cerca de R$ 93 por demo.
+- **A régua para o placar:** a partir do FCA de 21/12, o custo por demo entra ao lado do custo por qualificado.
+
+[IMAGEM:7_custo_demo_mes.png]
+
 ## FCA 1. A 01 entrega o qualificado a R$ 79 porque o negócio no CRM custa um terço do que custava
 
 **FATO:** custo por qualificado da 01 em R$ 79 (12/11 a 14/12), contra R$ 254 na base de fevereiro a agosto (-69%) e R$ 312 nas outras campanhas de novembro. Em dezembro, com só 14 dias, a 01 já trouxe 13 qualificados, o mesmo que junho, o melhor mês de fevereiro a outubro.
@@ -137,6 +165,37 @@ O 08 ficou sem qualificado nos últimos 3 dias (3 negócios no CRM), volume pequ
 **Principais motivos de perda:** Contato Sem Sucesso (4), Valor da Assinatura (3) e Sem interesse (2). Só 12 dos 111 negócios foram perdidos até agora; 98 seguem abertos, a maioria em Descoberta (TF) no Funil Inbound.
 
 **Cobertura de UTM:** 95% dos negócios do Meta Ads da semana chegaram com a campanha marcada e 88% com o anúncio. A venda da 01 chegou ao CRM com o anúncio marcado como "anuncio-teste", sem o nome do criativo.
+
+## A prova dos cerca de 2 meses até a venda
+
+**Como foi medido:** para cada venda do Meta Ads fechada em 2026 (status WON), contei os dias entre a data em que o negócio entrou no CRM e a data da venda, no horário de Brasília. Foram 29 vendas. Ficaram de fora as vendas registradas em menos de 1 dia, porque ali o negócio foi criado já fechado.
+
+| Dias da entrada do lead até a venda | Vendas | % |
+|---|---|---|
+| até 30 dias | 6 | 21% |
+| 31 a 60 dias | 9 | 31% |
+| 61 a 90 dias | 7 | 24% |
+| 91 a 180 dias | 2 | 7% |
+| mais de 180 dias | 5 | 17% |
+| **Total** | **29** | **100%** |
+
+| Trecho | 1 em 4 fecha em até | **Metade fecha em até** | 3 em 4 fecham em até |
+|---|---|---|---|
+| Entrada do lead → qualificação | | 4 a 6 dias | |
+| Qualificação → venda | 22 dias | **41 dias** | 79 dias |
+| **Entrada do lead → venda (Meta Ads)** | 34 dias | **56 dias** | 87 dias |
+| Entrada do lead → venda (Google Ads, 26 vendas) | 20 dias | 48 dias | 102 dias |
+| Entrada do lead → venda (conta toda, 201 vendas) | 20 dias | 45 dias | 85 dias |
+
+- **Metade das vendas do Meta Ads leva até 56 dias, e 79% levam mais de 30 dias.** Daí o "cerca de 2 meses".
+- **Ritmo de uma safra:** nos leads de fevereiro a agosto (18 vendas), 33% das vendas saíram nos primeiros 30 dias, 67% até 60 dias e 89% até 90 dias.
+- **O que isso quer dizer para a 01:** os leads mais antigos dela têm 33 dias. Pela régua acima, ela ainda deve ter feito só cerca de 1 em cada 3 vendas que vai fazer. Por isso a venda ainda não serve para julgar a 01, e a safra de novembro é conferida em 31/01.
+- **A venda da 01 (11 dias) foi uma exceção rápida.** Uma venda só não muda a régua.
+- **Limite:** com 29 vendas no ano, uma ou duas vendas mexem na mediana (em 14/12 ela estava em 64 dias e foi para 56 com 2 vendas rápidas de dezembro). Por isso a leitura é "cerca de 2 meses", e não um número exato. O CRM não grava a data de cada fase, então não dá para separar quanto tempo vai em demo, trial e negociação.
+
+[IMAGEM:8_tempo_ate_venda.png]
+
+[IMAGEM:9_vendas_por_idade.png]
 
 ## Ações
 

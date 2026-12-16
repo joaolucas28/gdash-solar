@@ -197,5 +197,97 @@
     ]
    }
   ]
+ },
+ {
+  "arquivo": "7_custo_demo_mes.png",
+  "tipo": "barras",
+  "formato": "reais",
+  "titulo": "A demo da 01 custa R$ 187, contra R$ 344 na base: 46% mais barata",
+  "subtitulo": "Por mês de entrada do lead. Fev a out: conta toda (base fev a ago: R$ 344). Laranja: só a 01. Dezembro ainda vai cair",
+  "x": [
+   "fev",
+   "mar",
+   "abr",
+   "mai",
+   "jun",
+   "jul",
+   "ago",
+   "set",
+   "out",
+   "01 nov",
+   "01 dez"
+  ],
+  "series": [
+   {
+    "nome": "Custo por demo",
+    "valores": [
+     618,
+     494,
+     323,
+     178,
+     314,
+     355,
+     183,
+     389,
+     1603,
+     134,
+     280
+    ]
+   }
+  ],
+  "destaques": [
+   "01 nov",
+   "01 dez"
+  ]
+ },
+ {
+  "arquivo": "8_tempo_ate_venda.png",
+  "tipo": "barras",
+  "formato": "num",
+  "titulo": "Metade das vendas do Meta Ads fecha em até 56 dias: cerca de 2 meses",
+  "subtitulo": "29 vendas do Meta Ads em 2026, por dias entre a entrada do lead no CRM e a venda. 1 em 4 em até 34 dias",
+  "x": [
+   "até 30 dias",
+   "31 a 60 dias",
+   "61 a 90 dias",
+   "91 a 180 dias",
+   "mais de 180 dias"
+  ],
+  "series": [
+   {
+    "nome": "Vendas",
+    "valores": [
+     6,
+     9,
+     7,
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "arquivo": "9_vendas_por_idade.png",
+  "tipo": "barras",
+  "formato": "pct",
+  "titulo": "Com 30 dias, uma safra só fez 1 em cada 3 vendas dela. Com 60 dias, 2 em cada 3",
+  "subtitulo": "Safras de fevereiro a agosto de 2026 (18 vendas do Meta Ads): parte das vendas já fechada em cada idade da safra",
+  "x": [
+   "até 30 dias",
+   "até 60 dias",
+   "até 90 dias",
+   "total até hoje"
+  ],
+  "series": [
+   {
+    "nome": "% das vendas da safra",
+    "valores": [
+     33,
+     67,
+     89,
+     100
+    ]
+   }
+  ]
  }
 ]

@@ -24,8 +24,9 @@ plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10, 'axes.edgeco
 
 def fmt(v, f):
     if v is None: return ''
-    if f == 'reais' and float(v).is_integer() and v < 1000: return f'R$ {v:.0f}'
+    if f == 'reais' and float(v).is_integer(): return f'R$ {v:,.0f}'.replace(',', '.')
     if f == 'reais': return f'R$ {v:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
+    if f == 'pct' and float(v).is_integer(): return f'{v:.0f}%'
     if f == 'pct': return f'{v:.1f}%'.replace('.', ',')
     return f'{v:,.0f}'.replace(',', '.')
 
@@ -80,7 +81,8 @@ def grafico(g):
         for k, s in enumerate(series):
             pos = [i + (k - (n - 1) / 2) * (w + 0.02) for i in range(len(xs))]
             vals = [v if v is not None else 0 for v in s['valores']]
-            ax.bar(pos, vals, width=w, color=CORES[k], label=s['nome'], zorder=3)
+            cor = [CORES[1] if n == 1 and xs[i] in g.get('destaques', []) else CORES[k] for i in range(len(xs))]
+            ax.bar(pos, vals, width=w, color=cor, label=s['nome'], zorder=3)
             for x, v in zip(pos, s['valores']):
                 if v is not None: ax.text(x, v + topo * 0.01, fmt(v, f), ha='center', va='bottom', fontsize=8.5, color=TXT, zorder=4, bbox=dict(facecolor=SURF, edgecolor='none', pad=0.6))
     else:
