@@ -41,9 +41,11 @@ Análise de período longo (primeira em 14/12/2026, 01/11 a 12/12): `fca-meta.mj
 
 ## Campanha 01 mês a mês (15/12/2026, docs/fca/2026-12-15-campanha-01, ClickUp 17txqgzhy8p)
 - O João pede a 01 comparada mês contra mês com os meses anteriores da conta (é a campanha que ele implementou). Fev a out = conta toda do Meta Ads por safra; 01 = `crm-funil-campanha.mjs` por mês.
-- 01 nov (12 a 30/11): R$935, 47 CRM, 13 qualif. (28%), R$72/qualif., 7 demos (54%), 1 venda. 01 dez (1 a 14/12): R$1.121, 63 CRM, 12 qualif. (19%), R$93, 4 demos (33%). Total: R$2.056, 110 CRM, 25 qualif., R$82 (base R$254), custo/demo R$187 (base R$344), custo/negócio R$18,69 (base R$63).
-- Semanas da 01: 12 a 23/11 R$148 (4q), 24 a 30/11 R$38 (9q), 1 a 7/12 R$168 (3q), 8 a 14/12 R$69 (9q). Oscila muito com 3 a 9 qualificados por semana.
+- 01 nov (12 a 30/11): R$935, 47 CRM, 13 qualif. (28%), R$72/qualif., 7 demos (54%), 1 venda. 01 dez (1 a 14/12): R$1.121, 64 CRM, 13 qualif. (20%), R$86, 4 demos (31%). Total: R$2.056, 111 CRM, 26 qualif., R$79 (base R$254), custo/demo R$187 (base R$344), custo/negócio R$18,52 (base R$63).
+- Semanas da 01: 12 a 23/11 R$148 (4q), 24 a 30/11 R$38 (9q), 1 a 7/12 R$126 (4q), 8 a 14/12 R$69 (9q). Oscila muito com 3 a 9 qualificados por semana.
 - Anúncio 14 Cobrança Errada: R$32/qualif. em 14 dias (5q), contra R$124 do 08. Imagens 10/11/12 R$204 sem qualificado. 13 Planilha R$82 sem negócio: pausa recomendada.
-- 13 qualificados da 01 parados em Qualificação (BF) (6 nov, 7 dez). Régua de venda da 01: ~7 vendas se converter como a base (28% dos qualificados).
+- 14 qualificados da 01 parados em Qualificação (BF) (6 nov, 8 dez). Régua de venda da 01: ~7 vendas se converter como a base (28% dos qualificados).
 - Artefato HTML (sem script, SVG inline) em docs/fca/<pasta>/artefato-*.html quando o João pedir "artefato no Claude".
 - Atenção: `crm-funil-campanha.mjs` grava pelo FIM; rodar por semana sobrescreve o arquivo do mês. Rodar o mês de novo no fim.
+- Fuso: desde 15/12 o `crm-funil-campanha.mjs` corta o dia pelo horário de São Paulo (antes era UTC e perdia lead da noite). A primeira versão do relatório da 01 saiu com R$93 dez / R$82 total; corrigido para R$86 / R$79.
+- CPMQL muda com a maturação: dez da 01 era R$109 em 14/12 à tarde (10 qualif.) e R$86 em 15/12 (13 qualif.). Sempre dizer a data de corte e se é só a 01 ou a conta toda (conta dez ~R$171 a R$175, com Cast e Teste).

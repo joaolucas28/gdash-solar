@@ -3,7 +3,7 @@
   "arquivo": "1_cpq_mes.png",
   "tipo": "barras",
   "formato": "reais",
-  "titulo": "A 01 tem o qualificado mais barato do ano: R$ 72 em novembro e R$ 93 em dezembro",
+  "titulo": "A 01 tem o qualificado mais barato do ano: R$ 72 em novembro e R$ 86 em dezembro",
   "subtitulo": "Custo por qualificado por mês de entrada do lead. Fev a out: conta toda. Base fev a ago: R$ 254",
   "x": [
    "fev",
@@ -32,7 +32,7 @@
      324,
      1603,
      72,
-     93
+     86
     ]
    }
   ],
@@ -116,7 +116,7 @@
      21,
      7,
      28,
-     19
+     20
     ]
    }
   ],
@@ -129,8 +129,8 @@
   "arquivo": "4_semanas_01.png",
   "tipo": "barras",
   "formato": "reais",
-  "titulo": "Semana a semana a 01 oscila entre R$ 38 e R$ 168 por qualificado",
-  "subtitulo": "Campanha 01, custo por qualificado por período de entrada do lead. Qualificados em cada período: 4, 9, 3 e 9",
+  "titulo": "Semana a semana a 01 oscila entre R$ 38 e R$ 148 por qualificado",
+  "subtitulo": "Campanha 01, custo por qualificado por período de entrada do lead. Qualificados em cada período: 4, 9, 4 e 9",
   "x": [
    "12 a 23/11",
    "24 a 30/11",
@@ -143,7 +143,7 @@
     "valores": [
      148,
      38,
-     168,
+     126,
      69
     ]
    }
@@ -196,7 +196,7 @@
     "valores": [
      25,
      28,
-     19
+     20
     ]
    },
    {
@@ -204,7 +204,7 @@
     "valores": [
      74,
      54,
-     33
+     31
     ]
    }
   ]

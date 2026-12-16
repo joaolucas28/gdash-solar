@@ -50,7 +50,8 @@ for (let i = 0; i < 500; i++) {
 const cf = (d, n) => (d.custom_fields || []).find(c => c.name === n)?.value;
 const L = (x) => (Array.isArray(x) ? x : x == null || x === '' ? [] : [x]).map(s => String(s).trim());
 const todos = deals.filter(d => L(cf(d, 'UTM Campaign')).some(c => c.toLowerCase() === NOME.toLowerCase()));
-const ds = todos.filter(d => d.created_at.slice(0, 10) >= INI && d.created_at.slice(0, 10) <= FIM);
+const diaSP = s => new Date(s).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }); // dia da entrada no fuso de São Paulo, igual ao Gerenciador
+const ds = todos.filter(d => diaSP(d.created_at) >= INI && diaSP(d.created_at) <= FIM);
 const FASES = ['Qualificação (BF)', 'Demo', 'Trial', 'Negociação', 'Contrato'];
 const chegou = (d, k) => d.status === 'WON' || (d.pipeline?.name === 'Deals (Solar)' && FASES.indexOf(d.phase?.name) >= k);
 const qual = ds.filter(d => cf(d, 'Qualificado?') === true || d.pipeline?.name === 'Deals (Solar)' || d.status === 'WON');
@@ -64,7 +65,7 @@ const soCampoQualif = ds.filter(d => cf(d, 'Qualificado?') === true).length;
 
 const out = { campanha: NOME, periodo: { INI, FIM }, meta: { gasto, impressoes: +m.impressions, alcance: +m.reach, frequencia: +m.frequency, cliques: +m.inline_link_clicks,
   leads_gerenciador: leadsGer, leads_formulario: act(m, FN), leads_lp: act(m, LP), conversas_whatsapp: wa }, crm: n, receita, onde_estao: onde, motivos_perda: perdas,
-  negocios_antes_do_inicio_excluidos: todos.length - ds.length - todos.filter(d => d.created_at.slice(0, 10) > FIM).length, qualificado_pelo_campo: soCampoQualif };
+  negocios_antes_do_inicio_excluidos: todos.length - ds.length - todos.filter(d => diaSP(d.created_at) > FIM).length, qualificado_pelo_campo: soCampoQualif };
 mkdirSync('dados/crm', { recursive: true });
 const arq = `dados/crm/funil-${NOME.replace(/[^a-zA-Z0-9-]+/g, '_')}-${FIM}.json`;
 writeFileSync(arq, JSON.stringify(out, null, 1));
