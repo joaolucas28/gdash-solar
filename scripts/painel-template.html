@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GDASH Solar · Painel de Mídia Paga</title>
+<style>
+:root{--bg:#0f1115;--pn:#171a21;--pn2:#1d212a;--ln:#2a2f3a;--tx:#e9ebf0;--mu:#8b93a3;--az:#4c8dff;--la:#f08a4b;--vd:#3fbf7f;--vm:#ef5b5b;--am:#e8b04a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.app{display:flex;min-height:100vh}
+nav{width:220px;background:#12151b;border-right:1px solid var(--ln);padding:18px 12px;flex-shrink:0}
+nav .lg{font-weight:700;font-size:15px;margin:0 8px 22px}nav .lg span{color:var(--la)}
+nav .sec{font-size:11px;color:var(--mu);text-transform:uppercase;letter-spacing:.06em;margin:16px 8px 6px}
+nav a{display:block;padding:8px 10px;border-radius:8px;color:#c9cfdb;text-decoration:none;cursor:pointer;margin-bottom:2px}
+nav a.on{background:#1f2633;color:#fff;box-shadow:inset 3px 0 0 var(--az)}nav a:hover{background:#1a1f29}
+main{flex:1;min-width:0}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 24px;border-bottom:1px solid var(--ln);position:sticky;top:0;background:rgba(15,17,21,.96);z-index:5}
+.top h1{font-size:19px;margin:0 auto 0 0}
+select,input[type=date]{background:var(--pn);color:var(--tx);border:1px solid var(--ln);border-radius:8px;padding:7px 10px;font:inherit;font-size:13px}
+.pill{font-size:12px;color:var(--mu)}
+.wrap{padding:18px 24px 40px;max-width:1500px}
+.mostra{color:var(--mu);font-size:13px;margin-bottom:12px}.mostra b{color:var(--tx)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--ln);border-radius:12px;overflow:hidden;background:var(--pn)}
+.kpi{padding:12px 14px;border-right:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.kpi .t{font-size:11px;color:var(--mu);text-transform:uppercase;letter-spacing:.04em}
+.kpi .v{font-size:21px;font-weight:650;margin:2px 0}.kpi .s{font-size:11.5px;color:var(--mu)}
+.kpi.dest{background:#1f1a16}.up{color:var(--vm)}.dn{color:var(--vd)}.ok{color:var(--vd)}.bad{color:var(--vm)}
+.nota{font-size:11.5px;color:var(--mu);margin:8px 2px 18px}
+.box{background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:16px 18px;margin-bottom:18px}
+.box h2{font-size:15px;margin:0 0 2px}.box .sub{font-size:12px;color:var(--mu);margin-bottom:12px}
+.al{border:1px solid var(--ln);border-radius:9px;padding:10px 12px;margin-top:8px;background:var(--pn2)}
+.al.cr{border-color:#7a2e2e}.al.at{border-color:#7a5d24}
+.al .tg{font-size:11px;border-radius:5px;padding:1px 7px;margin-right:8px;background:#2a2f3a;color:#c9cfdb}
+.al.cr .tg{background:#3a1d1d;color:#ff8f8f}.al.at .tg{background:#3a2f17;color:#f2c46b}.al.bo .tg{background:#173a28;color:#7fe0aa}
+.al b{font-weight:600}.al p{margin:4px 0 0;font-size:12.5px;color:#b5bccb}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:1100px){.grid2{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(3,1fr)}}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{color:var(--mu);font-weight:500;text-align:right;padding:7px 6px;border-bottom:1px solid var(--ln);white-space:normal;max-width:92px;line-height:1.25;vertical-align:bottom;cursor:pointer;user-select:none}
+th:first-child,td:first-child{text-align:left}th:hover{color:var(--tx)}
+td{padding:7px 6px;border-bottom:1px solid #222733;text-align:right;white-space:nowrap}
+::-webkit-scrollbar{height:8px;width:8px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#3a4150;border-radius:4px}
+td.nm{max-width:240px;overflow:hidden;text-overflow:ellipsis}.nmx{overflow:hidden;text-overflow:ellipsis}td.nm .tag{margin-top:3px;display:inline-block}tr.tot td{font-weight:650;border-top:1px solid var(--ln)}
+tr:hover td{background:#1b1f28}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:10px}
+.tabs button{background:var(--pn2);color:#c9cfdb;border:1px solid var(--ln);border-radius:7px;padding:5px 10px;font:inherit;font-size:12px;cursor:pointer}
+.tabs button.on{background:#26324a;color:#fff;border-color:#36507d}
+.leg{font-size:12px;color:var(--mu);display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.funil{display:flex;gap:6px;align-items:flex-end}
+.fe{flex:1;text-align:center;min-width:0;align-self:flex-start}.fe .bar{background:linear-gradient(180deg,#3f6fd1,#2b4f9c);border-radius:6px 6px 2px 2px;margin:0 auto}
+.fe .n{font-size:19px;font-weight:650;margin-top:6px}.fe .l{font-size:12px;color:#c9cfdb}.fe .p{font-size:11px;color:var(--mu)}
+.tag{font-size:11px;padding:1px 7px;border-radius:5px;background:#2a2f3a}.tag.cr{background:#3a1d1d;color:#ff8f8f}.tag.at{background:#3a2f17;color:#f2c46b}.tag.bo{background:#173a28;color:#7fe0aa}
+.pg{display:none}.pg.on{display:block}
+svg text{font-family:inherit}
+.rod{font-size:11.5px;color:var(--mu);margin-top:6px}
+</style>
+</head>
+<body>
+<div class="app">
+<nav>
+ <div class="lg">GDASH <span>Solar</span> · Mídia</div>
+ <div class="sec">Painel</div>
+ <a data-pg="geral" class="on">Visão geral</a>
+ <a data-pg="camp">Custo por campanha</a>
+ <a data-pg="anun">Anúncios</a>
+ <a data-pg="mes">Mês a mês</a>
+ <div class="sec">Sobre</div>
+ <a data-pg="def">Como ler os números</a>
+</nav>
+<main>
+ <div class="top">
+  <h1 id="titulo">Visão geral</h1>
+  <select id="fCamp"></select>
+  <select id="fPer">
+   <option value="ontem">Ontem</option><option value="7">Últimos 7 dias</option><option value="14">Últimos 14 dias</option>
+   <option value="30" selected>Últimos 30 dias</option><option value="mes">Este mês</option><option value="mesant">Mês passado</option>
+   <option value="90">Últimos 90 dias</option><option value="ano">Este ano</option><option value="custom">Escolher datas</option>
+  </select>
+  <input type="date" id="fIni"><input type="date" id="fFim">
+  <span class="pill" id="atual"></span>
+ </div>
+ <div class="wrap">
+  <div class="mostra" id="mostra"></div>
+
+  <section class="pg on" id="pg-geral">
+   <div class="kpis" id="kpis"></div>
+   <div class="nota">Negócio = lead que entrou no CRM. Qualificado = campo "Qualificado?" marcado, ou negócio no funil Deals (Solar), ou ganho. Demo = chegou à fase Demo ou além. Venda = ganho. Os números do CRM olham quem entrou como lead no período. A variação compara com o período anterior do mesmo tamanho. Meta de custo por qualificado ainda não definida.</div>
+   <div class="box"><h2>Por onde começar</h2><div class="sub">Alertas automáticos do período escolhido.</div><div id="alertas"></div></div>
+   <div class="box"><h2>Funil do período <span class="pill" id="funilFonte"></span></h2><div class="sub">Etapa alcançada pelos leads que entraram no período, com o custo de cada etapa.</div><div id="funil"></div></div>
+   <div class="box"><h2>Resultado por dia</h2>
+    <div class="tabs" id="tabsDia"></div><div id="graDia"></div><div class="leg" id="legDia"></div></div>
+   <div class="grid2">
+    <div class="box"><h2>Origem dos negócios no CRM</h2><div class="sub">Todas as fontes no período. Só o Meta Ads tem gasto ligado aqui.</div><div id="origem"></div></div>
+    <div class="box"><h2>Motivos de perda</h2><div class="sub">Negócios do Meta Ads perdidos, antes e depois de qualificar.</div><div id="perdas"></div></div>
+   </div>
+   <div class="box"><h2>Tempo até a venda</h2><div class="sub">Vendas do Meta Ads fechadas desde o início dos dados, contando da entrada do lead (o lead pode ter entrado antes). Não depende do período escolhido.</div><div id="tempo"></div></div>
+  </section>
+
+  <section class="pg" id="pg-camp">
+   <div class="box"><h2>Custo por qualificado por campanha</h2><div class="sub">Campanhas com gasto no período. A linha tracejada é a média da conta no mesmo período.</div><div id="graCamp"></div></div>
+   <div class="box"><h2>Investimento por campanha, mês a mês</h2><div class="sub">Onde a verba foi parar em cada mês (respeita o filtro de campanha, não o de período).</div><div id="graCampMes"></div><div class="leg" id="legCampMes"></div></div>
+   <div class="box"><h2>Tabela por campanha</h2><div class="sub">Clique no título da coluna para ordenar. Campanhas de evento (Cast, lives, podcast, feiras) têm objetivo de inscrição: o custo por qualificado delas não é comparável.</div><div id="tabCamp"></div></div>
+  </section>
+
+  <section class="pg" id="pg-anun">
+   <div class="box"><h2>Anúncios no período</h2><div class="sub">Ligação do CRM com o anúncio pelo nome em UTM Content. Clique no título da coluna para ordenar.</div><div id="tabAnun"></div></div>
+  </section>
+
+  <section class="pg" id="pg-mes">
+   <div class="box"><h2>Custo por qualificado mês a mês</h2><div class="sub">Respeita o filtro de campanha. O mês atual ainda está em andamento.</div><div id="graMes"></div></div>
+   <div class="box"><h2>Tabela mês a mês</h2><div id="tabMes"></div></div>
+  </section>
+
+  <section class="pg" id="pg-def">
+   <div class="box"><h2>Como ler os números</h2>
+   <p><b>Leads (Gerenciador):</b> formulário nativo e formulário da LP, como o Gerenciador do Meta Ads conta. WhatsApp aparece à parte. De fevereiro a outubro o pixel da LP também contava inscrição de evento, então o lead do Gerenciador dessa época não é comparável.</p>
+   <p><b>Negócios no CRM:</b> leads do Meta Ads que viraram negócio no CRM, pela data de entrada (horário de Brasília). Ligação com a campanha pelo campo UTM Campaign, e com o anúncio pelo UTM Content.</p>
+   <p><b>Qualificado:</b> campo "Qualificado?" marcado, ou negócio no funil Deals (Solar), ou ganho. <b>Negócio → Qualificado</b> = qualificados ÷ negócios.</p>
+   <p><b>Custo por qualificado (CPMQL):</b> investimento ÷ qualificados. É a métrica de decisão. A meta ainda não foi definida, então o painel compara com o período anterior e com a média da conta.</p>
+   <p><b>Demo:</b> chegou à fase Demo, Trial, Negociação ou Contrato, ou ganho. <b>Venda:</b> negócio ganho.</p>
+   <p><b>Maturação:</b> o lead leva de 4 a 6 dias para qualificar e cerca de 2 meses (mediana 56 dias) para virar venda. Período recente sempre parece pior em demo e venda.</p>
+   <p><b>O que o painel ainda não mostra:</b> gasto do Google Ads (sem acesso à conta), meta de custo por qualificado (não definida) e tempo em cada fase (o CRM não grava a data da mudança de fase).</p>
+   <p class="rod" id="geradoDef"></p></div>
+  </section>
+ </div>
+</main>
+</div>
+<script>
+const D = /*__DADOS__*/null;
+const $ = (id) => document.getElementById(id);
+const CORES = ['#4c8dff','#f08a4b','#3fbf7f','#b07cff','#e8b04a','#4fd1d9','#ef5b5b','#9aa3b5','#7fa7ff','#d48bd6'];
+const R = (v, c=0) => v == null || !isFinite(v) ? '—' : 'R$ ' + v.toLocaleString('pt-BR', {minimumFractionDigits:c, maximumFractionDigits:c});
+const N = (v) => (v || 0).toLocaleString('pt-BR');
+const P = (a, b) => b ? Math.round(100 * a / b) + '%' : '—';
+const div = (a, b) => a != null && b ? a / b : null;
+const dd = (s, n) => { const d = new Date(s + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const nd = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5) + 1;
+const br = (s) => s.slice(8, 10) + '/' + s.slice(5, 7);
+const MES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const esc = (s) => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const EVENTO = /cast|live|podcast|intersolar|expo|summit|evento|webinar|inscri/i;
+
+// ---------- estado ----------
+const HOJE = D.fim, ONTEM = dd(D.fim, -1);
+let S = { camp: '', ini: dd(ONTEM, -29), fim: ONTEM, pg: 'geral', metDia: 'gasto' };
+
+// campanhas para o filtro: com gasto ou negócios, ordenadas pelo gasto dos últimos 60 dias
+(function () {
+  const g = {}, lim = dd(HOJE, -60);
+  for (const r of D.meta) g[r[1]] = (g[r[1]] || 0) + (r[0] >= lim ? r[3] : r[3] / 1000);
+  for (const r of D.crm) if (r[1] === 'Meta Ads' && !(r[2] in g)) g[r[2]] = 0;
+  const o = Object.keys(g).sort((a, b) => g[b] - g[a]);
+  $('fCamp').innerHTML = '<option value="">Todas as campanhas do Meta Ads</option>' + o.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
+})();
+
+function periodo(v) {
+  const m = ONTEM.slice(0, 7);
+  if (v === 'ontem') return [ONTEM, ONTEM];
+  if (v === 'mes') { const i = HOJE.slice(0, 7) + '-01'; return [i, ONTEM < i ? HOJE : ONTEM]; }
+  if (v === 'mesant') { const d = new Date(m + '-01T12:00:00Z'); d.setUTCMonth(d.getUTCMonth() - (HOJE.slice(0,7) === m ? 1 : 0)); const ini = d.toISOString().slice(0, 7) + '-01'; const f = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)).toISOString().slice(0, 10); return [ini, f]; }
+  if (v === 'ano') return [HOJE.slice(0, 4) + '-01-01', ONTEM];
+  return [dd(ONTEM, -(+v - 1)), ONTEM];
+}
+
+// ---------- agregação ----------
+function soma(ini, fim, camp) {
+  const z = { gasto:0, impr:0, cliq:0, lger:0, wpp:0, neg:0, qual:0, demo:0, trial:0, negoc:0, contr:0, venda:0, perd:0, aberto:0, qsd:0 };
+  for (const r of D.meta) if (r[0] >= ini && r[0] <= fim && (!camp || r[1] === camp)) { z.gasto += r[3]; z.impr += r[4]; z.cliq += r[5]; z.lger += r[6]; z.wpp += r[7]; }
+  for (const r of D.crm) if (r[1] === 'Meta Ads' && r[0] >= ini && r[0] <= fim && (!camp || r[2] === camp)) {
+    z.neg += r[4]; z.qual += r[5]; z.demo += r[6]; z.trial += r[7]; z.negoc += r[8]; z.contr += r[9]; z.venda += r[10]; z.perd += r[11]; z.aberto += r[12]; z.qsd += r[13];
+  }
+  return z;
+}
+function porChave(ini, fim, camp, kMeta, kCrm) {
+  const o = {}, g = (k) => o[k] ||= { gasto:0, impr:0, cliq:0, lger:0, wpp:0, neg:0, qual:0, demo:0, venda:0, perd:0, qsd:0, camp:'' };
+  for (const r of D.meta) if (r[0] >= ini && r[0] <= fim && (!camp || r[1] === camp)) { const x = g(kMeta(r)); x.gasto += r[3]; x.impr += r[4]; x.cliq += r[5]; x.lger += r[6]; x.wpp += r[7]; x.camp = r[1]; }
+  for (const r of D.crm) if (r[1] === 'Meta Ads' && r[0] >= ini && r[0] <= fim && (!camp || r[2] === camp)) { const x = g(kCrm(r)); x.neg += r[4]; x.qual += r[5]; x.demo += r[6]; x.venda += r[10]; x.perd += r[11]; x.qsd += r[13]; x.camp = x.camp || r[2]; }
+  return o;
+}
+
+// ---------- gráficos ----------
+function barras(cats, series, opt = {}) {
+  const W = 1100, H = opt.h || 260, L = 54, B = 28, T = 18, Rr = 10, iw = W - L - Rr, ih = H - T - B;
+  const vals = series.flatMap(s => s.v.filter(x => x != null && isFinite(x)));
+  let mx = Math.max(1, ...(opt.stack ? cats.map((_, i) => series.reduce((a, s) => a + (s.v[i] || 0), 0)) : vals));
+  if (opt.cap && mx > opt.cap) mx = opt.cap;
+  const nice = (m) => { const p = Math.pow(10, Math.floor(Math.log10(m))); return Math.ceil(m / p * (m / p < 2 ? 4 : 2)) * p / (m / p < 2 ? 4 : 2); };
+  mx = !opt.fmt && mx <= 12 ? Math.max(4, Math.ceil(mx / 4) * 4) : nice(mx);
+  const y = (v) => T + ih - Math.min(v, mx) / mx * ih, bw = iw / cats.length, ns = opt.stack ? 1 : series.length;
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" preserveAspectRatio="xMidYMid meet">`;
+  for (let k = 0; k <= 4; k++) { const v = mx * k / 4, yy = y(v); s += `<line x1="${L}" x2="${W - Rr}" y1="${yy}" y2="${yy}" stroke="#262b36"/><text x="${L - 6}" y="${yy + 4}" text-anchor="end" font-size="11" fill="#8b93a3">${opt.fmt ? opt.fmt(v) : N(Math.round(v))}</text>`; }
+  const pul = Math.ceil(cats.length / 24);
+  cats.forEach((c, i) => {
+    const x0 = L + i * bw, gw = bw * 0.78, w = gw / ns;
+    let acc = 0;
+    series.forEach((se, j) => {
+      const v = se.v[i]; if (v == null || !isFinite(v) || v <= 0) return;
+      const xx = opt.stack ? x0 + bw * .11 : x0 + bw * .11 + j * w, top = opt.stack ? y(acc + v) : y(v), h = (opt.stack ? y(acc) : y(0)) - top;
+      s += `<rect x="${xx.toFixed(1)}" y="${top.toFixed(1)}" width="${Math.max(1, (opt.stack ? gw : w) - 1).toFixed(1)}" height="${Math.max(0.5, h).toFixed(1)}" rx="2" fill="${se.c}"><title>${esc(c)} · ${esc(se.n)}: ${opt.fmt ? opt.fmt(v) : N(v)}</title></rect>`;
+      if (opt.rot && !opt.stack && cats.length <= 16) s += `<text x="${(xx + w / 2).toFixed(1)}" y="${(top - 4).toFixed(1)}" text-anchor="middle" font-size="10.5" fill="#c9cfdb">${opt.fmt ? opt.fmt(v) : N(v)}${opt.cap && v > opt.cap ? ' ↑' : ''}</text>`;
+      if (opt.stack) acc += v;
+    });
+    if (i % pul === 0) s += `<text x="${(x0 + bw / 2).toFixed(1)}" y="${H - 9}" text-anchor="middle" font-size="11" fill="#8b93a3">${esc(c)}</text>`;
+  });
+  if (opt.ref != null && isFinite(opt.ref)) s += `<line x1="${L}" x2="${W - Rr}" y1="${y(opt.ref)}" y2="${y(opt.ref)}" stroke="#e8b04a" stroke-dasharray="5 4"/><text x="${W - Rr}" y="${y(opt.ref) - 5}" text-anchor="end" font-size="11" fill="#e8b04a">${esc(opt.refN || '')}</text>`;
+  return s + '</svg>';
+}
+function barrasH(itens, opt = {}) {
+  const lh = 30, W = opt.w || 1100, L = opt.l || 330, H = itens.length * lh + 16, mx = Math.max(1, ...itens.map(i => Math.min(i.v, opt.cap || Infinity)), opt.ref || 0);
+  const x = (v) => L + Math.min(v, mx) / mx * (W - L - (opt.rr || 160));
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%">`;
+  itens.forEach((it, i) => {
+    const yy = 8 + i * lh;
+    s += `<text x="${L - 10}" y="${yy + 18}" text-anchor="end" font-size="12.5" fill="#c9cfdb">${esc(it.n.length > (opt.nc || 46) ? it.n.slice(0, (opt.nc || 46) - 1) + '…' : it.n)}</text>`;
+    if (it.v == null) { s += `<text x="${L}" y="${yy + 18}" font-size="12" fill="#8b93a3">${esc(it.t)}</text>`; return; }
+    s += `<rect x="${L}" y="${yy + 4}" width="${Math.max(2, x(it.v) - L).toFixed(1)}" height="19" rx="3" fill="${it.c}"><title>${esc(it.n)}</title></rect><text x="${x(it.v) + 8}" y="${yy + 18}" font-size="12" fill="#e9ebf0">${esc(it.t)}</text>`;
+  });
+  if (opt.ref) s += `<line x1="${x(opt.ref)}" x2="${x(opt.ref)}" y1="0" y2="${H}" stroke="#e8b04a" stroke-dasharray="5 4"/><text x="${x(opt.ref) + 4}" y="${H - 3}" font-size="11" fill="#e8b04a">${esc(opt.refN)}</text>`;
+  return s + '</svg>';
+}
+
+// ---------- tabelas ordenáveis ----------
+const ORD = {};
+function tabela(id, cols, linhas, tot) {
+  const o = ORD[id] || { k: cols.find(c => c.def)?.k || cols[1].k, d: -1 };
+  const val = (l, k) => { const v = l[k]; return v == null || (typeof v === 'number' && !isFinite(v)) ? -Infinity : v; };
+  linhas.sort((a, b) => { const x = val(a, o.k), y = val(b, o.k); return (typeof x === 'string' ? x.localeCompare(y) : x - y) * o.d; });
+  let h = '<div style="overflow-x:auto"><table><tr>' + cols.map(c => `<th data-t="${id}" data-k="${c.k}">${c.n}${o.k === c.k ? (o.d < 0 ? ' ↓' : ' ↑') : ''}</th>`).join('') + '</tr>';
+  for (const l of linhas) h += '<tr>' + cols.map((c, i) => `<td${i === 0 ? ' class="nm" title="' + esc(l[c.k]) + '"' : ''}>${c.f ? c.f(l[c.k], l) : esc(l[c.k] ?? '—')}</td>`).join('') + '</tr>';
+  if (tot) h += '<tr class="tot">' + cols.map(c => `<td>${c.f ? c.f(tot[c.k], tot) : esc(tot[c.k] ?? '')}</td>`).join('') + '</tr>';
+  $(id).innerHTML = h + '</table></div>';
+  $(id).querySelectorAll('th').forEach(th => th.onclick = () => { const k = th.dataset.k; ORD[id] = { k, d: (ORD[id]?.k === k ? -(ORD[id].d) : -1) }; render(); });
+}
+const deriva = (x) => { const g = x.gasto > 0 ? x.gasto : null; return Object.assign(x, { cpl: div(g, x.lger + x.wpp), cneg: div(g, x.neg), nq: div(x.qual, x.neg), cpq: div(g, x.qual), cdemo: div(g, x.demo), ctr: div(x.cliq, x.impr) }); };
+
+// ---------- render ----------
+function variacao(a, b, invert, pp) {
+  if (a == null || b == null || !isFinite(a) || !isFinite(b)) return '<span class="s">sem comparação</span>';
+  if (pp) { const d = Math.round(100 * (a - b)); return `<span class="${d === 0 ? '' : (d > 0) !== !!invert ? 'dn' : 'up'}">${d > 0 ? '+' : ''}${d} p.p.</span>`; }
+  if (!b) return '<span>novo</span>';
+  if (invert === null) { const d0 = Math.round(100 * (a / b - 1)); return `<span>${d0 > 0 ? '+' : ''}${d0}%</span>`; }
+  const d = Math.round(100 * (a / b - 1)), bom = invert ? d < 0 : d > 0;
+  return `<span class="${d === 0 ? '' : bom ? 'dn' : 'up'}">${d > 0 ? '+' : ''}${d}%</span>`;
+}
+function render() {
+  const { camp, ini, fim } = S, n = nd(ini, fim), pf = dd(ini, -1), pi = dd(pf, -(n - 1));
+  const a = deriva(soma(ini, fim, camp)), b = deriva(soma(pi, pf, camp)), semB = pi < D.inicio;
+  if (semB) for (const kk in b) if (typeof b[kk] === 'number') b[kk] = null;
+  const nomeC = camp || 'Todas as campanhas do Meta Ads';
+  $('mostra').innerHTML = `Mostrando <b>${esc(nomeC)} · ${br(ini)}/${ini.slice(2, 4)} a ${br(fim)}/${fim.slice(2, 4)}</b> (${n} dia${n > 1 ? 's' : ''}) · ${semB ? 'sem período anterior nos dados para comparar' : `variação contra ${br(pi)} a ${br(pf)}`} · meta de custo por qualificado ainda não definida`;
+  $('atual').textContent = 'dados de ' + D.gerado_em;
+  $('geradoDef').textContent = 'Dados puxados em ' + D.gerado_em + '. Para atualizar: node scripts/painel.mjs';
+
+  // KPIs
+  const k = (t, v, s, dest) => `<div class="kpi${dest ? ' dest' : ''}"><div class="t">${t}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
+  $('kpis').innerHTML = [
+    k('Investimento', R(a.gasto), variacao(a.gasto, b.gasto, null) + ` · ${R(a.gasto / n)}/dia`),
+    k('Leads (Gerenciador)', N(a.lger), variacao(a.lger, b.lger, false) + ` · +${N(a.wpp)} WhatsApp`),
+    k('CPL', R(a.cpl, 2), variacao(a.cpl, b.cpl, true) + ' · com WhatsApp'),
+    k('Negócios no CRM', N(a.neg), variacao(a.neg, b.neg, false) + ` · ${R(a.cneg)} cada`),
+    k('Qualificados', N(a.qual), variacao(a.qual, b.qual, false) + (semB ? '' : ` · antes ${N(b.qual)}`)),
+    k('Negócio → Qualificado', P(a.qual, a.neg), variacao(a.nq, b.nq, false, true)),
+    k('Custo por qualificado', R(a.cpq), variacao(a.cpq, b.cpq, true) + (semB ? '' : ` · antes ${R(b.cpq)}`), 1),
+    k('Demos', N(a.demo), variacao(a.demo, b.demo, false) + ` · ${P(a.demo, a.qual)} dos qualif.`),
+    k('Custo por demo', R(a.cdemo), variacao(a.cdemo, b.cdemo, true)),
+    k('Vendas', N(a.venda), `${semB ? '' : `antes ${N(b.venda)} · `}venda leva ~2 meses`),
+  ].join('');
+
+  // Alertas
+  const al = [], cpqConta = a.cpq;
+  if (b.qual && a.qual) {
+    const d = a.cpq / b.cpq - 1, pouco = a.qual + b.qual < 15 ? ' Volume pequeno: leia junto com a janela maior.' : '';
+    const cl = d > 0 ? (a.qual / a.neg < b.qual / b.neg ? 'menos negócios viraram qualificados' : 'o negócio no CRM ficou mais caro') : (a.qual / a.neg > b.qual / b.neg ? 'mais negócios viraram qualificados' : 'o negócio no CRM ficou mais barato');
+    if (Math.abs(d) >= .2) al.push([d > 0 ? 'at' : 'bo', d > 0 ? 'atenção' : 'melhorou', `Custo por qualificado ${d > 0 ? 'subiu' : 'caiu'} ${Math.abs(Math.round(d * 100))}%`, `${R(b.cpq)} → ${R(a.cpq)}. O que mais pesou: ${cl} (Negócio → Qualificado ${P(b.qual, b.neg)} → ${P(a.qual, a.neg)}; custo por negócio ${R(b.cneg)} → ${R(a.cneg)}).${pouco}`]);
+  }
+  if (!a.qual && a.gasto > 300) al.push(['cr', 'crítico', 'Nenhum qualificado no período', `${R(a.gasto)} investidos e ${N(a.neg)} negócios no CRM, sem qualificado.`]);
+  if (!camp) {
+    const pc = Object.entries(porChave(ini, fim, '', r => r[1], r => r[2])).filter(([c, x]) => x.gasto >= 300 && !x.qual && !EVENTO.test(c)).sort((x, y) => y[1].gasto - x[1].gasto);
+    if (pc.length) al.push(['cr', 'crítico', `${pc.length} campanha${pc.length > 1 ? 's' : ''} com gasto e zero qualificado`, pc.slice(0, 4).map(([c, x]) => `${esc(c)} (${R(x.gasto)}, ${N(x.neg)} negócios)`).join(' · ') + '. Critério de pausa que não depende de meta: confirme nas janelas de 3, 7 e 14 dias.']);
+    const ev = Object.entries(porChave(ini, fim, '', r => r[1], r => r[2])).filter(([c, x]) => EVENTO.test(c) && x.gasto > 0).reduce((s, [, x]) => s + x.gasto, 0);
+    if (ev > 0 && a.qual) al.push(['', 'contexto', `Campanhas de evento gastaram ${R(ev)} (${P(ev, a.gasto)} do total)`, `Objetivo de inscrição, que quase nunca chega ao CRM marcado. Sem elas, o custo por qualificado seria ${R((a.gasto - ev) / a.qual)}.`]);
+  }
+  const qsdTot = soma(dd(HOJE, -60), HOJE, camp).qsd;
+  if (qsdTot) al.push(['at', 'atenção', `${qsdTot} qualificados em aberto ainda sem demo (últimos 60 dias)`, 'Gargalo no comercial, fora da mídia: vale cobrar o agendamento da demo.']);
+  const semUtm = D.crm.filter(r => r[1] === 'Meta Ads' && r[0] >= ini && r[0] <= fim && r[2] === '(sem campanha marcada)').reduce((s, r) => s + r[4], 0);
+  if (!camp && a.neg && semUtm / a.neg > .05) al.push(['', 'contexto', `${P(semUtm, a.neg)} dos negócios do Meta Ads sem campanha marcada`, `${semUtm} negócios sem UTM Campaign. Eles contam na conta toda, mas não em nenhuma campanha.`]);
+  if (nd(fim, HOJE) <= 14) al.push(['', 'contexto', 'Safra ainda em andamento', 'Parte destes leads ainda vai qualificar (leva de 4 a 6 dias) e virar venda (mediana de 56 dias). Demo e venda tendem a subir.']);
+  $('alertas').innerHTML = al.map(([c, t, h, p]) => `<div class="al ${c}"><span class="tg">${t}</span><b>${h}</b><p>${p}</p></div>`).join('') || '<div class="al"><span class="tg">ok</span><b>Nada fora do normal</b></div>';
+
+  // Funil
+  $('funilFonte').textContent = nomeC;
+  const et = [['Leads no Meta Ads', a.lger + a.wpp], ['Negócios no CRM', a.neg], ['Qualificados', a.qual], ['Demo', a.demo], ['Trial', a.trial], ['Negociação', a.negoc], ['Contrato', a.contr], ['Venda', a.venda]];
+  const mxF = Math.max(1, ...et.map(e => e[1]));
+  $('funil').innerHTML = '<div class="funil">' + et.map((e, i) => `<div class="fe"><div style="height:122px;display:flex;align-items:flex-end;justify-content:center"><div class="bar" style="height:${Math.max(3, 120 * Math.sqrt(e[1] / mxF))}px;width:78%"></div></div><div class="n">${N(e[1])}</div><div class="l">${e[0]}</div><div class="p">${i > 0 ? P(e[1], et[i - 1][1]) + ' da etapa anterior' : N(a.lger) + ' formulário + ' + N(a.wpp) + ' WhatsApp'}</div><div class="p">${e[1] ? R(a.gasto / e[1]) + ' cada' : '—'}</div></div>`).join('') + '</div>';
+
+  // Resultado por dia
+  const MET = { gasto: ['Investimento', x => x.gasto, R], neg: ['Negócios', x => x.neg, N], qual: ['Qualificados', x => x.qual, N], cpq: ['Custo por qualificado', x => div(x.gasto, x.qual), R], lger: ['Leads Gerenciador', x => x.lger, N] };
+  $('tabsDia').innerHTML = Object.entries(MET).map(([kk, m]) => `<button data-m="${kk}" class="${S.metDia === kk ? 'on' : ''}">${m[0]}</button>`).join('');
+  $('tabsDia').querySelectorAll('button').forEach(bt => bt.onclick = () => { S.metDia = bt.dataset.m; render(); });
+  const longo = n > 62, chave = (d) => longo ? d.slice(0, 7) : d;
+  const cats = []; for (let d = ini; d <= fim; d = dd(d, 1)) if (!cats.includes(chave(d))) cats.push(chave(d));
+  const pd = porChave(ini, fim, camp, r => chave(r[0]), r => chave(r[0]));
+  const m = MET[S.metDia], v = cats.map(c => pd[c] ? m[1](pd[c]) : (S.metDia === 'cpq' ? null : 0));
+  const media = S.metDia === 'cpq' ? a.cpq : div(m[1](a), cats.length);
+  $('graDia').innerHTML = barras(cats.map(c => longo ? MES[+c.slice(5) - 1] : br(c)), [{ n: m[0], v, c: '#4c8dff' }], { fmt: m[2], ref: media, refN: (S.metDia === 'cpq' ? 'período ' : 'média ') + m[2](media), rot: cats.length <= 16, cap: S.metDia === 'cpq' ? Math.max(a.cpq * 3, 1) : null });
+  $('legDia').innerHTML = (longo ? 'Período longo: barras por mês. ' : '') + (S.metDia === 'cpq' ? 'Dia sem qualificado fica sem barra. Valores acima de 3x a média do período foram cortados na escala.' : '');
+
+  // Origem
+  const orig = {};
+  for (const r of D.crm) if (r[0] >= ini && r[0] <= fim) { const o = orig[r[1]] ||= { neg: 0, qual: 0, demo: 0, venda: 0 }; o.neg += r[4]; o.qual += r[5]; o.demo += r[6]; o.venda += r[10]; }
+  const totO = Object.values(orig).reduce((s, x) => ({ neg: s.neg + x.neg, qual: s.qual + x.qual, demo: s.demo + x.demo, venda: s.venda + x.venda }), { neg: 0, qual: 0, demo: 0, venda: 0 });
+  $('origem').innerHTML = '<table><tr><th>Origem</th><th>Negócios</th><th>Qualificados</th><th>Negócio → Qualif.</th><th>Demos</th><th>Vendas</th><th>% dos qualif.</th></tr>' +
+    Object.entries(orig).sort((x, y) => y[1].qual - x[1].qual).map(([o, x]) => `<tr><td>${o}</td><td>${N(x.neg)}</td><td>${N(x.qual)}</td><td>${P(x.qual, x.neg)}</td><td>${N(x.demo)}</td><td>${N(x.venda)}</td><td>${P(x.qual, totO.qual)}</td></tr>`).join('') +
+    `<tr class="tot"><td>Total CRM</td><td>${N(totO.neg)}</td><td>${N(totO.qual)}</td><td>${P(totO.qual, totO.neg)}</td><td>${N(totO.demo)}</td><td>${N(totO.venda)}</td><td></td></tr></table>`;
+
+  // Perdas
+  const pe = { antes: {}, depois: {} };
+  for (const r of D.perdas) if (r[1] === 'Meta Ads' && r[0] >= ini && r[0] <= fim && (!camp || r[2] === camp)) pe[r[4]][r[3]] = (pe[r[4]][r[3]] || 0) + r[5];
+  const bl = (o, t) => { const e = Object.entries(o).sort((x, y) => y[1] - x[1]), tt = e.reduce((s, x) => s + x[1], 0); return `<p style="margin:4px 0 6px;font-size:12.5px"><b>${t}</b> · ${tt} perdidos</p>` + (e.length ? barrasH(e.slice(0, 6).map(([nn, vv]) => ({ n: nn, v: vv, t: vv + ' (' + P(vv, tt) + ')', c: t.startsWith('Antes') ? '#7a8599' : '#f08a4b' })), { w: 560, l: 190, nc: 27 }) : '<p class="pill">nenhum</p>'); };
+  $('perdas').innerHTML = bl(pe.antes, 'Antes de qualificar') + bl(pe.depois, 'Depois de qualificar');
+
+  // Tempo até venda
+  const vAll = D.vendas.filter(r => r[1] === 'Meta Ads' && (!camp || r[2] === camp)), mesmoDia = vAll.filter(r => r[3] < 1).length;
+  const vs = vAll.filter(r => r[3] >= 1).map(r => Math.round(r[3])).sort((x, y) => x - y);
+  const q = (p) => vs.length ? vs[Math.min(vs.length - 1, Math.floor(p * vs.length))] : null;
+  const fx = [['até 30 dias', 0, 30], ['31 a 60', 31, 60], ['61 a 90', 61, 90], ['91 a 180', 91, 180], ['mais de 180', 181, 1e9]].map(([nn, lo, hi]) => [nn, vs.filter(x => x >= lo && x <= hi).length]);
+  $('tempo').innerHTML = vs.length ? `<p style="margin:0 0 8px">${vs.length} vendas. Mediana de <b>${q(.5)} dias</b> da entrada do lead até a venda. 1 em 4 fecha em até ${q(.25)} dias, 3 em 4 em até ${q(.75)} dias.${mesmoDia ? ` Ficaram fora ${mesmoDia} negócios criados já ganhos no mesmo dia (lançamento direto, sem passar pelo funil).` : ''}</p>` + barras(fx.map(x => x[0]), [{ n: 'Vendas', v: fx.map(x => x[1]), c: '#3fbf7f' }], { h: 200, rot: true }) : '<p class="pill">Sem vendas do Meta Ads para esta campanha.</p>';
+
+  // ---------- Custo por campanha ----------
+  const pcm = porChave(ini, fim, camp, r => r[1], r => r[2]);
+  const lc = Object.entries(pcm).map(([c, x]) => deriva(Object.assign(x, { nome: c, pg: div(x.gasto, a.gasto), ev: EVENTO.test(c) })));
+  const comG = lc.filter(x => x.gasto > 0).sort((x, y) => (x.cpq ?? 1e12) - (y.cpq ?? 1e12));
+  $('graCamp').innerHTML = comG.length ? barrasH(comG.map(x => ({ n: x.nome, v: x.qual ? x.cpq : null, c: x.ev ? '#7a8599' : x.cpq <= cpqConta ? '#3fbf7f' : '#f08a4b', t: x.qual ? `${R(x.cpq)} · ${x.qual} qualif. · ${R(x.gasto)} gastos${x.ev ? ' · evento' : ''}` : `sem qualificado · ${R(x.gasto)} gastos${x.ev ? ' · evento' : ''}` })), { ref: cpqConta, refN: 'conta ' + R(cpqConta), cap: cpqConta * 4, rr: 280 }) + '<div class="leg"><span><i style="background:#3fbf7f"></i>abaixo da média da conta</span><span><i style="background:#f08a4b"></i>acima da média</span><span><i style="background:#7a8599"></i>campanha de evento</span></div>' : '<p class="pill">Sem gasto no período.</p>';
+  const st = (x) => x.nome === 'Total' ? '' : !x.gasto ? '<span class="tag">sem gasto</span>' : x.ev ? '<span class="tag">evento</span>' : x.gasto >= 300 && !x.qual ? '<span class="tag cr">zero qualif.</span>' : x.qual && x.cpq <= cpqConta ? '<span class="tag bo">abaixo da conta</span>' : x.qual ? '<span class="tag at">acima da conta</span>' : x.gasto ? '<span class="tag">pouco gasto</span>' : '<span class="tag">sem gasto ligado</span>';
+  tabela('tabCamp', [
+    { k: 'nome', n: 'Campanha', f: (v, l) => `<div class="nmx">${esc(v)}</div>${st(l)}` }, { k: 'gasto', n: 'Investimento', f: v => R(v), def: 1 }, { k: 'pg', n: '% do gasto', f: v => v == null ? '—' : Math.round(v * 100) + '%' },
+    { k: 'lger', n: 'Leads Ger.', f: N }, { k: 'wpp', n: 'WhatsApp', f: N }, { k: 'cpl', n: 'CPL', f: v => R(v, 2) }, { k: 'neg', n: 'Negócios', f: N }, { k: 'cneg', n: 'Custo/negócio', f: v => R(v) },
+    { k: 'qual', n: 'Qualif.', f: N }, { k: 'nq', n: 'Neg. → Qualif.', f: v => v == null ? '—' : Math.round(v * 100) + '%' }, { k: 'cpq', n: 'Custo/qualif.', f: v => `<b>${R(v)}</b>` },
+    { k: 'demo', n: 'Demos', f: N }, { k: 'cdemo', n: 'Custo/demo', f: v => R(v) }, { k: 'venda', n: 'Vendas', f: N },
+  ], lc, Object.assign({ nome: 'Total', pg: 1 }, a));
+
+  // Investimento por campanha por mês
+  const meses = [...new Set(D.meta.map(r => r[0].slice(0, 7)))].sort();
+  const gm = {}; for (const r of D.meta) if (!camp || r[1] === camp) { (gm[r[1]] ||= {})[r[0].slice(0, 7)] = (gm[r[1]][r[0].slice(0, 7)] || 0) + r[3]; }
+  const topC = Object.entries(gm).map(([c, o]) => [c, Object.values(o).reduce((s, x) => s + x, 0)]).sort((x, y) => y[1] - x[1]);
+  const prim = topC.slice(0, 7).map(x => x[0]), ser = prim.map((c, i) => ({ n: c, c: CORES[i], v: meses.map(mm => gm[c][mm] || 0) }));
+  if (topC.length > 7) ser.push({ n: 'Outras campanhas', c: '#5b6372', v: meses.map(mm => topC.slice(7).reduce((s, [c]) => s + (gm[c][mm] || 0), 0)) });
+  $('graCampMes').innerHTML = barras(meses.map(mm => MES[+mm.slice(5) - 1]), ser, { stack: true, fmt: R });
+  $('legCampMes').innerHTML = ser.map(s => `<span><i style="background:${s.c}"></i>${esc(s.n.length > 40 ? s.n.slice(0, 39) + '…' : s.n)}</span>`).join('');
+
+  // ---------- Anúncios ----------
+  const pa = porChave(ini, fim, camp, r => r[2].toLowerCase(), r => String(r[3]).toLowerCase());
+  const nomeAn = {}; for (const r of D.meta) nomeAn[r[2].toLowerCase()] = r[2];
+  tabela('tabAnun', [
+    { k: 'nome', n: 'Anúncio' }, { k: 'camp', n: 'Campanha', f: v => `<span class="pill" title="${esc(String(v || ''))}">${esc(String(v || '').length > 24 ? String(v).slice(0, 23) + '…' : String(v || ''))}</span>` }, { k: 'gasto', n: 'Investimento', f: v => R(v), def: 1 },
+    { k: 'ctr', n: 'CTR', f: v => v == null ? '—' : (v * 100).toFixed(2).replace('.', ',') + '%' }, { k: 'lger', n: 'Leads Ger.', f: N }, { k: 'wpp', n: 'WhatsApp', f: N }, { k: 'cpl', n: 'CPL', f: v => R(v, 2) },
+    { k: 'neg', n: 'Negócios', f: N }, { k: 'qual', n: 'Qualif.', f: N }, { k: 'cpq', n: 'Custo/qualif.', f: v => `<b>${R(v)}</b>` }, { k: 'demo', n: 'Demos', f: N }, { k: 'venda', n: 'Vendas', f: N },
+  ], Object.entries(pa).filter(([, x]) => x.gasto > 0 || x.neg > 0).map(([kk, x]) => deriva(Object.assign(x, { nome: nomeAn[kk] || kk }))), Object.assign({ nome: 'Total', camp: '' }, a));
+
+  // ---------- Mês a mês ----------
+  const mm2 = porChave(D.inicio, HOJE, camp, r => r[0].slice(0, 7), r => r[0].slice(0, 7));
+  const lm = Object.entries(mm2).map(([kk, x]) => deriva(Object.assign(x, { nome: kk }))).sort((x, y) => x.nome.localeCompare(y.nome));
+  const capM = (() => { const v = lm.map(x => x.cpq).filter(x => x != null).sort((p, q2) => p - q2); return v.length ? v[Math.floor(v.length / 2)] * 3 : null; })();
+  $('graMes').innerHTML = barras(lm.map(x => MES[+x.nome.slice(5) - 1]), [{ n: 'Custo por qualificado', c: '#4c8dff', v: lm.map(x => x.cpq) }], { fmt: R, rot: true, cap: capM });
+  ORD.tabMes ||= { k: 'nome', d: 1 };
+  tabela('tabMes', [
+    { k: 'nome', n: 'Mês', f: v => MES[+v.slice(5) - 1] + '/' + v.slice(2, 4) }, { k: 'gasto', n: 'Investimento', f: v => R(v) }, { k: 'lger', n: 'Leads Ger.', f: N }, { k: 'neg', n: 'Negócios', f: N },
+    { k: 'cneg', n: 'Custo/negócio', f: v => R(v) }, { k: 'qual', n: 'Qualif.', f: N }, { k: 'nq', n: 'Neg. → Qualif.', f: v => v == null ? '—' : Math.round(v * 100) + '%' },
+    { k: 'cpq', n: 'Custo/qualif.', f: v => `<b>${R(v)}</b>` }, { k: 'demo', n: 'Demos', f: N }, { k: 'cdemo', n: 'Custo/demo', f: v => R(v) }, { k: 'venda', n: 'Vendas', f: N },
+  ], lm);
+}
+
+// ---------- eventos ----------
+function aplicaPer() { const v = $('fPer').value; if (v !== 'custom') { [S.ini, S.fim] = periodo(v); $('fIni').value = S.ini; $('fFim').value = S.fim; } render(); }
+$('fPer').onchange = aplicaPer;
+$('fCamp').onchange = () => { S.camp = $('fCamp').value; render(); };
+['fIni', 'fFim'].forEach(id => $(id).onchange = () => { $('fPer').value = 'custom'; S.ini = $('fIni').value || S.ini; S.fim = $('fFim').value || S.fim; if (S.ini > S.fim) [S.ini, S.fim] = [S.fim, S.ini]; render(); });
+$('fIni').min = $('fFim').min = D.inicio; $('fIni').max = $('fFim').max = HOJE;
+const TIT = { geral: 'Visão geral', camp: 'Custo por campanha', anun: 'Anúncios', mes: 'Mês a mês', def: 'Como ler os números' };
+document.querySelectorAll('nav a').forEach(a => a.onclick = () => { document.querySelectorAll('nav a').forEach(x => x.classList.toggle('on', x === a)); document.querySelectorAll('.pg').forEach(p => p.classList.toggle('on', p.id === 'pg-' + a.dataset.pg)); $('titulo').textContent = TIT[a.dataset.pg]; window.scrollTo(0, 0); });
+aplicaPer();
+</script>
+</body>
+</html>
