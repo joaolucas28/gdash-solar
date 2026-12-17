@@ -248,7 +248,7 @@ function render() {
   const nomeC = camp || 'Todas as campanhas do Meta Ads';
   $('mostra').innerHTML = `Mostrando <b>${esc(nomeC)} · ${br(ini)}/${ini.slice(2, 4)} a ${br(fim)}/${fim.slice(2, 4)}</b> (${n} dia${n > 1 ? 's' : ''}) · ${semB ? 'sem período anterior nos dados para comparar' : `variação contra ${br(pi)} a ${br(pf)}`} · meta de custo por qualificado ainda não definida`;
   $('atual').textContent = 'dados de ' + D.gerado_em;
-  $('geradoDef').textContent = 'Dados puxados em ' + D.gerado_em + '. Para atualizar: node scripts/painel.mjs';
+  $('geradoDef').textContent = 'Dados puxados em ' + D.gerado_em + '.';
 
   // KPIs
   const k = (t, v, s, dest) => `<div class="kpi${dest ? ' dest' : ''}"><div class="t">${t}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
